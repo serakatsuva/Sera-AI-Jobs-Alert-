@@ -5,19 +5,22 @@
   "ReliefWeb": 0,
   "Remotive": 64,
   "Jobicy": 103,
+  "UN Careers": 478,
   "ReliefWeb · Information Management": 20,
   "ReliefWeb · Data & GIS": 20,
   "ReliefWeb · M&E / MEAL": 20,
   "ReliefWeb · Gestion de l'information": 20,
-  "ReliefWeb · RDC": 20,
-  "UNjobs RDC": "erreur: HTTP Error 410: Gone"
+  "ReliefWeb · AI & Digital": 16,
+  "ReliefWeb · Statistics & Reporting": 20,
+  "ReliefWeb · Mapping & DTM": 20,
+  "ReliefWeb · RDC": 20
  },
- "telegram": [],
- "bot": "SeraIAJobsAlertIMs_bot",
- "updates_count": 3,
- "chat_id_found": true,
- "relevant": 5,
- "new": 1,
- "sent": 1,
- "at": "2026-12-01T19:43+00:00"
+ "telegram": [
+  "token refusé par Telegram: <urlopen error [Errno 104] Connection reset by peer>"
+ ],
+ "chat_id_found": false,
+ "relevant": 58,
+ "new": 58,
+ "sent": 0,
+ "at": "2026-12-01T19:47+00:00"
 }
