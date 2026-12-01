@@ -21,6 +21,10 @@
   a.card.prio{border-left-color:var(--flag)}
   .t{font-weight:600}.s{color:var(--mute);font-size:13px;margin-top:3px}
   .tag{display:inline-block;font-size:11px;background:#223244;border-radius:5px;padding:1px 6px;margin-left:6px;color:var(--mute)}
+  .hot{color:#ff8a65;font-weight:600}
+  .stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .stat{background:var(--card);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--mute)}
+  .stat b{color:var(--ink);font-size:15px}
   .empty{color:var(--mute);text-align:center;padding:40px}
 </style>
 </head>
@@ -28,10 +32,13 @@
 <header>
   <h1 style="display:flex;align-items:center;gap:10px"><img src="icon.png" alt="" width="40" height="40" style="border-radius:8px;background:#fff"> Ser@ AI EXPERT <span>Jobs Alert</span></h1>
   <div class="meta" id="meta">Loading…</div>
+  <div class="stats" id="stats"></div>
 </header>
 <div class="bar">
   <input id="q" placeholder="Filter: GIS, Goma, UNHCR, P-3, Power BI…">
   <select id="src"><option value="">All sources</option></select>
+  <select id="grade"><option value="">All grades</option></select>
+  <select id="sort"><option value="new">Newest first</option><option value="dl">Deadline soonest</option></select>
   <label><input type="checkbox" id="prio" style="min-width:0;flex:none"> DRC / Africa / Humanitarian</label>
 </div>
 <main id="list"></main>
@@ -39,23 +46,32 @@
 let JOBS=[];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const TODAY=new Date(new Date().toISOString().slice(0,10));
+const left=j=>j.deadline?Math.round((new Date(j.deadline)-TODAY)/864e5):null;
+const gcat=g=>!g||g==="Not specified"?"Not specified":g.replace(/-?\d+$/,"").replace(/^NO.*/,"NO");
 function render(){
-  const q=$("q").value.toLowerCase().trim(), src=$("src").value, prio=$("prio").checked;
-  const rows=JOBS.filter(j=>(!src||j.source===src)&&(!prio||j.priority>0)&&
+  const q=$("q").value.toLowerCase().trim(), src=$("src").value, prio=$("prio").checked, gr=$("grade").value;
+  let rows=JOBS.filter(j=>(left(j)===null||left(j)>=0)&&(!src||j.source===src)&&(!gr||gcat(j.grade)===gr)&&(!prio||j.priority>0)&&
     (!q||`${j.title} ${j.org} ${j.location} ${j.grade} ${j.desc}`.toLowerCase().includes(q)));
+  if($("sort").value==="dl") rows=rows.slice().sort((a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"));
   $("list").innerHTML=rows.length?rows.map(j=>`<a class="card ${j.priority?"prio":""}" href="${esc(j.url)}" target="_blank" rel="noopener">
     <div class="t">${esc(j.title)}<span class="tag">${esc(j.source)}</span></div>
     <div class="s">🏢 ${esc(j.org||"—")} · 🎖 <b>${esc(j.grade||"Not specified")}</b> · 📍 ${esc(j.location==="Non précisé"?"Not specified":j.location)}</div>
-    <div class="s">⏳ Deadline: <b>${esc(j.deadline||"Not specified")}</b>${j.posted?" · Posted: "+esc(j.posted):""} · <span style="color:var(--acc)">Apply →</span></div>
+    <div class="s">⏳ Deadline: <b>${esc(j.deadline||"Not specified")}</b>${left(j)!==null&&left(j)<=3?` <span class="hot">🔥 ${left(j)===0?"closes today":left(j)+" day(s) left"}</span>`:""}${j.posted?" · Posted: "+esc(j.posted):""} · <span style="color:var(--acc)">Apply →</span></div>
   </a>`).join(""):'<div class="empty">No jobs match this filter.</div>';
 }
 fetch("jobs.json?"+Date.now()).then(r=>r.json()).then(d=>{
   JOBS=d.jobs||[];
-  $("meta").textContent=`${JOBS.length} jobs · updated ${new Date(d.updated).toLocaleString("en-GB")}`;
+  $("meta").textContent=`Updated ${new Date(d.updated).toLocaleString("en-GB")}`;
+  JOBS=JOBS.filter(j=>left(j)===null||left(j)>=0);
   [...new Set(JOBS.map(j=>j.source))].sort().forEach(s=>$("src").insertAdjacentHTML("beforeend",`<option>${esc(s)}</option>`));
+  [...new Set(JOBS.map(j=>gcat(j.grade)))].sort().forEach(g=>$("grade").insertAdjacentHTML("beforeend",`<option>${esc(g)}</option>`));
+  const n=f=>JOBS.filter(f).length;
+  $("stats").innerHTML=[["Open jobs",JOBS.length],["DRC/Africa/Humanitarian",n(j=>j.priority>0)],["Closing ≤ 3 days",n(j=>left(j)!==null&&left(j)<=3)],["UN posts (P/NO/G)",n(j=>/^(P|D|NO|G)/.test(j.grade||""))]]
+    .map(([k,v])=>`<div class="stat"><b>${v}</b> ${k}</div>`).join("");
   render();
 }).catch(()=>{$("meta").textContent="No data yet: run the workflow once.";});
-["q","src","prio"].forEach(id=>$(id).addEventListener("input",render));
+["q","src","prio","grade","sort"].forEach(id=>$(id).addEventListener("input",render));
 </script>
 </body>
 </html>

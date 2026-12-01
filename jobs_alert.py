@@ -22,6 +22,20 @@ ROOT = Path(__file__).parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 SEEN_FILE = ROOT / "data" / "seen.json"
 JOBS_FILE = ROOT / "docs" / "jobs.json"
+REMIND_FILE = ROOT / "data" / "reminded.json"
+TODAY = datetime.now(timezone.utc).date()
+
+
+def days_left(j):
+    try:
+        return (datetime.strptime(j["deadline"], "%Y-%m-%d").date() - TODAY).days
+    except (ValueError, KeyError, TypeError):
+        return None
+
+
+def expired(j):
+    d = days_left(j)
+    return d is not None and d < 0
 
 TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
@@ -307,18 +321,25 @@ ICON_URL = os.getenv("ICON_URL") or \
 ICON_ID = None  # réutilisé après le premier envoi (plus rapide)
 
 
-def send(j):
+def urgency(j):
+    d = days_left(j)
+    if d is None or d > 3:
+        return ""
+    return " — 🔥 <b>closes today!</b>" if d == 0 else f" — 🔥 <b>{d} day{'s' if d > 1 else ''} left</b>"
+
+
+def send(j, header=""):
     global ICON_ID
     flag = ""
     loc = j["location"] if j["location"] != "Non précisé" else "Not specified"
     grade = j.get("grade") or "Not specified"
     lines = [
-        f"{flag}<b>{html.escape(j['title'])}</b>",
+        f"{header}{flag}<b>{html.escape(j['title'])}</b>",
         "",
         f"🏢 <b>Organization:</b> {html.escape(j['org'] or 'Not specified')}",
         f"🎖 <b>Grade:</b> {html.escape(grade)}",
         f"📍 <b>Location:</b> {html.escape(loc)}",
-        f"⏳ <b>Deadline:</b> {fmt_date(j['deadline'])}",
+        f"⏳ <b>Deadline:</b> {fmt_date(j['deadline'])}{urgency(j)}",
         f"🔗 <b>Apply:</b> {html.escape(j['url'])}",
         f"📰 <b>Source:</b> {html.escape(j['source'])}",
         "",
@@ -371,8 +392,9 @@ def main():
             j["grade"] = guess_grade(j, j.get("desc", ""))
     uniq, keys = {}, set()
     for j in all_jobs:
-        k = (j["title"].lower(), j["org"].lower()) if not j["source"].startswith("ReliefWeb") else j["title"].lower()
-        if j["url"] and matches(j) and j["id"] not in uniq and k not in keys:
+        # même poste vu sur ReliefWeb et UN Careers -> une seule fois
+        k = (re.sub(r"[^a-z0-9]", "", j["title"].lower()), j["deadline"] or j["org"].lower())
+        if j["url"] and not expired(j) and matches(j) and j["id"] not in uniq and k not in keys:
             uniq[j["id"]] = j
             keys.add(k)
     relevant = sorted(uniq.values(), key=lambda j: j["posted"], reverse=True)
@@ -391,12 +413,13 @@ def main():
         to_send = new[: CONFIG["max_per_run"]]
         if MANUAL and not to_send:  # lancement manuel / mise à jour : aperçu des meilleures
             to_send = relevant[:3]
-        try:
-            tg("sendMessage", chat_id=CHAT_ID,
-               text=f"✅ <b>Sera AI Jobs Alert</b>\n{len(relevant)} relevant jobs found, "
-                    f"{len(new)} new.\nSending {len(to_send)} job(s)…", parse_mode="HTML")
-        except Exception as e:
-            STATUS["telegram"].append(f"message refusé: {e}"[:200])
+        if to_send:  # pas de message "rien de neuf" toutes les 4 h
+            try:
+                tg("sendMessage", chat_id=CHAT_ID,
+                   text=f"✅ <b>Ser@ AI EXPERT Jobs Alert</b>\n{len(relevant)} open jobs tracked · "
+                        f"<b>{len(new)} new</b>\nSending {len(to_send)} job(s)…", parse_mode="HTML")
+            except Exception as e:
+                STATUS["telegram"].append(f"message refusé: {e}"[:200])
         for j in to_send:
             try:
                 send(j)
@@ -405,6 +428,18 @@ def main():
             except Exception as e:
                 print(f"  envoi échoué : {e}")
                 STATUS["telegram"].append(f"envoi échoué: {e}"[:200])
+        # rappel unique 2 jours avant la date limite, pour les postes RDC/Afrique/humanitaires
+        reminded = set(json.loads(REMIND_FILE.read_text())) if REMIND_FILE.exists() else set()
+        for j in relevant:
+            if j["id"] in seen and j["id"] not in reminded and priority(j) and days_left(j) in (1, 2):
+                try:
+                    send(j, header="⏰ <b>REMINDER — deadline approaching</b>\n")
+                    reminded.add(j["id"])
+                    STATUS["reminders"] = STATUS.get("reminders", 0) + 1
+                except Exception as e:
+                    STATUS["telegram"].append(f"rappel échoué: {e}"[:200])
+        REMIND_FILE.parent.mkdir(exist_ok=True)
+        REMIND_FILE.write_text(json.dumps(sorted(reminded)[-2000:], indent=0))
     else:
         print("  Telegram non configuré : pas d'envoi.")
 
@@ -420,7 +455,8 @@ def main():
     # page web : on garde les 300 plus récentes
     old = json.loads(JOBS_FILE.read_text()).get("jobs", []) if JOBS_FILE.exists() else []
     allowed = ("ReliefWeb", "UN Careers", "Remotive", "Jobicy")
-    merged = {j["id"]: j for j in old if j["source"].startswith(allowed) and matches(j)}
+    merged = {j["id"]: j for j in old
+              if j["source"].startswith(allowed) and matches(j) and not expired(j)}
     merged.update({j["id"]: j for j in relevant})
     jobs = sorted(merged.values(), key=lambda j: j["posted"], reverse=True)[:300]
     for j in jobs:

@@ -2,7 +2,7 @@ name: Sera Jobs Alert
 
 on:
   schedule:
-    - cron: "17 5,11,17 * * *"   # 3 fois par jour (06h17, 12h17, 18h17 heure de Kinshasa)
+    - cron: "17 */4 * * *"       # toutes les 4 heures
   workflow_dispatch:              # bouton "Run workflow" pour lancer à la main
   push:                           # se lance aussi après chaque mise à jour du code
     branches: [main]
@@ -36,6 +36,6 @@ jobs:
         run: |
           git config user.name "sera-jobs-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/seen.json docs/jobs.json docs/status.json
+          git add data/ docs/jobs.json docs/status.json
           git diff --staged --quiet || git commit -m "Mise à jour des offres $(date -u +%F_%H%M)"
           git push
