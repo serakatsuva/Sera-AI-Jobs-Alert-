@@ -303,13 +303,13 @@ def fmt_date(d):
 
 
 ICON_URL = os.getenv("ICON_URL") or \
-    f"https://raw.githubusercontent.com/{os.getenv('GITHUB_REPOSITORY', 'serakatsuva/Sera-AI-Jobs-Alert-')}/main/docs/icon.png"
+    f"https://raw.githubusercontent.com/{os.getenv('GITHUB_REPOSITORY', 'serakatsuva/Sera-AI-Jobs-Alert-')}/main/docs/banner.png"
 ICON_ID = None  # réutilisé après le premier envoi (plus rapide)
 
 
 def send(j):
     global ICON_ID
-    flag = "🇨🇩 " if priority(j) else ""
+    flag = ""
     loc = j["location"] if j["location"] != "Non précisé" else "Not specified"
     grade = j.get("grade") or "Not specified"
     lines = [
