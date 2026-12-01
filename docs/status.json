@@ -1,0 +1,23 @@
+{
+ "token_present": true,
+ "chat_id_secret": false,
+ "sources": {
+  "ReliefWeb": 0,
+  "Remotive": 64,
+  "Jobicy": 103,
+  "ReliefWeb · Information Management": 20,
+  "ReliefWeb · Data & GIS": 20,
+  "ReliefWeb · M&E / MEAL": 20,
+  "ReliefWeb · Gestion de l'information": 20,
+  "ReliefWeb · RDC": 20,
+  "UNjobs RDC": "erreur: HTTP Error 410: Gone"
+ },
+ "telegram": [],
+ "bot": "SeraIAJobsAlertIMs_bot",
+ "updates_count": 3,
+ "chat_id_found": true,
+ "relevant": 5,
+ "new": 1,
+ "sent": 1,
+ "at": "2026-12-01T19:43+00:00"
+}

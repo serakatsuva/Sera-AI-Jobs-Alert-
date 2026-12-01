@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:24+00:00",
+ "updated": "2026-12-01T19:43+00:00",
  "jobs": [
   {
    "id": "https://reliefweb.int/job/4240048/ai-business-and-solution-analyst",
@@ -16,14 +16,26 @@
   {
    "id": "https://reliefweb.int/job/4240198/data-assistant-gors",
    "title": "Data Assistant - GORS",
-   "org": "ReliefWeb · RDC",
+   "org": "ReliefWeb · Gestion de l'information",
    "location": "Non précisé",
    "url": "https://reliefweb.int/job/4240198/data-assistant-gors",
-   "source": "ReliefWeb · RDC",
+   "source": "ReliefWeb · Gestion de l'information",
    "posted": "Thu, 26 No",
    "deadline": "",
    "desc": "Country: Democratic Republic of the Congo Organization: Global Emergency Group Closing date: 11 Dec 2026 Location: Tshopo Province with travel within or to other provinces as necessary and visit to Kisangani Office Length of contract: 3 months with possibility of extension Hourly Rate: Competitive for DRC Start Date : ASAP Background Global Outbreak Response Support (GORS) delivered by Global Emergency Group, Inc. (GEG), under a cooperative agreement with the U.S. Department of State's Bureau of Global Health Security and Diplomacy (GHSD), provides rapid activation, surge response, and transit",
-   "priority": 4
+   "priority": 3
+  },
+  {
+   "id": "https://reliefweb.int/job/4240544/senior-information-management-officer-pays-cotiers-h-f",
+   "title": "Senior Information Management Officer Pays Côtiers (H / F)",
+   "org": "ReliefWeb · Gestion de l'information",
+   "location": "Non précisé",
+   "url": "https://reliefweb.int/job/4240544/senior-information-management-officer-pays-cotiers-h-f",
+   "source": "ReliefWeb · Gestion de l'information",
+   "posted": "Mon, 30 No",
+   "deadline": "",
+   "desc": "Countries: Benin, Senegal, Togo Organization: Humanity & Inclusion Closing date: 10 Dec 2026 Vous êtes expérimenté(e) en gestion de l’information et souhaitez mettre votre expertise au service de la qualité des programmes humanitaires ? Vous maîtrisez les systèmes de gestion des données, la visualisation et les outils cartographiques ? Rejoignez Humanité & Inclusion pour contribuer au pilotage opérationnel et à l’amélioration de ses interventions au Bénin, au Sénégal et au Togo. Contexte et enjeux du poste : Humanité & Inclusion (HI), organisation de solidarité internationale à but non lucrati",
+   "priority": 0
   },
   {
    "id": "https://jobicy.com/jobs/165297-senior-data-scientist-10",
