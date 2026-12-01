@@ -512,6 +512,8 @@ def send(j, chat, header=""):
         f"📰 <b>Source:</b> {html.escape(j['source'])}",
         "",
         "<i>🍀 Ser@ AI EXPERT wishes you good luck with your application!</i>",
+        "",
+        f"🤖 <b>Get free job alerts:</b> https://t.me/{BOT_USERNAME}",
     ]
     caption = "\n".join(lines)
     if len(caption) > 1024:  # limite Telegram pour une légende de photo
