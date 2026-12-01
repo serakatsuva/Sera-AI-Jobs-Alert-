@@ -12,6 +12,7 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -259,7 +260,18 @@ def priority(j):
 def tg(method, **params):
     url = f"https://api.telegram.org/bot{TOKEN}/{method}"
     data = urllib.parse.urlencode(params).encode()
-    return json.loads(http_get(url, data=data))
+    for attempt in range(4):  # réessaie si Telegram coupe la connexion
+        try:
+            return json.loads(http_get(url, data=data))
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # trop de messages : on attend
+                time.sleep(int(e.headers.get("Retry-After", 5)) + 1)
+            elif attempt == 3 or e.code < 500:
+                raise
+        except Exception:
+            if attempt == 3:
+                raise
+        time.sleep(3 * (attempt + 1))
 
 
 def resolve_chat_id():
@@ -363,6 +375,7 @@ def main():
             try:
                 send(j)
                 sent += 1
+                seen.add(j["id"])
             except Exception as e:
                 print(f"  envoi échoué : {e}")
                 STATUS["telegram"].append(f"envoi échoué: {e}"[:200])
@@ -372,7 +385,9 @@ def main():
     STATUS.update(relevant=len(relevant), new=len(new), sent=sent,
                   at=datetime.now(timezone.utc).isoformat(timespec="minutes"))
     (ROOT / "docs" / "status.json").write_text(json.dumps(STATUS, ensure_ascii=False, indent=1))
-    seen |= {j["id"] for j in relevant}
+    # seules les offres vraiment envoyées sont marquées "vues" (les autres partiront au prochain passage)
+    if not (TOKEN and CHAT_ID):
+        seen |= {j["id"] for j in relevant}
     SEEN_FILE.parent.mkdir(exist_ok=True)
     SEEN_FILE.write_text(json.dumps(sorted(seen)[-5000:], indent=0))
 
