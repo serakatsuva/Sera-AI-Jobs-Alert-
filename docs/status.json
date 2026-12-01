@@ -15,12 +15,12 @@
   "ReliefWeb · Mapping & DTM": 20,
   "ReliefWeb · RDC": 20
  },
- "telegram": [
-  "token refusé par Telegram: <urlopen error [Errno 104] Connection reset by peer>"
- ],
- "chat_id_found": false,
+ "telegram": [],
+ "bot": "SeraIAJobsAlertIMs_bot",
+ "updates_count": 3,
+ "chat_id_found": true,
  "relevant": 58,
  "new": 58,
- "sent": 0,
- "at": "2026-12-01T19:47+00:00"
+ "sent": 58,
+ "at": "2026-12-01T19:50+00:00"
 }
