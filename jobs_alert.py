@@ -26,6 +26,8 @@ TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 RELIEFWEB_APPNAME = os.getenv("RELIEFWEB_APPNAME", "").strip()
 UA = "SeraJobsAlert/1.0 (+https://github.com)"
+MANUAL = os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch"
+STATUS = {"token_present": bool(TOKEN), "chat_id_secret": bool(CHAT_ID), "sources": {}, "telegram": []}
 
 
 # ---------------------------------------------------------------- utils
@@ -176,7 +178,14 @@ def resolve_chat_id():
     global CHAT_ID
     if CHAT_ID or not TOKEN:
         return
-    upd = tg("getUpdates").get("result", [])
+    try:
+        me = tg("getMe").get("result", {})
+        STATUS["bot"] = me.get("username")
+        upd = tg("getUpdates").get("result", [])
+    except Exception as e:
+        STATUS["telegram"].append(f"token refusé par Telegram: {e}"[:200])
+        return
+    STATUS["updates_count"] = len(upd)
     for u in reversed(upd):
         msg = u.get("message") or u.get("channel_post") or {}
         if msg.get("chat", {}).get("id"):
@@ -213,9 +222,11 @@ def main():
         try:
             got = fn()
             print(f"✔ {name}: {len(got)} offres brutes")
+            STATUS["sources"][name] = len(got)
             all_jobs += got
         except Exception as e:  # une source en panne ne bloque pas les autres
             print(f"✘ {name}: {e}")
+            STATUS["sources"][name] = f"erreur: {e}"[:150]
 
     uniq, keys = {}, set()
     for j in all_jobs:
@@ -233,20 +244,31 @@ def main():
 
     if TOKEN:
         resolve_chat_id()
+    STATUS["chat_id_found"] = bool(CHAT_ID)
+    sent = 0
     if TOKEN and CHAT_ID:
-        if first_run:
+        to_send = new[: CONFIG["max_per_run"]]
+        if MANUAL and not to_send:  # lancement manuel : on montre quand même les meilleures
+            to_send = relevant[:5]
+        try:
             tg("sendMessage", chat_id=CHAT_ID,
-               text=f"✅ Sera IA Jobs Alert activé : {len(relevant)} offres trouvées. "
-                    f"Voici les {CONFIG['max_per_run']} plus pertinentes ; "
-                    f"ensuite tu ne recevras que les nouvelles.")
-        for j in new[: CONFIG["max_per_run"]]:
+               text=f"✅ Sera AI Jobs Alert : {len(relevant)} offres pertinentes, "
+                    f"{len(new)} nouvelles. Envoi de {len(to_send)} offre(s)…")
+        except Exception as e:
+            STATUS["telegram"].append(f"message refusé: {e}"[:200])
+        for j in to_send:
             try:
                 send(j)
+                sent += 1
             except Exception as e:
                 print(f"  envoi échoué : {e}")
+                STATUS["telegram"].append(f"envoi échoué: {e}"[:200])
     else:
         print("  Telegram non configuré : pas d'envoi.")
 
+    STATUS.update(relevant=len(relevant), new=len(new), sent=sent,
+                  at=datetime.now(timezone.utc).isoformat(timespec="minutes"))
+    (ROOT / "docs" / "status.json").write_text(json.dumps(STATUS, ensure_ascii=False, indent=1))
     seen |= {j["id"] for j in relevant}
     SEEN_FILE.parent.mkdir(exist_ok=True)
     SEEN_FILE.write_text(json.dumps(sorted(seen)[-5000:], indent=0))
