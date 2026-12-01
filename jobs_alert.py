@@ -48,8 +48,9 @@ def clean(text, limit=None):
     return text[:limit] if limit else text
 
 
-def job(title, org, location, url, source, posted="", deadline="", desc=""):
+def job(title, org, location, url, source, posted="", deadline="", desc="", grade=""):
     return {
+        "grade": clean(grade, 40),
         "id": url.strip(),
         "title": clean(title, 200),
         "org": clean(org, 120),
@@ -60,6 +61,77 @@ def job(title, org, location, url, source, posted="", deadline="", desc=""):
         "deadline": deadline[:10] if deadline else "",
         "desc": clean(desc, 600),
     }
+
+
+MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def norm_date(txt):
+    """'06/27/2026 23:59' | '15 Dec 2026' | '2026-12-15' | 'Tue, 01 Dec 2026 …' -> '2026-12-15'."""
+    txt = (txt or "").strip()
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", txt)
+    if m:
+        return m.group(0)
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", txt)
+    if m:
+        return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+    m = re.search(r"(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?,?\s+(\d{4})", txt)
+    if m and m.group(2).lower() in MONTHS:
+        return f"{m.group(3)}-{MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})", txt)
+    if m and m.group(1).lower() in MONTHS:
+        return f"{m.group(3)}-{MONTHS[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+    return ""
+
+
+def fields(raw):
+    """Lit les lignes 'Libellé : valeur' d'une description RSS (UN Careers, ReliefWeb)."""
+    t = re.sub(r"(?i)<br\s*/?>|</(div|p|li|tr|h\d)>", "\n", raw or "")
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    out = {}
+    for line in t.split("\n"):
+        if ":" in line:
+            k, v = line.split(":", 1)
+            k, v = k.strip().lower(), re.sub(r"\s+", " ", v).strip()
+            if k and v and len(k) < 30 and k not in out:
+                out[k] = v
+    return out
+
+
+def pick(f, *keys):
+    for k in keys:
+        if f.get(k):
+            return f[k]
+    return ""
+
+
+GRADE_RE = re.compile(
+    r"(?<![\w-])(P-?[1-5]|D-?[12]|NO-?[A-D]|NO[A-D]|NO-?[1-4]|G-?[1-7]|GS-?[1-7]|SB-?[1-5]|"
+    r"LICA-?\d{1,2}|IICA-?[1-3]|NPSA-?\d{1,2}|IPSA-?\d{1,2}|ICS-?\d{1,2}|SSA)(?![\w])")
+GRADE_WORDS = [("international uv", "UNV (International)"), ("national uv", "UNV (National)"),
+               ("un volunteer", "UNV"), ("unv", "UNV"), ("consultan", "Consultant"),
+               ("internship", "Intern"), ("intern", "Intern")]
+
+
+def guess_grade(j, raw=""):
+    if j.get("grade"):
+        return j["grade"]
+    m = GRADE_RE.search(j["title"]) or GRADE_RE.search(clean(raw)[:3000])
+    if m:
+        return m.group(1).upper().replace("NOA", "NO-A").replace("NOB", "NO-B") \
+            .replace("NOC", "NO-C").replace("NOD", "NO-D")
+    low = j["title"].lower()
+    for w, label in GRADE_WORDS:
+        if w in low:
+            return label
+    for w in ("senior", "lead", "head of", "chief", "director"):
+        if w in low:
+            return "Senior"
+    for w in ("assistant", "junior", "associate"):
+        if w in low:
+            return w.capitalize()
+    return "Not specified"
 
 
 # ---------------------------------------------------------------- sources
@@ -131,9 +203,25 @@ def src_rss(name, url):
     ns = {"a": "http://www.w3.org/2005/Atom"}
     out = []
     for it in root.iter("item"):
-        out.append(job(it.findtext("title", ""), name, "",
-                       it.findtext("link", ""), name,
-                       it.findtext("pubDate", ""), desc=it.findtext("description", "")))
+        raw = it.findtext("description", "") or ""
+        f = fields(raw)
+        title = it.findtext("title", "")
+        org = pick(f, "organization", "department/office", "source", "organisation") or name
+        loc = pick(f, "duty station", "country", "location", "city")
+        if "duty station" in f and f.get("country") and f["country"] not in loc:
+            loc = f"{loc}, {f['country']}"
+        j = job(title, org, loc, it.findtext("link", ""), name,
+                norm_date(pick(f, "posted", "posting date", "date posted") or it.findtext("pubDate", "")),
+                norm_date(pick(f, "deadline", "closing date", "closing", "application deadline")),
+                desc=raw, grade=pick(f, "level", "grade", "category and level"))
+        if not j["deadline"]:
+            m = re.search(r"(?i)(closing date|deadline|apply by|date limite)\W{0,5}(.{0,40})", clean(raw))
+            if m:
+                j["deadline"] = norm_date(m.group(2))
+        if pick(f, "years of experience", "experience") and j["grade"] == "":
+            j["exp"] = pick(f, "years of experience", "experience")
+        j["grade"] = guess_grade(j, raw)
+        out.append(j)
     for it in root.findall("a:entry", ns):
         link = it.find("a:link", ns)
         out.append(job(it.findtext("a:title", "", ns), name, "",
@@ -157,7 +245,7 @@ def matches(j):
     if any(has(k, title) for k in CONFIG["title_keywords"]):
         return True
     # la description ne compte que pour les sources humanitaires (sinon trop de bruit)
-    humanitarian = j["source"].startswith(("ReliefWeb", "UNjobs"))
+    humanitarian = j["source"].startswith(("ReliefWeb", "UN Careers"))
     return humanitarian and any(has(k, text) for k in CONFIG["strong_keywords"])
 
 
@@ -195,16 +283,28 @@ def resolve_chat_id():
     print("  Aucun chat trouvé : envoie /start à ton bot puis relance.")
 
 
+def fmt_date(d):
+    try:
+        return datetime.strptime(d, "%Y-%m-%d").strftime("%d %b %Y")
+    except ValueError:
+        return d or "Not specified"
+
+
 def send(j):
     flag = "🇨🇩 " if priority(j) else ""
+    loc = j["location"] if j["location"] != "Non précisé" else "Not specified"
+    grade = j.get("grade") or "Not specified"
+    if j.get("exp") and grade == "Not specified":
+        grade = f"Not specified ({j['exp']} yrs exp.)"
     lines = [
         f"{flag}<b>{html.escape(j['title'])}</b>",
-        f"🏢 {html.escape(j['org'] or '—')}",
-        f"📍 {html.escape(j['location'])}",
+        f"🏢 <b>Organization:</b> {html.escape(j['org'] or 'Not specified')}",
+        f"🎖 <b>Grade:</b> {html.escape(grade)}",
+        f"📍 <b>Location:</b> {html.escape(loc)}",
+        f"⏳ <b>Deadline:</b> {fmt_date(j['deadline'])}",
+        f"🔗 <b>Apply:</b> {html.escape(j['url'])}",
+        f"<i>Source: {html.escape(j['source'])}</i>",
     ]
-    if j["deadline"]:
-        lines.append(f"⏳ Clôture : {j['deadline']}")
-    lines.append(f"🔗 <a href=\"{html.escape(j['url'])}\">Voir l'offre</a>  ·  <i>{j['source']}</i>")
     tg("sendMessage", chat_id=CHAT_ID, text="\n".join(lines),
        parse_mode="HTML", disable_web_page_preview="true")
     time.sleep(1.1)  # limite Telegram
@@ -228,6 +328,9 @@ def main():
             print(f"✘ {name}: {e}")
             STATUS["sources"][name] = f"erreur: {e}"[:150]
 
+    for j in all_jobs:
+        if not j.get("grade"):
+            j["grade"] = guess_grade(j, j.get("desc", ""))
     uniq, keys = {}, set()
     for j in all_jobs:
         k = (j["title"].lower(), j["org"].lower()) if not j["source"].startswith("ReliefWeb") else j["title"].lower()
@@ -248,12 +351,12 @@ def main():
     sent = 0
     if TOKEN and CHAT_ID:
         to_send = new[: CONFIG["max_per_run"]]
-        if MANUAL and not to_send:  # lancement manuel : on montre quand même les meilleures
-            to_send = relevant[:5]
+        if os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch" and not to_send:
+            to_send = relevant[:5]  # lancement manuel : on montre quand même les meilleures
         try:
             tg("sendMessage", chat_id=CHAT_ID,
-               text=f"✅ Sera AI Jobs Alert : {len(relevant)} offres pertinentes, "
-                    f"{len(new)} nouvelles. Envoi de {len(to_send)} offre(s)…")
+               text=f"✅ <b>Sera AI Jobs Alert</b>\n{len(relevant)} relevant jobs found, "
+                    f"{len(new)} new.\nSending {len(to_send)} job(s)…", parse_mode="HTML")
         except Exception as e:
             STATUS["telegram"].append(f"message refusé: {e}"[:200])
         for j in to_send:
@@ -275,7 +378,7 @@ def main():
 
     # page web : on garde les 300 plus récentes
     old = json.loads(JOBS_FILE.read_text()).get("jobs", []) if JOBS_FILE.exists() else []
-    allowed = ("ReliefWeb", "UNjobs", "Remotive", "Jobicy")
+    allowed = ("ReliefWeb", "UN Careers", "Remotive", "Jobicy")
     merged = {j["id"]: j for j in old if j["source"].startswith(allowed) and matches(j)}
     merged.update({j["id"]: j for j in relevant})
     jobs = sorted(merged.values(), key=lambda j: j["posted"], reverse=True)[:300]

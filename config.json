@@ -1,5 +1,5 @@
 {
-  "max_per_run": 15,
+  "max_per_run": 80,
   "title_keywords": [
     "information management",
     "im officer",
@@ -115,11 +115,14 @@
     "artificial intelligence"
   ],
   "rss_feeds": {
+    "UN Careers": "https://careers.un.org/jobfeed",
     "ReliefWeb · Information Management": "https://reliefweb.int/jobs/rss.xml?search=information%20management",
     "ReliefWeb · Data & GIS": "https://reliefweb.int/jobs/rss.xml?search=data%20OR%20GIS%20OR%20database",
     "ReliefWeb · M&E / MEAL": "https://reliefweb.int/jobs/rss.xml?search=monitoring%20evaluation%20OR%20MEAL",
     "ReliefWeb · Gestion de l'information": "https://reliefweb.int/jobs/rss.xml?search=gestion%20de%20l%27information%20OR%20donn%C3%A9es",
-    "ReliefWeb · RDC": "https://reliefweb.int/jobs/rss.xml?search=Democratic%20Republic%20of%20the%20Congo",
-    "UNjobs RDC": "https://unjobs.org/duty_stations/cod/rss"
+    "ReliefWeb · AI & Digital": "https://reliefweb.int/jobs/rss.xml?search=%22artificial%20intelligence%22%20OR%20%22machine%20learning%22%20OR%20%22data%20scientist%22",
+    "ReliefWeb · Statistics & Reporting": "https://reliefweb.int/jobs/rss.xml?search=statistics%20OR%20%22reporting%20officer%22%20OR%20%22power%20bi%22",
+    "ReliefWeb · Mapping & DTM": "https://reliefweb.int/jobs/rss.xml?search=mapping%20OR%20DTM%20OR%20%22displacement%20tracking%22",
+    "ReliefWeb · RDC": "https://reliefweb.int/jobs/rss.xml?search=Democratic%20Republic%20of%20the%20Congo"
   }
 }
