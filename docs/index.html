@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sera AI Jobs Alert | Data &amp; Information Management and Systems</title>
+<style>
+  :root{--bg:#0f1720;--card:#17212d;--ink:#e8eef4;--mute:#8fa3b8;--acc:#2fb37a;--flag:#f2c14e}
+  *{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  header{padding:22px 16px 10px;max-width:900px;margin:auto}
+  h1{margin:0;font-size:22px}h1 span{color:var(--acc)}
+  .meta{color:var(--mute);font-size:13px;margin-top:4px}
+  .bar{position:sticky;top:0;background:var(--bg);padding:10px 16px;max-width:900px;margin:auto;display:flex;gap:8px;flex-wrap:wrap}
+  input,select{background:var(--card);color:var(--ink);border:1px solid #2a3a4c;border-radius:8px;padding:9px 11px;font-size:14px}
+  input{flex:1;min-width:180px}
+  label{display:flex;align-items:center;gap:6px;color:var(--mute);font-size:13px}
+  main{max-width:900px;margin:auto;padding:6px 16px 40px}
+  a.card{display:block;background:var(--card);border-radius:10px;padding:13px 15px;margin:9px 0;color:inherit;text-decoration:none;border-left:3px solid transparent}
+  a.card:hover{border-left-color:var(--acc)}
+  a.card.prio{border-left-color:var(--flag)}
+  .t{font-weight:600}.s{color:var(--mute);font-size:13px;margin-top:3px}
+  .tag{display:inline-block;font-size:11px;background:#223244;border-radius:5px;padding:1px 6px;margin-left:6px;color:var(--mute)}
+  .empty{color:var(--mute);text-align:center;padding:40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sera IA <span>Jobs Alert</span></h1>
+  <div class="meta" id="meta">Chargement…</div>
+</header>
+<div class="bar">
+  <input id="q" placeholder="Filtrer : GIS, Goma, UNHCR, Power BI…">
+  <select id="src"><option value="">Toutes les sources</option></select>
+  <label><input type="checkbox" id="prio" style="min-width:0;flex:none"> RDC / Afrique / Humanitaire</label>
+</div>
+<main id="list"></main>
+<script>
+let JOBS=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function render(){
+  const q=$("q").value.toLowerCase().trim(), src=$("src").value, prio=$("prio").checked;
+  const rows=JOBS.filter(j=>(!src||j.source===src)&&(!prio||j.priority>0)&&
+    (!q||`${j.title} ${j.org} ${j.location} ${j.desc}`.toLowerCase().includes(q)));
+  $("list").innerHTML=rows.length?rows.map(j=>`<a class="card ${j.priority?"prio":""}" href="${esc(j.url)}" target="_blank" rel="noopener">
+    <div class="t">${esc(j.title)}<span class="tag">${esc(j.source)}</span></div>
+    <div class="s">🏢 ${esc(j.org||"—")} · 📍 ${esc(j.location)}${j.posted?" · 🗓 "+esc(j.posted):""}${j.deadline?" · ⏳ "+esc(j.deadline):""}</div>
+  </a>`).join(""):'<div class="empty">Aucune offre pour ce filtre.</div>';
+}
+fetch("jobs.json?"+Date.now()).then(r=>r.json()).then(d=>{
+  JOBS=d.jobs||[];
+  $("meta").textContent=`${JOBS.length} offres · mis à jour le ${new Date(d.updated).toLocaleString("fr-FR")}`;
+  [...new Set(JOBS.map(j=>j.source))].sort().forEach(s=>$("src").insertAdjacentHTML("beforeend",`<option>${esc(s)}</option>`));
+  render();
+}).catch(()=>{$("meta").textContent="Pas encore de données : lance le workflow une première fois.";});
+["q","src","prio"].forEach(id=>$(id).addEventListener("input",render));
+</script>
+</body>
+</html>

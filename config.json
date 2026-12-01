@@ -1,0 +1,32 @@
+{
+  "max_per_run": 15,
+  "title_keywords": [
+    "information management", "im officer", "im assistant", "im associate", "im specialist",
+    "information manager", "data", "database", "gis", "geospatial", "mapping",
+    "monitoring and evaluation", "m&e", "meal", "mel officer", "reporting officer",
+    "business intelligence", "power bi", "dashboard", "analyst", "analytics",
+    "artificial intelligence", "machine learning", " ai ", "ai engineer", "ml engineer",
+    "kobo", "odk", "statistic", "information systems", "digital", "gestion de l'information",
+    "gestionnaire de l'information", "données", "suivi-évaluation", "suivi et évaluation", "sig"
+  ],
+  "strong_keywords": [
+    "information management officer", "humanitarian data", "kobotoolbox", "power bi",
+    "arcgis", "qgis", "cluster coordination", "dtm", "displacement tracking", "hdx",
+    "4w", "3w", "gestion de l'information"
+  ],
+  "exclude_keywords": [
+    "senior director", "vice president", "intern unpaid", "sales", "nurse", "driver"
+  ],
+  "priority_keywords": [
+    "congo", "drc", "rdc", "kinshasa", "goma", "bunia", "ituri", "kivu", "lubumbashi",
+    "africa", "afrique", "humanitarian", "humanitaire", "unhcr", "ocha", "iom", "oim",
+    "unicef", "wfp", "pam", "reach", "impact initiatives", "nrc", "cluster", "francophone", "french"
+  ],
+  "reliefweb_queries": [
+    "information management", "data", "GIS", "monitoring evaluation", "gestion de l'information",
+    "artificial intelligence"
+  ],
+  "rss_feeds": {
+    "UNjobs RDC": "https://unjobs.org/duty_stations/cod/rss"
+  }
+}
