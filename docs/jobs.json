@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T19:16+00:00",
+ "updated": "2026-12-01T19:19+00:00",
  "jobs": [
+  {
+   "id": "https://reliefweb.int/job/4240048/ai-business-and-solution-analyst",
+   "title": "AI Business and Solution Analyst",
+   "org": "ReliefWeb · Data & GIS",
+   "location": "Non précisé",
+   "url": "https://reliefweb.int/job/4240048/ai-business-and-solution-analyst",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "Tue, 01 De",
+   "deadline": "",
+   "desc": "Countries: Colombia, United Kingdom of Great Britain and Northern Ireland, United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education,",
+   "priority": 1
+  },
+  {
+   "id": "https://reliefweb.int/job/4240198/data-assistant-gors",
+   "title": "Data Assistant - GORS",
+   "org": "ReliefWeb · RDC",
+   "location": "Non précisé",
+   "url": "https://reliefweb.int/job/4240198/data-assistant-gors",
+   "source": "ReliefWeb · RDC",
+   "posted": "Thu, 26 No",
+   "deadline": "",
+   "desc": "Country: Democratic Republic of the Congo Organization: Global Emergency Group Closing date: 11 Dec 2026 Location: Tshopo Province with travel within or to other provinces as necessary and visit to Kisangani Office Length of contract: 3 months with possibility of extension Hourly Rate: Competitive for DRC Start Date : ASAP Background Global Outbreak Response Support (GORS) delivered by Global Emergency Group, Inc. (GEG), under a cooperative agreement with the U.S. Department of State's Bureau of Global Health Security and Diplomacy (GHSD), provides rapid activation, surge response, and transit",
+   "priority": 4
+  },
   {
    "id": "https://www.arbeitnow.com/jobs/companies/eleqtron-gmbh/working-student-content-creation-design-hamburg-324382",
    "title": "Working Student Content Creation & Design (f/m/d)",
@@ -11,7 +35,7 @@
    "posted": "2026-12-01",
    "deadline": "",
    "desc": "eleQtron develops and operates full-stack quantum computers based on trapped-ion technology. Quantum computing is a new computing paradigm rapidly approaching commercial viability. Our unique approach combines laser-cooled trapped ions with microwave control and tailored magnetic fields. Our next-generation computing machines under development will be able to find solutions to problems that are out of reach today, thus enabling new innovative products and services for a brighter future. About the Role : Quantum computing is complex. Great communication makes it understandable – without oversim",
-   "priority": 1
+   "priority": 0
   },
   {
    "id": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/junior-digital-marketing-manager-munich-184892",
@@ -23,7 +47,7 @@
    "posted": "2026-12-01",
    "deadline": "",
    "desc": "Junior Digital Marketing Manager (m/w/d) – München Du hast erste Berufserfahrung im Online Marketing gesammelt und möchtest dich im Digital Marketing weiterentwickeln? Dann bist du bei uns richtig. Cyrus Digital ist eine der führenden Boutique-Agenturen für Performance Marketing im E-Commerce. Wir betreuen renommierte D2C-Brands – darunter Luxusbetten24, Pammys, Freiluftkind und viele mehr. Im Herzen Schwabings bilden wir dich von Grund auf aus: Rund ein Jahr Erfahrung in einem beliebigen Bereich des Online Marketings genügt – den Rest bringen wir dir bei, strukturiert und unter direkter Anlei",
-   "priority": 1
+   "priority": 0
   },
   {
    "id": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/senior-strategy-analyst-bristol-173806",
@@ -47,7 +71,7 @@
    "posted": "2026-12-01",
    "deadline": "",
    "desc": "La nouvelle scène de l'indépendance musicale PUSH. développe une plateforme dédiée à la connexion entre artistes, labels et auditeurs pour faire émerger la prochaine génération de talents. Plus de 50 professionnels et labels utilisent déjà l'outil, parmi lesquels Warner Chappell, Wagram et Play Two. L'ambition de l'entreprise est de bâtir un écosystème complet pour les artistes indépendants et de repenser le développement des talents. Vos missions En tant que chef de projet digital, vous participez activement au déploiement des projets de la plateforme au sein d'une équipe à Paris avec un form",
-   "priority": 1
+   "priority": 0
   },
   {
    "id": "https://jobicy.com/jobs/165316-principal-statistical-programmer",
@@ -707,6 +731,30 @@
    "posted": "2026-12-01",
    "deadline": "",
    "desc": "<div class=\"content-intro\"><p><strong>About WPP Media</strong></p> <p>WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence, and world-class partnerships – all united by our pioneering agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity, and deliver transformational growth. </p> <p>WPP Media is WPP's AI-driven media operating unit, bringing together media, data, and partnerships to deliver creative personalisation at scale. Connected through WPP Open and powered by Open Intelligence, clie",
+   "priority": 0
+  },
+  {
+   "id": "https://jobicy.com/jobs/165277-lead-engineer-ai-native-email-app",
+   "title": "Lead Engineer - AI-Native Email App",
+   "org": "BJAK",
+   "location": "Hong Kong",
+   "url": "https://jobicy.com/jobs/165277-lead-engineer-ai-native-email-app",
+   "source": "Jobicy",
+   "posted": "2026-12-01",
+   "deadline": "",
+   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
+   "priority": 0
+  },
+  {
+   "id": "https://jobicy.com/jobs/165274-engineering-manager-ai-native-email-app",
+   "title": "Engineering Manager - AI-Native Email App",
+   "org": "BJAK",
+   "location": "Hong Kong",
+   "url": "https://jobicy.com/jobs/165274-engineering-manager-ai-native-email-app",
+   "source": "Jobicy",
+   "posted": "2026-12-01",
+   "deadline": "",
+   "desc": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform…",
    "priority": 0
   },
   {
