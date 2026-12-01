@@ -152,8 +152,11 @@ def matches(j):
     title = j["title"].lower()
     if any(has(x, title) for x in CONFIG["exclude_keywords"]):
         return False
-    return any(has(k, title) for k in CONFIG["title_keywords"]) or \
-        any(has(k, text) for k in CONFIG["strong_keywords"])
+    if any(has(k, title) for k in CONFIG["title_keywords"]):
+        return True
+    # la description ne compte que pour les sources humanitaires (sinon trop de bruit)
+    humanitarian = j["source"].startswith(("ReliefWeb", "UNjobs"))
+    return humanitarian and any(has(k, text) for k in CONFIG["strong_keywords"])
 
 
 def priority(j):
@@ -214,10 +217,12 @@ def main():
         except Exception as e:  # une source en panne ne bloque pas les autres
             print(f"✘ {name}: {e}")
 
-    uniq = {}
+    uniq, keys = {}, set()
     for j in all_jobs:
-        if j["url"] and matches(j):
-            uniq.setdefault(j["id"], j)
+        k = (j["title"].lower(), j["org"].lower()) if not j["source"].startswith("ReliefWeb") else j["title"].lower()
+        if j["url"] and matches(j) and j["id"] not in uniq and k not in keys:
+            uniq[j["id"]] = j
+            keys.add(k)
     relevant = sorted(uniq.values(), key=lambda j: j["posted"], reverse=True)
     relevant.sort(key=priority, reverse=True)  # RDC/Afrique d'abord, puis plus récentes
     print(f"→ {len(relevant)} offres pertinentes")
@@ -248,7 +253,8 @@ def main():
 
     # page web : on garde les 300 plus récentes
     old = json.loads(JOBS_FILE.read_text()).get("jobs", []) if JOBS_FILE.exists() else []
-    merged = {j["id"]: j for j in old}
+    allowed = ("ReliefWeb", "UNjobs", "Remotive", "Jobicy")
+    merged = {j["id"]: j for j in old if j["source"].startswith(allowed) and matches(j)}
     merged.update({j["id"]: j for j in relevant})
     jobs = sorted(merged.values(), key=lambda j: j["posted"], reverse=True)[:300]
     for j in jobs:
