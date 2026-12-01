@@ -17,7 +17,7 @@ Tourne gratuitement sur **GitHub Actions** (3 fois par jour) — aucun serveur �
 
 1. **Régénère ton token** : dans @BotFather → `/revoke` → choisis ton bot. Garde le nouveau token.
 2. Ouvre ton bot dans Telegram et envoie-lui **/start** (sinon il ne peut pas t'écrire).
-3. Crée un dépôt GitHub (ex. `sera-jobs-alert`) et dépose tous ces fichiers.
+3. Crée un dépôt GitHub (ex. `Sera-AI-Jobs-Alert-`) et dépose tous ces fichiers.
 4. Dépôt → **Settings → Secrets and variables → Actions → New repository secret** :
    - `TELEGRAM_BOT_TOKEN` = le nouveau token
    - `TELEGRAM_CHAT_ID` = *(optionnel)* ton ID ; sinon il est détecté tout seul après ton /start

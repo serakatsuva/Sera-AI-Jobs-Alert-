@@ -142,19 +142,24 @@ def src_rss(name, url):
 
 
 # ---------------------------------------------------------------- filtre
+def has(word, text):
+    """Mot entier uniquement : 'iom' ne matche pas 'biométrie'."""
+    return re.search(r"(?<![\w])" + re.escape(word.lower()) + r"(?![\w])", text) is not None
+
+
 def matches(j):
     text = f"{j['title']} {j['desc']}".lower()
     title = j["title"].lower()
-    if any(x.lower() in title for x in CONFIG["exclude_keywords"]):
+    if any(has(x, title) for x in CONFIG["exclude_keywords"]):
         return False
-    return any(k.lower() in title for k in CONFIG["title_keywords"]) or \
-        any(k.lower() in text for k in CONFIG["strong_keywords"])
+    return any(has(k, title) for k in CONFIG["title_keywords"]) or \
+        any(has(k, text) for k in CONFIG["strong_keywords"])
 
 
 def priority(j):
     """Met en avant RDC / Afrique / humanitaire."""
     t = f"{j['title']} {j['location']} {j['org']} {j['desc']}".lower()
-    return sum(1 for k in CONFIG["priority_keywords"] if k.lower() in t)
+    return sum(1 for k in CONFIG["priority_keywords"] if has(k, t))
 
 
 # ---------------------------------------------------------------- telegram
@@ -196,7 +201,7 @@ def send(j):
 # ---------------------------------------------------------------- main
 def main():
     sources = [("ReliefWeb", src_reliefweb), ("Remotive", src_remotive),
-               ("Jobicy", src_jobicy), ("Arbeitnow", src_arbeitnow)]
+               ("Jobicy", src_jobicy)]
     for name, url in CONFIG.get("rss_feeds", {}).items():
         sources.append((name, lambda n=name, u=url: src_rss(n, u)))
 
