@@ -17,10 +17,11 @@
  },
  "telegram": [],
  "bot": "SeraIAJobsAlertIMs_bot",
- "updates_count": 3,
+ "updates_count": 6,
  "chat_id_found": true,
- "relevant": 58,
- "new": 0,
- "sent": 3,
- "at": "2026-12-01T19:57+00:00"
+ "reminders": 2,
+ "relevant": 63,
+ "new": 6,
+ "sent": 6,
+ "at": "2026-12-01T20:17+00:00"
 }

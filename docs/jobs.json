@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:57+00:00",
+ "updated": "2026-12-01T20:17+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -753,6 +753,84 @@
    "posted": "",
    "deadline": "2026-12-01",
    "desc": "Level : I-1 Job ID : 288158 Job Network : Job Family : Economic Affairs Department/Office : United Nations Conference on Trade and Development Duty Station : GENEVA Staffing Exercise : undefined Posted Date : 11/16/2026 00:00:00 AM (New York time) Deadline : 12/01/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-5",
+   "id": "https://careers.un.org/jobSearchDescription/289094?language=en",
+   "title": "INFORMATION SYSTEMS ASSISTANT",
+   "org": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "ABYEI",
+   "url": "https://careers.un.org/jobSearchDescription/289094?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-02",
+   "desc": "Level : G-5 Job ID : 289094 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Posted Date : 11/25/2026 00:00:00 AM (New York time) Deadline : 12/02/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-5",
+   "id": "https://careers.un.org/jobSearchDescription/289223?language=en",
+   "title": "INFORMATION SYSTEMS ASSISTANT",
+   "org": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "ABYEI",
+   "url": "https://careers.un.org/jobSearchDescription/289223?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-05",
+   "desc": "Level : G-5 Job ID : 289223 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Posted Date : 11/29/2026 00:00:00 AM (New York time) Deadline : 12/05/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/287105?language=en",
+   "title": "Data Specialist",
+   "org": "Resident Coordinator System",
+   "location": "POHNPEI (PONAPE)",
+   "url": "https://careers.un.org/jobSearchDescription/287105?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-18",
+   "desc": "Level : P-3 Job ID : 287105 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : POHNPEI (PONAPE) Staffing Exercise : undefined Posted Date : 11/18/2026 00:00:00 AM (New York time) Deadline : 12/18/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "I-1",
+   "id": "https://careers.un.org/jobSearchDescription/287574?language=en",
+   "title": "Intern - Data Analysis and Visualization",
+   "org": "United Nations Office at Geneva",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/287574?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-27",
+   "desc": "Level : I-1 Job ID : 287574 Job Network : Job Family : Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Posted Date : 11/12/2026 00:00:00 AM (New York time) Deadline : 12/27/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/286086?language=en",
+   "title": "Data Analyst",
+   "org": "Resident Coordinator System",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/286086?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-05",
+   "desc": "Level : P-3 Job ID : 286086 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : NEW YORK Staffing Exercise : undefined Posted Date : 10/21/2026 00:00:00 AM (New York time) Deadline : 12/05/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-4",
+   "id": "https://careers.un.org/jobSearchDescription/289035?language=en",
+   "title": "Data Specialist",
+   "org": "Resident Coordinator System",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/289035?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-09",
+   "desc": "Level : P-4 Job ID : 289035 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : NEW YORK Staffing Exercise : undefined Posted Date : 11/25/2026 00:00:00 AM (New York time) Deadline : 01/09/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
