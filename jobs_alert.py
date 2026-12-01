@@ -302,23 +302,49 @@ def fmt_date(d):
         return d or "Not specified"
 
 
+ICON_URL = os.getenv("ICON_URL") or \
+    f"https://raw.githubusercontent.com/{os.getenv('GITHUB_REPOSITORY', 'serakatsuva/Sera-AI-Jobs-Alert-')}/main/docs/icon.png"
+ICON_ID = None  # réutilisé après le premier envoi (plus rapide)
+
+
 def send(j):
+    global ICON_ID
     flag = "🇨🇩 " if priority(j) else ""
     loc = j["location"] if j["location"] != "Non précisé" else "Not specified"
     grade = j.get("grade") or "Not specified"
-    if j.get("exp") and grade == "Not specified":
-        grade = f"Not specified ({j['exp']} yrs exp.)"
     lines = [
         f"{flag}<b>{html.escape(j['title'])}</b>",
+        "",
         f"🏢 <b>Organization:</b> {html.escape(j['org'] or 'Not specified')}",
         f"🎖 <b>Grade:</b> {html.escape(grade)}",
         f"📍 <b>Location:</b> {html.escape(loc)}",
         f"⏳ <b>Deadline:</b> {fmt_date(j['deadline'])}",
         f"🔗 <b>Apply:</b> {html.escape(j['url'])}",
-        f"<i>Source: {html.escape(j['source'])}</i>",
+        f"📰 <b>Source:</b> {html.escape(j['source'])}",
+        "",
+        "<i>🍀 Ser@ AI EXPERT wishes you good luck with your application!</i>",
     ]
-    tg("sendMessage", chat_id=CHAT_ID, text="\n".join(lines),
-       parse_mode="HTML", disable_web_page_preview="true")
+    caption = "\n".join(lines)
+    if len(caption) > 1024:  # limite Telegram pour une légende de photo
+        lines[0] = f"{flag}<b>{html.escape(j['title'][:150])}</b>"
+        lines[6] = f"🔗 <b>Apply:</b> <a href=\"{html.escape(j['url'])}\">open the job</a>"
+        caption = "\n".join(lines)
+    share_text = f"{j['title']} – {grade} – {loc} – Deadline: {fmt_date(j['deadline'])}\nShared via Ser@ AI EXPERT Jobs Alert"
+    share = "https://t.me/share/url?" + urllib.parse.urlencode({"url": j["url"], "text": share_text})
+    keyboard = json.dumps({"inline_keyboard": [[
+        {"text": "🔗 Apply", "url": j["url"]},
+        {"text": "📤 Share", "url": share},
+    ]]})
+    try:
+        r = tg("sendPhoto", chat_id=CHAT_ID, photo=ICON_ID or ICON_URL, caption=caption,
+               parse_mode="HTML", reply_markup=keyboard)
+        photos = r.get("result", {}).get("photo") or []
+        if photos and not ICON_ID:
+            ICON_ID = photos[-1]["file_id"]
+    except Exception as e:  # si l'icône ne passe pas, on envoie le texte seul
+        STATUS["telegram"].append(f"photo refusée, texte envoyé: {e}"[:200])
+        tg("sendMessage", chat_id=CHAT_ID, text=caption, parse_mode="HTML",
+           disable_web_page_preview="true", reply_markup=keyboard)
     time.sleep(1.1)  # limite Telegram
 
 
@@ -363,8 +389,8 @@ def main():
     sent = 0
     if TOKEN and CHAT_ID:
         to_send = new[: CONFIG["max_per_run"]]
-        if os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch" and not to_send:
-            to_send = relevant[:5]  # lancement manuel : on montre quand même les meilleures
+        if MANUAL and not to_send:  # lancement manuel / mise à jour : aperçu des meilleures
+            to_send = relevant[:3]
         try:
             tg("sendMessage", chat_id=CHAT_ID,
                text=f"✅ <b>Sera AI Jobs Alert</b>\n{len(relevant)} relevant jobs found, "
