@@ -124,5 +124,6 @@
     "ReliefWeb · Statistics & Reporting": "https://reliefweb.int/jobs/rss.xml?search=statistics%20OR%20%22reporting%20officer%22%20OR%20%22power%20bi%22",
     "ReliefWeb · Mapping & DTM": "https://reliefweb.int/jobs/rss.xml?search=mapping%20OR%20DTM%20OR%20%22displacement%20tracking%22",
     "ReliefWeb · RDC": "https://reliefweb.int/jobs/rss.xml?search=Democratic%20Republic%20of%20the%20Congo"
-  }
+  },
+  "resend_version": 1
 }
