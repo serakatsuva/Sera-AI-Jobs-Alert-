@@ -26,7 +26,7 @@ TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 RELIEFWEB_APPNAME = os.getenv("RELIEFWEB_APPNAME", "").strip()
 UA = "SeraJobsAlert/1.0 (+https://github.com)"
-MANUAL = os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch"
+MANUAL = os.getenv("GITHUB_EVENT_NAME") in ("workflow_dispatch", "push")
 STATUS = {"token_present": bool(TOKEN), "chat_id_secret": bool(CHAT_ID), "sources": {}, "telegram": []}
 
 
