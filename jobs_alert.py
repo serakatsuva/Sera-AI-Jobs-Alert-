@@ -296,7 +296,7 @@ CHANNEL = os.getenv("TELEGRAM_CHANNEL", "").strip()          # ex. @SeraAIJobs (
 OWNER = CHAT_ID                                               # reçoit le rapport technique
 BOT_USERNAME = os.getenv("BOT_USERNAME", "SeraIAJobsAlertIMs_bot")
 PAGE_URL = "https://serakatsuva.github.io/Sera-AI-Jobs-Alert-/"
-PROFILE_VERSION = "3"
+PROFILE_VERSION = "4"
 
 
 def load(path, default):
@@ -327,7 +327,7 @@ def setup_profile():
     cmds = [("start", "Subscribe to job alerts"), ("latest", "Latest jobs"),
             ("closing", "Jobs closing within 3 days"), ("drc", "Jobs in DRC / Africa / humanitarian"),
             ("search", "Search jobs, e.g. /search GIS"), ("filter", "Only get alerts matching keywords"),
-            ("web", "Open the jobs website"), ("stop", "Unsubscribe"), ("help", "How it works")]
+("stop", "Unsubscribe"), ("help", "How it works")]
     tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in cmds]))
     tg("setMyShortDescription", short_description=(
         "Free alerts for Data, Information Management, GIS, M&E and AI jobs — UN, NGOs & humanitarian. By Ser@ AI EXPERT."))
@@ -349,7 +349,7 @@ WELCOME = (
     "/search <i>keyword</i> — e.g. <code>/search GIS Goma</code>\n"
     "/filter <i>keywords</i> — only get alerts matching them, e.g. <code>/filter GIS, P-3</code> "
     "(<code>/filter off</code> to get everything)\n"
-    "/web — all jobs on the website\n/stop — unsubscribe\n\n"
+    "/stop — unsubscribe\n\n"
     "<i>Alerts are checked every 4 hours. Replies to commands may take up to 15 minutes.</i>"
 )
 
@@ -376,7 +376,7 @@ def send_list(chat, jobs, empty, n=5):
     for j in jobs[:n]:
         send(j, chat)
     if len(jobs) > n:
-        say(chat, f"…and {len(jobs) - n} more on the website 👉 {PAGE_URL}")
+        say(chat, f"…and {len(jobs) - n} more. Use /search with a keyword to narrow down, e.g. <code>/search GIS</code>")
 
 
 def handle_updates(open_jobs):
@@ -440,8 +440,6 @@ def handle_updates(open_jobs):
                     SUBS[cid]["kw"] = [k.strip() for k in re.split(r"[,;]", arg) if k.strip()][:10]
                     say(chat, "✅ You'll only receive jobs matching: <b>" +
                         html.escape(", ".join(SUBS[cid]["kw"])) + "</b>\n(<code>/filter off</code> to get everything)")
-            elif cmd == "/web":
-                say(chat, f"🌐 All open jobs, with filters by grade, source and deadline:\n{PAGE_URL}")
             else:
                 say(chat, WELCOME if cmd == "/help" else
                     "I didn't understand 🤔. Try /latest, /search GIS, or /help.")
