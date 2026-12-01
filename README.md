@@ -29,12 +29,19 @@ Tourne gratuitement sur **GitHub Actions** (toutes les 4 heures (6 fois par jour
 Au premier lancement tu reçois un message de bienvenue puis les 15 offres les plus
 pertinentes ; ensuite seulement les **nouvelles**.
 
-## Personnaliser
-Tout se règle dans `config.json` : mots-clés, exclusions, mots prioritaires (🇨🇩),
-nombre max d'alertes par passage, flux RSS supplémentaires.
-Horaires : `.github/workflows/jobs.yml` (ligne `cron`, en UTC).
+## Bot public : commandes
+Toute personne qui envoie **/start** au bot est abonnée. Commandes disponibles :
+`/latest` · `/closing` · `/drc` · `/search GIS Goma` · `/filter GIS, P-3` (`/filter off`) · `/web` · `/stop` · `/help`
 
-## Tester en local
-```bash
-TELEGRAM_BOT_TOKEN=xxx python jobs_alert.py
-```
+- Les nouvelles offres sont vérifiées **toutes les 4 heures** (`jobs.yml`).
+- Les commandes reçoivent une réponse **dans les 15 minutes** (`commands.yml`).
+- Un utilisateur qui bloque le bot est retiré automatiquement.
+
+### Canal Telegram (optionnel, conseillé pour beaucoup d'abonnés)
+1. Crée un canal public, par exemple `@SeraAIJobs`.
+2. Ajoute le bot comme **administrateur** du canal.
+3. Ajoute le secret `TELEGRAM_CHANNEL` = `@SeraAIJobs`.
+
+## Personnaliser
+Tout se règle dans `config.json` : mots-clés, exclusions, mots prioritaires,
+nombre max d'alertes par passage, flux RSS supplémentaires.

@@ -42,6 +42,7 @@ CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 RELIEFWEB_APPNAME = os.getenv("RELIEFWEB_APPNAME", "").strip()
 UA = "SeraJobsAlert/1.0 (+https://github.com)"
 MANUAL = os.getenv("GITHUB_EVENT_NAME") in ("workflow_dispatch", "push")
+COMMANDS_ONLY = "--commands" in sys.argv
 STATUS = {"token_present": bool(TOKEN), "chat_id_secret": bool(CHAT_ID), "sources": {}, "telegram": []}
 
 
@@ -288,25 +289,192 @@ def tg(method, **params):
         time.sleep(3 * (attempt + 1))
 
 
-def resolve_chat_id():
-    global CHAT_ID
-    if CHAT_ID or not TOKEN:
-        return
+# ---------------------------------------------------------------- bot public
+SUBS_FILE = ROOT / "data" / "subscribers.json"
+OFFSET_FILE = ROOT / "data" / "tg_offset.json"
+CHANNEL = os.getenv("TELEGRAM_CHANNEL", "").strip()          # ex. @SeraAIJobs (optionnel)
+OWNER = CHAT_ID                                               # reçoit le rapport technique
+BOT_USERNAME = os.getenv("BOT_USERNAME", "SeraIAJobsAlertIMs_bot")
+PAGE_URL = "https://serakatsuva.github.io/Sera-AI-Jobs-Alert-/"
+PROFILE_VERSION = "3"
+
+
+def load(path, default):
     try:
-        me = tg("getMe").get("result", {})
-        STATUS["bot"] = me.get("username")
-        upd = tg("getUpdates").get("result", [])
-    except Exception as e:
-        STATUS["telegram"].append(f"token refusé par Telegram: {e}"[:200])
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return default
+
+
+def save(path, data):
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+SUBS = load(SUBS_FILE, {})        # {chat_id: {"name":…, "since":…, "kw": […]}}
+
+
+def say(chat, text, **kw):
+    return tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML",
+              disable_web_page_preview="true", **kw)
+
+
+def setup_profile():
+    """Description, commandes et texte 'About' du bot (une seule fois par version)."""
+    flag = ROOT / "data" / "bot_profile.txt"
+    if flag.exists() and flag.read_text().strip() == PROFILE_VERSION:
         return
-    STATUS["updates_count"] = len(upd)
-    for u in reversed(upd):
-        msg = u.get("message") or u.get("channel_post") or {}
-        if msg.get("chat", {}).get("id"):
-            CHAT_ID = str(msg["chat"]["id"])
-            print(f"  Chat ID détecté : {CHAT_ID} (ajoute-le en secret TELEGRAM_CHAT_ID)")
-            return
-    print("  Aucun chat trouvé : envoie /start à ton bot puis relance.")
+    cmds = [("start", "Subscribe to job alerts"), ("latest", "Latest jobs"),
+            ("closing", "Jobs closing within 3 days"), ("drc", "Jobs in DRC / Africa / humanitarian"),
+            ("search", "Search jobs, e.g. /search GIS"), ("filter", "Only get alerts matching keywords"),
+            ("web", "Open the jobs website"), ("stop", "Unsubscribe"), ("help", "How it works")]
+    tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in cmds]))
+    tg("setMyShortDescription", short_description=(
+        "Free alerts for Data, Information Management, GIS, M&E and AI jobs — UN, NGOs & humanitarian. By Ser@ AI EXPERT."))
+    tg("setMyDescription", description=(
+        "🌍 Ser@ AI EXPERT Jobs Alert\n\n"
+        "Get new job offers in Data, Information Management, GIS, M&E/MEAL, Statistics and AI, "
+        "from the UN, NGOs and humanitarian organisations (ReliefWeb, UN Careers and more).\n\n"
+        "✅ Grade, location, deadline and apply link\n⏰ Deadline reminders\n🔎 Search and keyword filters\n\n"
+        "Press START to subscribe — it's free."))
+    flag.write_text(PROFILE_VERSION)
+
+
+WELCOME = (
+    "👋 <b>Welcome to Ser@ AI EXPERT Jobs Alert!</b>\n\n"
+    "You are now subscribed ✅. You'll receive new jobs in <b>Data, Information Management, GIS, "
+    "M&E/MEAL, Statistics and AI</b> from the UN, NGOs and humanitarian organisations.\n\n"
+    "<b>Commands</b>\n"
+    "/latest — latest jobs\n/closing — closing within 3 days\n/drc — DRC, Africa & humanitarian\n"
+    "/search <i>keyword</i> — e.g. <code>/search GIS Goma</code>\n"
+    "/filter <i>keywords</i> — only get alerts matching them, e.g. <code>/filter GIS, P-3</code> "
+    "(<code>/filter off</code> to get everything)\n"
+    "/web — all jobs on the website\n/stop — unsubscribe\n\n"
+    "<i>Alerts are checked every 4 hours. Replies to commands may take up to 15 minutes.</i>"
+)
+
+
+def wants(chat, j):
+    """Filtres personnels (/filter)."""
+    kws = SUBS.get(str(chat), {}).get("kw") or []
+    if not kws:
+        return True
+    t = f"{j['title']} {j['org']} {j['location']} {j.get('grade', '')}".lower()
+    return any(k.lower() in t for k in kws)
+
+
+def search(jobs, words):
+    words = [w for w in words.lower().split() if w]
+    return [j for j in jobs if all(
+        w in f"{j['title']} {j['org']} {j['location']} {j.get('grade', '')}".lower() for w in words)]
+
+
+def send_list(chat, jobs, empty, n=5):
+    if not jobs:
+        say(chat, empty)
+        return
+    for j in jobs[:n]:
+        send(j, chat)
+    if len(jobs) > n:
+        say(chat, f"…and {len(jobs) - n} more on the website 👉 {PAGE_URL}")
+
+
+def handle_updates(open_jobs):
+    """Lit les messages reçus par le bot et répond aux commandes."""
+    offset = load(OFFSET_FILE, {}).get("offset", 0)
+    try:
+        upd = tg("getUpdates", offset=offset, timeout=0,
+                 allowed_updates=json.dumps(["message", "my_chat_member"])).get("result", [])
+    except Exception as e:
+        STATUS["telegram"].append(f"getUpdates: {e}"[:200])
+        return
+    STATUS["updates"] = len(upd)
+    newest = sorted(open_jobs, key=lambda j: j["posted"], reverse=True)
+    done = set()  # une seule réponse par commande et par personne à chaque passage
+    for u in upd:
+        offset = max(offset, u["update_id"] + 1)
+        mcm = u.get("my_chat_member")
+        if mcm and mcm.get("new_chat_member", {}).get("status") in ("kicked", "left"):
+            SUBS.pop(str(mcm["chat"]["id"]), None)
+            continue
+        msg = u.get("message") or {}
+        chat = msg.get("chat", {}).get("id")
+        text = (msg.get("text") or "").strip()
+        if not chat or not text:
+            continue
+        cid = str(chat)
+        cmd, _, arg = text.partition(" ")
+        cmd = cmd.split("@")[0].lower()
+        if (cid, cmd, arg) in done:
+            continue
+        done.add((cid, cmd, arg))
+        try:
+            if cmd == "/start":
+                if cid not in SUBS:
+                    SUBS[cid] = {"name": msg["chat"].get("first_name") or msg["chat"].get("title", ""),
+                                 "since": TODAY.isoformat(), "kw": []}
+                say(chat, WELCOME)
+                send_list(chat, open_jobs, "No open jobs right now — you'll be notified soon.", n=3)
+            elif cmd == "/stop":
+                SUBS.pop(cid, None)
+                say(chat, "You are unsubscribed 👋. Send /start anytime to subscribe again.")
+            elif cmd == "/latest":
+                send_list(chat, newest, "No open jobs right now.")
+            elif cmd == "/closing":
+                soon = sorted([j for j in open_jobs if (days_left(j) is not None and days_left(j) <= 3)],
+                              key=lambda j: j["deadline"])
+                send_list(chat, soon, "No jobs closing in the next 3 days.")
+            elif cmd == "/drc":
+                send_list(chat, [j for j in newest if priority(j)], "No DRC/Africa/humanitarian jobs right now.")
+            elif cmd == "/search":
+                if not arg:
+                    say(chat, "Type a keyword after /search, e.g. <code>/search GIS Goma</code>")
+                else:
+                    send_list(chat, search(newest, arg), f"No open job matches “{html.escape(arg)}”. Try another keyword.")
+            elif cmd == "/filter":
+                SUBS.setdefault(cid, {"name": "", "since": TODAY.isoformat(), "kw": []})
+                if not arg or arg.lower() in ("off", "none", "all"):
+                    SUBS[cid]["kw"] = []
+                    say(chat, "✅ Filter removed: you'll receive <b>all</b> jobs.")
+                else:
+                    SUBS[cid]["kw"] = [k.strip() for k in re.split(r"[,;]", arg) if k.strip()][:10]
+                    say(chat, "✅ You'll only receive jobs matching: <b>" +
+                        html.escape(", ".join(SUBS[cid]["kw"])) + "</b>\n(<code>/filter off</code> to get everything)")
+            elif cmd == "/web":
+                say(chat, f"🌐 All open jobs, with filters by grade, source and deadline:\n{PAGE_URL}")
+            else:
+                say(chat, WELCOME if cmd == "/help" else
+                    "I didn't understand 🤔. Try /latest, /search GIS, or /help.")
+        except urllib.error.HTTPError as e:
+            if e.code == 403:
+                SUBS.pop(cid, None)
+        except Exception as e:
+            STATUS["telegram"].append(f"commande {cmd}: {e}"[:200])
+    save(OFFSET_FILE, {"offset": offset})
+
+
+def broadcast(jobs, header=""):
+    """Envoie chaque offre à tous les abonnés (selon leurs filtres) et au canal."""
+    sent = 0
+    for j in jobs:
+        if CHANNEL:
+            try:
+                send(j, CHANNEL, header)
+            except Exception as e:
+                STATUS["telegram"].append(f"canal: {e}"[:200])
+        for cid in list(SUBS):
+            if not wants(cid, j):
+                continue
+            try:
+                send(j, cid, header)
+                sent += 1
+            except urllib.error.HTTPError as e:
+                if e.code in (403, 400):  # bot bloqué / chat supprimé
+                    SUBS.pop(cid, None)
+            except Exception as e:
+                STATUS["telegram"].append(f"envoi {cid}: {e}"[:200])
+        time.sleep(1)
+    return sent
 
 
 def fmt_date(d):
@@ -328,7 +496,7 @@ def urgency(j):
     return " — 🔥 <b>closes today!</b>" if d == 0 else f" — 🔥 <b>{d} day{'s' if d > 1 else ''} left</b>"
 
 
-def send(j, header=""):
+def send(j, chat, header=""):
     global ICON_ID
     flag = ""
     loc = j["location"] if j["location"] != "Non précisé" else "Not specified"
@@ -350,27 +518,34 @@ def send(j, header=""):
         lines[0] = f"{flag}<b>{html.escape(j['title'][:150])}</b>"
         lines[6] = f"🔗 <b>Apply:</b> <a href=\"{html.escape(j['url'])}\">open the job</a>"
         caption = "\n".join(lines)
-    share_text = f"{j['title']} – {grade} – {loc} – Deadline: {fmt_date(j['deadline'])}\nShared via Ser@ AI EXPERT Jobs Alert"
+    share_text = f"{j['title']} – {grade} – {loc} – Deadline: {fmt_date(j['deadline'])}\n\n🤖 Get free job alerts: https://t.me/{BOT_USERNAME}"
     share = "https://t.me/share/url?" + urllib.parse.urlencode({"url": j["url"], "text": share_text})
     keyboard = json.dumps({"inline_keyboard": [[
         {"text": "🔗 Apply", "url": j["url"]},
         {"text": "📤 Share", "url": share},
     ]]})
     try:
-        r = tg("sendPhoto", chat_id=CHAT_ID, photo=ICON_ID or ICON_URL, caption=caption,
+        r = tg("sendPhoto", chat_id=chat, photo=ICON_ID or ICON_URL, caption=caption,
                parse_mode="HTML", reply_markup=keyboard)
         photos = r.get("result", {}).get("photo") or []
         if photos and not ICON_ID:
             ICON_ID = photos[-1]["file_id"]
     except Exception as e:  # si l'icône ne passe pas, on envoie le texte seul
+        if isinstance(e, urllib.error.HTTPError) and e.code in (400, 403):
+            if e.code == 403:
+                raise  # utilisateur qui a bloqué le bot
         STATUS["telegram"].append(f"photo refusée, texte envoyé: {e}"[:200])
-        tg("sendMessage", chat_id=CHAT_ID, text=caption, parse_mode="HTML",
+        tg("sendMessage", chat_id=chat, text=caption, parse_mode="HTML",
            disable_web_page_preview="true", reply_markup=keyboard)
-    time.sleep(1.1)  # limite Telegram
+    time.sleep(0.05)  # limite Telegram (30 messages/seconde au total)
 
 
 # ---------------------------------------------------------------- main
 def main():
+    if COMMANDS_ONLY:  # mode rapide : on répond aux commandes avec les offres déjà connues
+        relevant = [j for j in load(JOBS_FILE, {}).get("jobs", []) if not expired(j)]
+        relevant.sort(key=priority, reverse=True)
+        return finish(relevant)
     sources = [("ReliefWeb", src_reliefweb), ("Remotive", src_remotive),
                ("Jobicy", src_jobicy)]
     for name, url in CONFIG.get("rss_feeds", {}).items():
@@ -400,58 +575,45 @@ def main():
     relevant = sorted(uniq.values(), key=lambda j: j["posted"], reverse=True)
     relevant.sort(key=priority, reverse=True)  # RDC/Afrique d'abord, puis plus récentes
     print(f"→ {len(relevant)} offres pertinentes")
+    return finish(relevant)
 
-    seen = set(json.loads(SEEN_FILE.read_text())) if SEEN_FILE.exists() else set()
-    first_run = not seen
-    new = [j for j in relevant if j["id"] not in seen]
 
+def finish(relevant):
+    open_jobs = relevant
+    seen = set(load(SEEN_FILE, []))
+    new = [j for j in relevant if j["id"] not in seen][: CONFIG["max_per_run"]]
+    sent = reminders = 0
     if TOKEN:
-        resolve_chat_id()
-    STATUS["chat_id_found"] = bool(CHAT_ID)
-    sent = 0
-    if TOKEN and CHAT_ID:
-        to_send = new[: CONFIG["max_per_run"]]
-        if MANUAL and not to_send:  # lancement manuel / mise à jour : aperçu des meilleures
-            to_send = relevant[:3]
-        if to_send:  # pas de message "rien de neuf" toutes les 4 h
-            try:
-                tg("sendMessage", chat_id=CHAT_ID,
-                   text=f"✅ <b>Ser@ AI EXPERT Jobs Alert</b>\n{len(relevant)} open jobs tracked · "
-                        f"<b>{len(new)} new</b>\nSending {len(to_send)} job(s)…", parse_mode="HTML")
-            except Exception as e:
-                STATUS["telegram"].append(f"message refusé: {e}"[:200])
-        for j in to_send:
-            try:
-                send(j)
-                sent += 1
-                seen.add(j["id"])
-            except Exception as e:
-                print(f"  envoi échoué : {e}")
-                STATUS["telegram"].append(f"envoi échoué: {e}"[:200])
-        # rappel unique 2 jours avant la date limite, pour les postes RDC/Afrique/humanitaires
-        reminded = set(json.loads(REMIND_FILE.read_text())) if REMIND_FILE.exists() else set()
-        for j in relevant:
-            if j["id"] in seen and j["id"] not in reminded and priority(j) and days_left(j) in (1, 2):
-                try:
-                    send(j, header="⏰ <b>REMINDER — deadline approaching</b>\n")
-                    reminded.add(j["id"])
-                    STATUS["reminders"] = STATUS.get("reminders", 0) + 1
-                except Exception as e:
-                    STATUS["telegram"].append(f"rappel échoué: {e}"[:200])
-        REMIND_FILE.parent.mkdir(exist_ok=True)
-        REMIND_FILE.write_text(json.dumps(sorted(reminded)[-2000:], indent=0))
-    else:
-        print("  Telegram non configuré : pas d'envoi.")
-
-    STATUS.update(relevant=len(relevant), new=len(new), sent=sent,
+        try:
+            STATUS["bot"] = tg("getMe").get("result", {}).get("username")
+            setup_profile()
+        except Exception as e:
+            STATUS["telegram"].append(f"profil: {e}"[:200])
+        if OWNER and OWNER not in SUBS:
+            SUBS[OWNER] = {"name": "owner", "since": TODAY.isoformat(), "kw": []}
+        handle_updates(open_jobs)
+        if not COMMANDS_ONLY:
+            sent = broadcast(new)
+            seen |= {j["id"] for j in new}
+            # rappel unique 2 jours avant la date limite (RDC/Afrique/humanitaire)
+            reminded = set(load(REMIND_FILE, []))
+            due = [j for j in relevant if j["id"] in seen and j["id"] not in reminded
+                   and priority(j) and days_left(j) in (1, 2)]
+            reminders = broadcast(due, header="⏰ <b>REMINDER — deadline approaching</b>\n")
+            reminded |= {j["id"] for j in due}
+            save(REMIND_FILE, sorted(reminded)[-2000:])
+        save(SUBS_FILE, SUBS)
+    if not COMMANDS_ONLY:
+        if not TOKEN:
+            seen |= {j["id"] for j in relevant}
+        save(SEEN_FILE, sorted(seen)[-5000:])
+    STATUS.update(relevant=len(relevant), new=len(new), sent=sent, reminders=reminders,
+                  subscribers=len(SUBS), channel=CHANNEL or None, mode="commands" if COMMANDS_ONLY else "full",
                   at=datetime.now(timezone.utc).isoformat(timespec="minutes"))
-    (ROOT / "docs" / "status.json").write_text(json.dumps(STATUS, ensure_ascii=False, indent=1))
-    # seules les offres vraiment envoyées sont marquées "vues" (les autres partiront au prochain passage)
-    if not (TOKEN and CHAT_ID):
-        seen |= {j["id"] for j in relevant}
-    SEEN_FILE.parent.mkdir(exist_ok=True)
-    SEEN_FILE.write_text(json.dumps(sorted(seen)[-5000:], indent=0))
-
+    if not COMMANDS_ONLY or STATUS.get("updates") or STATUS["telegram"]:
+        save(ROOT / "docs" / ("status_commands.json" if COMMANDS_ONLY else "status.json"), STATUS)
+    if COMMANDS_ONLY:
+        return
     # page web : on garde les 300 plus récentes
     old = json.loads(JOBS_FILE.read_text()).get("jobs", []) if JOBS_FILE.exists() else []
     allowed = ("ReliefWeb", "UN Careers", "Remotive", "Jobicy")
@@ -465,7 +627,7 @@ def main():
     JOBS_FILE.write_text(json.dumps(
         {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "jobs": jobs},
         ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"✔ {len(new)} nouvelles · page web : {len(jobs)} offres")
+    print(f"✔ {len(new)} new · {sent} messages · {len(SUBS)} subscribers")
 
 
 if __name__ == "__main__":
