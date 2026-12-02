@@ -1,0 +1,16 @@
+{
+ "token_present": true,
+ "chat_id_secret": false,
+ "sources": {},
+ "telegram": [],
+ "bot": "SeraIAJobsAlertIMs_bot",
+ "updates": 32,
+ "relevant": 58,
+ "new": 1,
+ "sent": 0,
+ "reminders": 0,
+ "subscribers": 17,
+ "channel": null,
+ "mode": "commands",
+ "at": "2026-12-02T16:18+00:00"
+}
