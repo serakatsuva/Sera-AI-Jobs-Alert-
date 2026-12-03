@@ -754,6 +754,20 @@ def handle_command(chat, cid, cmd, arg, msg, open_jobs, newest, index):
             say(chat, T(chat, "filter_on", k=html.escape(", ".join(SUBS[cid]["kw"]))))
     elif cmd == "/stats" and is_owner(cid):
         say(chat, stats_text(open_jobs))
+    elif cmd in ("/subscribers", "/abonnes") and is_owner(cid):
+        rows = sorted(SUBS.values(), key=lambda x: x.get("since", ""), reverse=True)
+        lines, day = [f"👥 <b>{len(rows)} subscribers</b> (newest first)"], None
+        for i, x in enumerate(rows, 1):
+            if x.get("since") != day:
+                day = x.get("since")
+                lines += ["", f"📅 <b>{fmt_date(day)}</b>"]
+            extra = " · ".join(filter(None, [x.get("lang", "en").upper(),
+                                             REGIONS.get(x.get("region", "all"), ""),
+                                             ", ".join(TOPICS[t][0] for t in x.get("topics") or [] if t in TOPICS)]))
+            lines.append(f"{i}. {html.escape(x.get('name') or '(no name)')} — <i>{extra}</i>")
+        text = "\n".join(lines)
+        for part in range(0, len(text), 3800):   # Telegram : 4096 caractères max par message
+            say(chat, text[part:part + 3800])
     elif cmd == "/announce" and is_owner(cid):
         if not arg:
             say(chat, "Usage: <code>/announce your message</code> (HTML allowed: &lt;b&gt;, &lt;i&gt;, links)")
