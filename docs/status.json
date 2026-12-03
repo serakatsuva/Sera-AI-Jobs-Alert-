@@ -20,16 +20,16 @@
  },
  "telegram": [],
  "bot": "SeraIAJobsAlertIMs_bot",
- "updates": 8,
+ "updates": 1,
  "relevant": 60,
- "new": 7,
- "sent": 210,
- "reminders": 30,
+ "new": 0,
+ "sent": 0,
+ "reminders": 0,
  "saved_reminders": 0,
  "digests": 0,
  "subscribers": 30,
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2026-12-03T21:03+00:00"
+ "at": "2026-12-03T21:05+00:00"
 }
