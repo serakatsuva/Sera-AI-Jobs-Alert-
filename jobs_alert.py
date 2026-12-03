@@ -220,9 +220,19 @@ def src_arbeitnow():
 def src_workday(name, base, tenant, site, queries):
     """Portails Workday (HCR, PAM…) : recherche par mots-clés puis détail des offres pertinentes."""
     api = f"{base}/wday/cxs/{tenant}/{site}"
+
+    def get(url, data=None):  # Workday limite le débit : on ralentit et on réessaie
+        for attempt in range(3):
+            try:
+                time.sleep(1.5)
+                return json.loads(http_get(url, data=data))
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or attempt == 2:
+                    raise
+                time.sleep(15 * (attempt + 1))
     found = {}
     for q in queries:
-        d = json.loads(http_get(api + "/jobs", data={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q}))
+        d = get(api + "/jobs", data={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q})
         for it in d.get("jobPostings", []):
             found.setdefault(it.get("externalPath", ""), it)
     out = []
@@ -231,7 +241,7 @@ def src_workday(name, base, tenant, site, queries):
         if not matches(j):
             continue
         try:  # détail : date limite, grade, lieu exact
-            info = json.loads(http_get(api + path)).get("jobPostingInfo", {})
+            info = get(api + path).get("jobPostingInfo", {})
             raw = info.get("jobDescription", "")
             j["desc"] = clean(raw, 600)
             j["location"] = clean(info.get("location") or j["location"], 120)
