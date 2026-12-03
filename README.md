@@ -30,12 +30,22 @@ Au premier lancement tu reçois un message de bienvenue puis les 15 offres les p
 pertinentes ; ensuite seulement les **nouvelles**.
 
 ## Bot public : commandes
-Toute personne qui envoie **/start** au bot est abonnée. Commandes disponibles :
-`/latest` · `/closing` · `/drc` · `/search GIS Goma` · `/filter GIS, P-3` (`/filter off`) · `/web` · `/stop` · `/help`
+Toute personne qui envoie **/start** au bot est abonnée, choisit ses domaines, sa région et sa langue.
 
-- Les nouvelles offres sont vérifiées **toutes les 4 heures** (`jobs.yml`).
-- Les commandes reçoivent une réponse **dans les 15 minutes** (`commands.yml`).
-- Un utilisateur qui bloque le bot est retiré automatiquement.
+| Commande | Rôle |
+|---|---|
+| `/latest` · `/closing` · `/drc` | Dernières offres · clôture sous 3 jours · RDC/Afrique/humanitaire |
+| `/search GIS Goma` | Recherche par mots-clés |
+| `/topics` · `/region` · `/lang` | Domaines (boutons) · RDC / Afrique / monde · Français / English |
+| `/saved` | Offres sauvées avec ⭐ (rappel personnel 1–2 jours avant la clôture) |
+| `/stop` · `/help` | Désabonnement · aide |
+| `/stats` · `/announce texte` | **Réservé au propriétaire** : statistiques · message à tous les abonnés |
+
+- Nouvelles offres : **toutes les 4 heures** (`jobs.yml`) · commandes : **toutes les 15 minutes** (`commands.yml`).
+- Résumé hebdomadaire chaque **lundi**.
+- La liste des abonnés est **chiffrée** (`data/store.enc`) avec le token du bot : si tu changes le token,
+  ajoute d'abord l'ancien en secret `STORE_KEY`, sinon la liste devient illisible.
+- Sources : ReliefWeb, UN Careers, HCR (UNHCR), PAM (WFP), Remotive et Jobicy (télétravail ouvert à l'Afrique uniquement).
 
 ### Canal Telegram (optionnel, conseillé pour beaucoup d'abonnés)
 1. Crée un canal public, par exemple `@SeraAIJobs`.

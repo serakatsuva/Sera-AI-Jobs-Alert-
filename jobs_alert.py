@@ -5,17 +5,21 @@ Cherche des offres sur plusieurs sources, filtre par mots-clés,
 envoie les nouvelles sur Telegram et publie une page web (GitHub Pages).
 100 % bibliothèque standard Python : aucune dépendance à installer.
 """
+import base64
+import hashlib
+import hmac
 import html
 import json
 import os
 import re
+import secrets
 import sys
 import time
 import urllib.parse
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -213,6 +217,34 @@ def src_arbeitnow():
             for it in d.get("data", [])]
 
 
+def src_workday(name, base, tenant, site, queries):
+    """Portails Workday (HCR, PAM…) : recherche par mots-clés puis détail des offres pertinentes."""
+    api = f"{base}/wday/cxs/{tenant}/{site}"
+    found = {}
+    for q in queries:
+        d = json.loads(http_get(api + "/jobs", data={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": q}))
+        for it in d.get("jobPostings", []):
+            found.setdefault(it.get("externalPath", ""), it)
+    out = []
+    for path, it in list(found.items())[:80]:
+        j = job(it.get("title", ""), name, it.get("locationsText", ""), f"{base}/en-US/{site}{path}", name)
+        if not matches(j):
+            continue
+        try:  # détail : date limite, grade, lieu exact
+            info = json.loads(http_get(api + path)).get("jobPostingInfo", {})
+            raw = info.get("jobDescription", "")
+            j["desc"] = clean(raw, 600)
+            j["location"] = clean(info.get("location") or j["location"], 120)
+            j["posted"] = (info.get("startDate") or "")[:10]
+            m = re.search(r"(?i)(closing date|deadline|date limite)[^0-9a-z]{0,20}(.{0,40})", clean(raw))
+            j["deadline"] = norm_date(info.get("endDate") or (m.group(2) if m else ""))
+            j["grade"] = guess_grade(j, raw)
+        except Exception:
+            pass
+        out.append(j)
+    return out
+
+
 def src_rss(name, url):
     """Flux RSS/Atom génériques (UNjobs, Impactpool, Devex…) définis dans config.json."""
     root = ET.fromstring(http_get(url).encode("utf-8"))
@@ -253,7 +285,21 @@ def has(word, text):
     return re.search(r"(?<![\w])" + re.escape(word.lower()) + r"(?![\w])", text) is not None
 
 
+REMOTE_SOURCES = ("Remotive", "Jobicy")
+
+
+def open_to_africa(j):
+    """Postes en télétravail : on garde seulement ceux ouverts au monde entier, à l'Afrique ou à l'EMEA."""
+    if not j["source"].startswith(REMOTE_SOURCES):
+        return True
+    loc = j["location"].lower()
+    ok = CONFIG.get("remote_allowed_locations", [])
+    return any(has(w, loc) for w in ok)
+
+
 def matches(j):
+    if not open_to_africa(j):
+        return False
     text = f"{j['title']} {j['desc']}".lower()
     title = j["title"].lower()
     if any(has(x, title) for x in CONFIG["exclude_keywords"]):
@@ -261,7 +307,7 @@ def matches(j):
     if any(has(k, title) for k in CONFIG["title_keywords"]):
         return True
     # la description ne compte que pour les sources humanitaires (sinon trop de bruit)
-    humanitarian = j["source"].startswith(("ReliefWeb", "UN Careers"))
+    humanitarian = j["source"].startswith(("ReliefWeb", "UN Careers", "UNHCR", "WFP"))
     return humanitarian and any(has(k, text) for k in CONFIG["strong_keywords"])
 
 
@@ -290,13 +336,13 @@ def tg(method, **params):
 
 
 # ---------------------------------------------------------------- bot public
-SUBS_FILE = ROOT / "data" / "subscribers.json"
 OFFSET_FILE = ROOT / "data" / "tg_offset.json"
-CHANNEL = os.getenv("TELEGRAM_CHANNEL", "").strip()          # ex. @SeraAIJobs (optionnel)
-OWNER = CHAT_ID                                               # reçoit le rapport technique
+STORE_FILE = ROOT / "data" / "store.enc"            # abonnés chiffrés (dépôt public)
+OLD_SUBS_FILE = ROOT / "data" / "subscribers.json"   # ancien format en clair (migré puis supprimé)
+CHANNEL = os.getenv("TELEGRAM_CHANNEL", "").strip()  # ex. @SeraAIJobs (optionnel)
 BOT_USERNAME = os.getenv("BOT_USERNAME", "SeraIAJobsAlertIMs_bot")
-PAGE_URL = "https://serakatsuva.github.io/Sera-AI-Jobs-Alert-/"
-PROFILE_VERSION = "4"
+PROFILE_VERSION = "5"
+STORE_KEY_SRC = os.getenv("STORE_KEY", "").strip() or TOKEN
 
 
 def load(path, default):
@@ -311,7 +357,205 @@ def save(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-SUBS = load(SUBS_FILE, {})        # {chat_id: {"name":…, "since":…, "kw": […]}}
+# ---- chiffrement (bibliothèque standard : flux SHA-256 + HMAC) -------------
+def _key():
+    return hashlib.sha256(("sera-store:" + STORE_KEY_SRC).encode()).digest()
+
+
+def _stream(key, nonce, n):
+    out, c = bytearray(), 0
+    while len(out) < n:
+        out += hashlib.sha256(key + nonce + c.to_bytes(8, "big")).digest()
+        c += 1
+    return bytes(out[:n])
+
+
+def encrypt(obj):
+    key, data, nonce = _key(), json.dumps(obj, ensure_ascii=False).encode(), secrets.token_bytes(16)
+    ct = bytes(a ^ b for a, b in zip(data, _stream(key, nonce, len(data))))
+    tag = hmac.new(key, nonce + ct, "sha256").digest()
+    return base64.b64encode(nonce + tag + ct).decode()
+
+
+def decrypt(text):
+    key, raw = _key(), base64.b64decode(text)
+    nonce, tag, ct = raw[:16], raw[16:48], raw[48:]
+    if not hmac.compare_digest(tag, hmac.new(key, nonce + ct, "sha256").digest()):
+        raise ValueError("clé incorrecte")
+    return json.loads(bytes(a ^ b for a, b in zip(ct, _stream(key, nonce, len(ct)))))
+
+
+def load_store():
+    """Renvoie (store, ok). ok=False -> on ne réécrit surtout pas le fichier."""
+    if STORE_FILE.exists():
+        try:
+            return decrypt(STORE_FILE.read_text().strip()), True
+        except Exception as e:
+            STATUS["telegram"].append(f"store illisible (token changé ?): {e}"[:200])
+            return {"subs": {}}, False
+    store = {"subs": load(OLD_SUBS_FILE, {})}
+    for cid, s in store["subs"].items():  # le propriétaire = le premier « Seraphin »
+        if (s.get("name") or "").lower().startswith("seraphin"):
+            store["owner"] = cid
+            break
+    return store, True
+
+
+STORE, STORE_OK = load_store() if TOKEN else ({"subs": {}}, False)
+SUBS = STORE.setdefault("subs", {})
+OWNER = os.getenv("TELEGRAM_CHAT_ID", "").strip() or STORE.get("owner", "")
+
+
+def save_store():
+    if not (TOKEN and STORE_OK):
+        return
+    STORE_FILE.parent.mkdir(exist_ok=True)
+    STORE_FILE.write_text(encrypt(STORE) + "\n")
+    if OLD_SUBS_FILE.exists():
+        OLD_SUBS_FILE.unlink()  # plus aucun nom en clair sur GitHub
+
+
+# ---- préférences : domaines, région, langue ---------------------------------
+TOPICS = {
+    "data": ("📊 Data", ["data", "database", "analyst", "analytics", "business intelligence", "power bi",
+                         "dashboard", "data scientist", "data engineer", "données"]),
+    "im": ("🗂 IM", ["information management", "information manager", "im officer", "im assistant",
+                     "im associate", "im specialist", "reporting officer", "knowledge management",
+                     "gestion de l'information", "information systems"]),
+    "ict": ("💻 ICT / IT", ["ict", "ict4d", "it officer", "it assistant", "it associate", "it specialist",
+                           "it technician", "it support", "information technology", "telecommunications",
+                           "telecom", "network engineer", "network administrator", "systems administrator",
+                           "system administrator", "software", "developer", "programmer", "cybersecurity",
+                           "cyber security", "information security", "cloud", "devops", "erp", "helpdesk",
+                           "help desk", "service desk", "sharepoint"]),
+    "gis": ("🗺 GIS / Mapping", ["gis", "geospatial", "mapping", "cartograph", "remote sensing", "sig", "dtm",
+                                "displacement tracking"]),
+    "me": ("📈 M&E / MEAL", ["monitoring", "evaluation", "m&e", "meal", "mel", "suivi-évaluation",
+                            "suivi et évaluation", "accountability"]),
+    "ai": ("🤖 AI / ML", ["ai", "artificial intelligence", "machine learning", "ml engineer", "data scientist",
+                         "llm", "nlp", "deep learning"]),
+    "stats": ("📉 Statistics", ["statistic", "statistics", "statistician", "survey", "census", "demograph"]),
+}
+REGIONS = {"all": "🌍 Worldwide", "africa": "🌍 Africa + remote", "drc": "🇨🇩 DRC + remote"}
+DRC_WORDS = ["congo", "drc", "rdc", "kinshasa", "goma", "bunia", "ituri", "kivu", "lubumbashi", "kalemie",
+             "kananga", "mbuji-mayi", "kisangani", "uvira", "bukavu", "beni", "butembo", "tanganyika", "kasai"]
+AFRICA_WORDS = DRC_WORDS + [
+    "africa", "afrique", "algeria", "angola", "benin", "botswana", "burkina", "burundi", "cameroon", "cameroun",
+    "cabo verde", "central african", "centrafrique", "chad", "tchad", "comoros", "djibouti", "egypt", "eritrea",
+    "eswatini", "ethiopia", "gabon", "gambia", "ghana", "guinea", "guinée", "ivoire", "kenya", "lesotho",
+    "liberia", "libya", "madagascar", "malawi", "mali", "mauritania", "mauritius", "morocco", "maroc",
+    "mozambique", "namibia", "niger", "nigeria", "rwanda", "senegal", "sénégal", "sierra leone", "somalia",
+    "sudan", "soudan", "tanzania", "togo", "tunisia", "uganda", "zambia", "zimbabwe", "nairobi", "dakar",
+    "addis ababa", "abidjan", "kampala", "kigali", "juba", "maiduguri", "bangui", "n'djamena", "ndjamena"]
+REMOTE_OK = ["worldwide", "anywhere", "global", "remote", "home-based", "home based", "emea"]
+
+
+def region_ok(j, region):
+    if region in (None, "", "all"):
+        return True
+    where = f"{j['location']} {j['title']} {j['org']}".lower()
+    if any(has(w, where) for w in REMOTE_OK):
+        return True
+    words = DRC_WORDS if region == "drc" else AFRICA_WORDS
+    return any(has(w, where) or has(w, j.get("desc", "")[:400].lower()) for w in words)
+
+
+def topic_ok(j, topics):
+    if not topics:
+        return True
+    t = j["title"].lower()
+    return any(has(k, t) for tp in topics for k in TOPICS.get(tp, ("", []))[1])
+
+
+def wants(chat, j):
+    s = SUBS.get(str(chat), {})
+    if not topic_ok(j, s.get("topics")) or not region_ok(j, s.get("region")):
+        return False
+    kws = s.get("kw") or []
+    t = f"{j['title']} {j['org']} {j['location']} {j.get('grade', '')}".lower()
+    return not kws or any(k.lower() in t for k in kws)
+
+
+# ---- textes FR / EN ----------------------------------------------------------
+TXT = {
+    "en": {
+        "org": "Organization", "grade": "Grade", "loc": "Location", "deadline": "Deadline", "apply": "Apply",
+        "source": "Source", "ns": "Not specified", "luck": "🍀 Ser@ AI EXPERT wishes you good luck with your application!",
+        "alerts": "Get free job alerts", "save": "⭐ Save", "saved_ok": "⭐ Saved! See /saved",
+        "share": "📤 Share", "today": "closes today!", "left": "{d} day(s) left",
+        "reminder": "⏰ <b>REMINDER — deadline approaching</b>\n",
+        "my_reminder": "⏰ <b>REMINDER — a job you saved closes soon</b>\n",
+        "welcome": (
+            "👋 <b>Welcome to Ser@ AI EXPERT Jobs Alert!</b>\n\n"
+            "You are subscribed ✅. You'll receive new jobs in <b>Data, Information Management, ICT, GIS, "
+            "M&E/MEAL, Statistics and AI</b> from the UN, NGOs and humanitarian organisations.\n\n"
+            "<b>Commands</b>\n/latest — latest jobs\n/closing — closing within 3 days\n/drc — DRC, Africa & humanitarian\n"
+            "/search <i>keyword</i> — e.g. <code>/search GIS Goma</code>\n/topics — choose your fields\n"
+            "/region — DRC, Africa or worldwide\n/saved — your saved jobs ⭐\n/lang — Français / English\n"
+            "/stop — unsubscribe\n\n<i>New jobs are checked every 4 hours. Every Monday you get a weekly summary.</i>"),
+        "topics_q": "🎯 <b>Which fields interest you?</b>\nTap to select (✅). Nothing selected = all fields.",
+        "region_q": "📍 <b>Where do you want jobs from?</b>",
+        "lang_q": "🌐 Choose your language / Choisissez votre langue",
+        "done": "✅ Saved. You can change it anytime with /topics, /region or /lang.",
+        "stop": "You are unsubscribed 👋. Send /start anytime to subscribe again.",
+        "none": "No open jobs right now.", "none_closing": "No jobs closing in the next 3 days.",
+        "none_drc": "No DRC/Africa/humanitarian jobs right now.",
+        "search_help": "Type a keyword after /search, e.g. <code>/search GIS Goma</code>",
+        "no_match": "No open job matches “{q}”. Try another keyword.",
+        "more": "…and {n} more. Use /search with a keyword to narrow down, e.g. <code>/search GIS</code>",
+        "no_saved": "You have no saved jobs yet. Tap ⭐ Save under any job.",
+        "unknown": "I didn't understand 🤔. Try /latest, /search GIS, or /help.",
+        "filter_off": "✅ Keyword filter removed.", "filter_on": "✅ You'll only receive jobs matching: <b>{k}</b>",
+        "start_first": "Please open the bot and press START first.",
+        "digest_title": "📬 <b>Your weekly job summary</b>",
+        "digest_new": "<b>{n} new jobs this week.</b> Top picks for you:",
+        "digest_closing": "⏳ <b>{n} job(s) close within 3 days</b> — see /closing",
+        "digest_none": "No new jobs matched your preferences this week. Check /topics or /region.",
+    },
+    "fr": {
+        "org": "Organisation", "grade": "Grade", "loc": "Lieu", "deadline": "Date limite", "apply": "Postuler",
+        "source": "Source", "ns": "Non précisé", "luck": "🍀 Ser@ AI EXPERT vous souhaite bonne chance pour votre candidature !",
+        "alerts": "Recevez les offres", "save": "⭐ Sauver", "saved_ok": "⭐ Enregistrée ! Voir /saved",
+        "share": "📤 Partager", "today": "ferme aujourd'hui !", "left": "{d} jour(s) restant(s)",
+        "reminder": "⏰ <b>RAPPEL — date limite proche</b>\n",
+        "my_reminder": "⏰ <b>RAPPEL — une offre que vous avez sauvée ferme bientôt</b>\n",
+        "welcome": (
+            "👋 <b>Bienvenue sur Ser@ AI EXPERT Jobs Alert !</b>\n\n"
+            "Vous êtes abonné(e) ✅. Vous recevrez les nouvelles offres en <b>Data, Gestion de l'information, ICT, SIG, "
+            "Suivi-Évaluation/MEAL, Statistiques et IA</b> de l'ONU, des ONG et des organisations humanitaires.\n\n"
+            "<b>Commandes</b>\n/latest — dernières offres\n/closing — clôture sous 3 jours\n/drc — RDC, Afrique & humanitaire\n"
+            "/search <i>mot-clé</i> — ex. <code>/search GIS Goma</code>\n/topics — choisir vos domaines\n"
+            "/region — RDC, Afrique ou monde\n/saved — vos offres sauvées ⭐\n/lang — Français / English\n"
+            "/stop — se désabonner\n\n<i>Nouvelles offres vérifiées toutes les 4 heures. Résumé chaque lundi.</i>"),
+        "topics_q": "🎯 <b>Quels domaines vous intéressent ?</b>\nTouchez pour sélectionner (✅). Rien = tous les domaines.",
+        "region_q": "📍 <b>D'où voulez-vous recevoir les offres ?</b>",
+        "lang_q": "🌐 Choisissez votre langue / Choose your language",
+        "done": "✅ Enregistré. Modifiable à tout moment avec /topics, /region ou /lang.",
+        "stop": "Vous êtes désabonné(e) 👋. Envoyez /start pour revenir.",
+        "none": "Aucune offre ouverte pour le moment.", "none_closing": "Aucune offre ne ferme dans les 3 prochains jours.",
+        "none_drc": "Aucune offre RDC/Afrique/humanitaire pour le moment.",
+        "search_help": "Tapez un mot-clé après /search, ex. <code>/search GIS Goma</code>",
+        "no_match": "Aucune offre ne correspond à « {q} ». Essayez un autre mot-clé.",
+        "more": "…et {n} autres. Affinez avec /search, ex. <code>/search GIS</code>",
+        "no_saved": "Aucune offre sauvée. Touchez ⭐ Sauver sous une offre.",
+        "unknown": "Je n'ai pas compris 🤔. Essayez /latest, /search GIS ou /help.",
+        "filter_off": "✅ Filtre par mots-clés retiré.", "filter_on": "✅ Vous ne recevrez que : <b>{k}</b>",
+        "start_first": "Ouvrez d'abord le bot et appuyez sur START.",
+        "digest_title": "📬 <b>Votre résumé hebdomadaire</b>",
+        "digest_new": "<b>{n} nouvelles offres cette semaine.</b> Notre sélection :",
+        "digest_closing": "⏳ <b>{n} offre(s) ferment sous 3 jours</b> — voir /closing",
+        "digest_none": "Aucune nouvelle offre selon vos préférences cette semaine. Voir /topics ou /region.",
+    },
+}
+REGION_FR = {"all": "🌍 Monde entier", "africa": "🌍 Afrique + télétravail", "drc": "🇨🇩 RDC + télétravail"}
+
+
+def lang(chat):
+    return SUBS.get(str(chat), {}).get("lang", "en")
+
+
+def T(chat, key, **kw):
+    return TXT[lang(chat) if chat != CHANNEL else "en"][key].format(**kw)
 
 
 def say(chat, text, **kw):
@@ -319,48 +563,53 @@ def say(chat, text, **kw):
               disable_web_page_preview="true", **kw)
 
 
+def kb(rows):
+    return json.dumps({"inline_keyboard": rows})
+
+
+def topics_kb(cid):
+    sel = set(SUBS.get(cid, {}).get("topics") or [])
+    btn = [{"text": ("✅ " if k in sel else "▫️ ") + v[0], "callback_data": f"t:{k}"} for k, v in TOPICS.items()]
+    rows = [btn[i:i + 2] for i in range(0, len(btn), 2)]
+    return kb(rows + [[{"text": "✔️ OK", "callback_data": "ok"}]])
+
+
+def region_kb(cid):
+    cur = SUBS.get(cid, {}).get("region", "all")
+    names = REGION_FR if lang(cid) == "fr" else REGIONS
+    return kb([[{"text": ("✅ " if k == cur else "") + v, "callback_data": f"r:{k}"}] for k, v in names.items()])
+
+
+def lang_kb(cid):
+    cur = lang(cid)
+    return kb([[{"text": ("✅ " if cur == "fr" else "") + "🇫🇷 Français", "callback_data": "l:fr"},
+                {"text": ("✅ " if cur == "en" else "") + "🇬🇧 English", "callback_data": "l:en"}]])
+
+
+def jkey(j):
+    return hashlib.sha1(j["id"].encode()).hexdigest()[:12]
+
+
 def setup_profile():
-    """Description, commandes et texte 'About' du bot (une seule fois par version)."""
     flag = ROOT / "data" / "bot_profile.txt"
     if flag.exists() and flag.read_text().strip() == PROFILE_VERSION:
         return
     cmds = [("start", "Subscribe to job alerts"), ("latest", "Latest jobs"),
             ("closing", "Jobs closing within 3 days"), ("drc", "Jobs in DRC / Africa / humanitarian"),
-            ("search", "Search jobs, e.g. /search GIS"), ("filter", "Only get alerts matching keywords"),
-("stop", "Unsubscribe"), ("help", "How it works")]
+            ("search", "Search jobs, e.g. /search GIS"), ("topics", "Choose your fields"),
+            ("region", "DRC, Africa or worldwide"), ("saved", "Your saved jobs"),
+            ("lang", "Français / English"), ("stop", "Unsubscribe"), ("help", "How it works")]
     tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in cmds]))
     tg("setMyShortDescription", short_description=(
-        "Free alerts for Data, Information Management, GIS, M&E and AI jobs — UN, NGOs & humanitarian. By Ser@ AI EXPERT."))
+        "Job alerts for Data, Information Management, ICT, GIS, M&E and AI — UN, NGOs & humanitarian. By Ser@ AI EXPERT."))
     tg("setMyDescription", description=(
         "🌍 Ser@ AI EXPERT Jobs Alert\n\n"
-        "Get new job offers in Data, Information Management, GIS, M&E/MEAL, Statistics and AI, "
+        "Get new job offers in Data, Information Management, ICT, GIS, M&E/MEAL, Statistics and AI, "
         "from the UN, NGOs and humanitarian organisations (ReliefWeb, UN Careers and more).\n\n"
-        "✅ Grade, location, deadline and apply link\n⏰ Deadline reminders\n🔎 Search and keyword filters\n\n"
-        "Press START to subscribe — it's free."))
+        "✅ Grade, location, deadline and apply link\n🎯 Choose your fields and region\n"
+        "⭐ Save jobs and get reminders\n📬 Weekly summary\n🇫🇷 / 🇬🇧 French or English\n\n"
+        "Press START to subscribe."))
     flag.write_text(PROFILE_VERSION)
-
-
-WELCOME = (
-    "👋 <b>Welcome to Ser@ AI EXPERT Jobs Alert!</b>\n\n"
-    "You are now subscribed ✅. You'll receive new jobs in <b>Data, Information Management, GIS, "
-    "M&E/MEAL, Statistics and AI</b> from the UN, NGOs and humanitarian organisations.\n\n"
-    "<b>Commands</b>\n"
-    "/latest — latest jobs\n/closing — closing within 3 days\n/drc — DRC, Africa & humanitarian\n"
-    "/search <i>keyword</i> — e.g. <code>/search GIS Goma</code>\n"
-    "/filter <i>keywords</i> — only get alerts matching them, e.g. <code>/filter GIS, P-3</code> "
-    "(<code>/filter off</code> to get everything)\n"
-    "/stop — unsubscribe\n\n"
-    "<i>Alerts are checked every 4 hours. Replies to commands may take up to 15 minutes.</i>"
-)
-
-
-def wants(chat, j):
-    """Filtres personnels (/filter)."""
-    kws = SUBS.get(str(chat), {}).get("kw") or []
-    if not kws:
-        return True
-    t = f"{j['title']} {j['org']} {j['location']} {j.get('grade', '')}".lower()
-    return any(k.lower() in t for k in kws)
 
 
 def search(jobs, words):
@@ -369,102 +618,218 @@ def search(jobs, words):
         w in f"{j['title']} {j['org']} {j['location']} {j.get('grade', '')}".lower() for w in words)]
 
 
-def send_list(chat, jobs, empty, n=5):
+def send_list(chat, jobs, empty_key, n=5, **kw):
     if not jobs:
-        say(chat, empty)
+        say(chat, T(chat, empty_key, **kw))
         return
     for j in jobs[:n]:
         send(j, chat)
     if len(jobs) > n:
-        say(chat, f"…and {len(jobs) - n} more. Use /search with a keyword to narrow down, e.g. <code>/search GIS</code>")
+        say(chat, T(chat, "more", n=len(jobs) - n))
+
+
+def is_owner(cid):
+    return OWNER and str(cid) == str(OWNER)
+
+
+def stats_text(open_jobs):
+    week = (TODAY - timedelta(days=7)).isoformat()
+    subs = SUBS.values()
+    by_lang = {k: sum(1 for s in subs if s.get("lang", "en") == k) for k in ("en", "fr")}
+    by_reg = {k: sum(1 for s in subs if s.get("region", "all") == k) for k in REGIONS}
+    by_top = {v[0]: sum(1 for s in subs if k in (s.get("topics") or [])) for k, v in TOPICS.items()}
+    last = load(ROOT / "docs" / "status.json", {})
+    lines = [
+        "📊 <b>Ser@ AI EXPERT Jobs Alert — stats</b>", "",
+        f"👥 Subscribers: <b>{len(SUBS)}</b>",
+        f"🆕 New today: <b>{sum(1 for s in subs if s.get('since') == TODAY.isoformat())}</b> · "
+        f"this week: <b>{sum(1 for s in subs if s.get('since', '') >= week)}</b>",
+        f"🌐 Language: EN {by_lang['en']} · FR {by_lang['fr']}",
+        "📍 Region: " + " · ".join(f"{REGIONS[k]} {v}" for k, v in by_reg.items()),
+        "🎯 Topics: " + (" · ".join(f"{k} {v}" for k, v in by_top.items() if v) or "none chosen"),
+        f"⭐ Saved jobs: {sum(len(s.get('saved') or []) for s in subs)}", "",
+        f"💼 Open jobs tracked: <b>{len(open_jobs)}</b>",
+        f"📤 Last scan: {last.get('at', '?')} UTC · {last.get('new', 0)} new · {last.get('sent', 0)} messages",
+    ]
+    return "\n".join(lines)
 
 
 def handle_updates(open_jobs):
-    """Lit les messages reçus par le bot et répond aux commandes."""
+    """Lit les messages et boutons reçus par le bot et y répond."""
     offset = load(OFFSET_FILE, {}).get("offset", 0)
     try:
         upd = tg("getUpdates", offset=offset, timeout=0,
-                 allowed_updates=json.dumps(["message", "my_chat_member"])).get("result", [])
+                 allowed_updates=json.dumps(["message", "my_chat_member", "callback_query"])).get("result", [])
     except Exception as e:
         STATUS["telegram"].append(f"getUpdates: {e}"[:200])
         return
     STATUS["updates"] = len(upd)
     newest = sorted(open_jobs, key=lambda j: j["posted"], reverse=True)
-    done = set()  # une seule réponse par commande et par personne à chaque passage
+    index = {jkey(j): j for j in open_jobs}
+    done = set()
     for u in upd:
         offset = max(offset, u["update_id"] + 1)
-        mcm = u.get("my_chat_member")
-        if mcm and mcm.get("new_chat_member", {}).get("status") in ("kicked", "left"):
-            SUBS.pop(str(mcm["chat"]["id"]), None)
-            continue
-        msg = u.get("message") or {}
-        chat = msg.get("chat", {}).get("id")
-        text = (msg.get("text") or "").strip()
-        if not chat or not text:
-            continue
-        cid = str(chat)
-        cmd, _, arg = text.partition(" ")
-        cmd = cmd.split("@")[0].lower()
-        if (cid, cmd, arg) in done:
-            continue
-        done.add((cid, cmd, arg))
         try:
-            if cmd == "/start":
-                if cid not in SUBS:
-                    SUBS[cid] = {"name": msg["chat"].get("first_name") or msg["chat"].get("title", ""),
-                                 "since": TODAY.isoformat(), "kw": []}
-                say(chat, WELCOME)
-                send_list(chat, open_jobs, "No open jobs right now — you'll be notified soon.", n=3)
-            elif cmd == "/stop":
-                SUBS.pop(cid, None)
-                say(chat, "You are unsubscribed 👋. Send /start anytime to subscribe again.")
-            elif cmd == "/latest":
-                send_list(chat, newest, "No open jobs right now.")
-            elif cmd == "/closing":
-                soon = sorted([j for j in open_jobs if (days_left(j) is not None and days_left(j) <= 3)],
-                              key=lambda j: j["deadline"])
-                send_list(chat, soon, "No jobs closing in the next 3 days.")
-            elif cmd == "/drc":
-                send_list(chat, [j for j in newest if priority(j)], "No DRC/Africa/humanitarian jobs right now.")
-            elif cmd == "/search":
-                if not arg:
-                    say(chat, "Type a keyword after /search, e.g. <code>/search GIS Goma</code>")
-                else:
-                    send_list(chat, search(newest, arg), f"No open job matches “{html.escape(arg)}”. Try another keyword.")
-            elif cmd == "/filter":
-                SUBS.setdefault(cid, {"name": "", "since": TODAY.isoformat(), "kw": []})
-                if not arg or arg.lower() in ("off", "none", "all"):
-                    SUBS[cid]["kw"] = []
-                    say(chat, "✅ Filter removed: you'll receive <b>all</b> jobs.")
-                else:
-                    SUBS[cid]["kw"] = [k.strip() for k in re.split(r"[,;]", arg) if k.strip()][:10]
-                    say(chat, "✅ You'll only receive jobs matching: <b>" +
-                        html.escape(", ".join(SUBS[cid]["kw"])) + "</b>\n(<code>/filter off</code> to get everything)")
-            else:
-                say(chat, WELCOME if cmd == "/help" else
-                    "I didn't understand 🤔. Try /latest, /search GIS, or /help.")
+            if u.get("callback_query"):
+                handle_button(u["callback_query"], index)
+                continue
+            mcm = u.get("my_chat_member")
+            if mcm and mcm.get("new_chat_member", {}).get("status") in ("kicked", "left"):
+                SUBS.pop(str(mcm["chat"]["id"]), None)
+                continue
+            msg = u.get("message") or {}
+            chat = msg.get("chat", {}).get("id")
+            text = (msg.get("text") or "").strip()
+            if not chat or not text:
+                continue
+            cid = str(chat)
+            cmd, _, arg = text.partition(" ")
+            cmd = cmd.split("@")[0].lower()
+            if (cid, cmd, arg) in done:
+                continue
+            done.add((cid, cmd, arg))
+            handle_command(chat, cid, cmd, arg.strip(), msg, open_jobs, newest, index)
         except urllib.error.HTTPError as e:
             if e.code == 403:
+                cid = str((u.get("message") or {}).get("chat", {}).get("id", ""))
                 SUBS.pop(cid, None)
         except Exception as e:
-            STATUS["telegram"].append(f"commande {cmd}: {e}"[:200])
+            STATUS["telegram"].append(f"update: {e}"[:200])
     save(OFFSET_FILE, {"offset": offset})
 
 
-def broadcast(jobs, header=""):
-    """Envoie chaque offre à tous les abonnés (selon leurs filtres) et au canal."""
+def handle_command(chat, cid, cmd, arg, msg, open_jobs, newest, index):
+    if cmd == "/start":
+        if cid not in SUBS:
+            code = (msg.get("from") or {}).get("language_code", "")
+            SUBS[cid] = {"name": msg["chat"].get("first_name") or msg["chat"].get("title", ""),
+                         "since": TODAY.isoformat(), "kw": [], "lang": "fr" if code.startswith("fr") else "en"}
+        say(chat, T(chat, "welcome"))
+        say(chat, T(chat, "topics_q"), reply_markup=topics_kb(cid))
+        say(chat, T(chat, "region_q"), reply_markup=region_kb(cid))
+        send_list(chat, [j for j in open_jobs if wants(chat, j)], "none", n=3)
+    elif cid not in SUBS and cmd not in ("/help", "/lang"):
+        say(chat, T(chat, "start_first") + " /start")
+    elif cmd == "/stop":
+        SUBS.pop(cid, None)
+        say(chat, T(chat, "stop"))
+    elif cmd == "/latest":
+        send_list(chat, [j for j in newest if wants(chat, j)] or newest, "none")
+    elif cmd == "/closing":
+        soon = sorted([j for j in open_jobs if days_left(j) is not None and days_left(j) <= 3],
+                      key=lambda j: j["deadline"])
+        send_list(chat, soon, "none_closing")
+    elif cmd == "/drc":
+        send_list(chat, [j for j in newest if priority(j)], "none_drc")
+    elif cmd == "/search":
+        if not arg:
+            say(chat, T(chat, "search_help"))
+        else:
+            send_list(chat, search(newest, arg), "no_match", q=html.escape(arg))
+    elif cmd == "/topics":
+        say(chat, T(chat, "topics_q"), reply_markup=topics_kb(cid))
+    elif cmd == "/region":
+        say(chat, T(chat, "region_q"), reply_markup=region_kb(cid))
+    elif cmd == "/lang":
+        say(chat, T(chat, "lang_q"), reply_markup=lang_kb(cid))
+    elif cmd == "/saved":
+        saved = [index[k] for k in SUBS[cid].get("saved") or [] if k in index]
+        send_list(chat, sorted(saved, key=lambda j: j["deadline"] or "9999"), "no_saved", n=10)
+    elif cmd == "/filter":
+        if not arg or arg.lower() in ("off", "none", "all"):
+            SUBS[cid]["kw"] = []
+            say(chat, T(chat, "filter_off"))
+        else:
+            SUBS[cid]["kw"] = [k.strip() for k in re.split(r"[,;]", arg) if k.strip()][:10]
+            say(chat, T(chat, "filter_on", k=html.escape(", ".join(SUBS[cid]["kw"]))))
+    elif cmd == "/stats" and is_owner(cid):
+        say(chat, stats_text(open_jobs))
+    elif cmd == "/announce" and is_owner(cid):
+        if not arg:
+            say(chat, "Usage: <code>/announce your message</code> (HTML allowed: &lt;b&gt;, &lt;i&gt;, links)")
+            return
+        n = 0
+        targets = list(SUBS) + ([CHANNEL] if CHANNEL else [])
+        for t in targets:
+            try:
+                say(t, "📢 <b>Ser@ AI EXPERT</b>\n\n" + arg)
+                n += 1
+            except urllib.error.HTTPError as e:
+                if e.code == 403:
+                    SUBS.pop(t, None)
+            except Exception:
+                pass
+            time.sleep(0.05)
+        say(chat, f"✅ Announcement sent to {n} chat(s).")
+    elif cmd == "/help":
+        say(chat, T(chat, "welcome"))
+    else:
+        say(chat, T(chat, "unknown"))
+
+
+def handle_button(cq, index):
+    data = cq.get("data", "")
+    user = str((cq.get("from") or {}).get("id", ""))
+    msg = cq.get("message") or {}
+    chat = str(msg.get("chat", {}).get("id", user))
+    cid = chat if chat in SUBS else user
+    note = ""
+    if data.startswith("s:"):                       # ⭐ sauver une offre
+        if user not in SUBS:
+            note = T(user, "start_first")
+        else:
+            saved = SUBS[user].setdefault("saved", [])
+            if data[2:] not in saved:
+                saved.append(data[2:])
+                del saved[:-50]
+            note = T(user, "saved_ok")
+    elif cid in SUBS:
+        s = SUBS[cid]
+        markup = None
+        if data.startswith("t:"):
+            tops = s.setdefault("topics", [])
+            tops.remove(data[2:]) if data[2:] in tops else tops.append(data[2:])
+            markup = topics_kb(cid)
+        elif data.startswith("r:") and data[2:] in REGIONS:
+            s["region"] = data[2:]
+            markup = region_kb(cid)
+        elif data.startswith("l:") and data[2:] in TXT:
+            s["lang"] = data[2:]
+            markup = lang_kb(cid)
+        elif data == "ok":
+            note = T(cid, "done")
+        if markup:
+            try:
+                tg("editMessageReplyMarkup", chat_id=chat, message_id=msg.get("message_id"), reply_markup=markup)
+            except Exception:
+                pass
+            if data.startswith(("r:", "l:")):
+                note = T(cid, "done")
+    try:
+        tg("answerCallbackQuery", callback_query_id=cq["id"], text=note[:190])
+    except Exception:
+        pass  # réponse trop tardive : Telegram l'ignore, ce n'est pas grave
+    if note and data == "ok":
+        try:
+            say(cid, note)
+        except Exception:
+            pass
+
+
+def broadcast(jobs, header_key=None, only=None):
+    """Envoie chaque offre aux abonnés (selon leurs préférences) et au canal."""
     sent = 0
     for j in jobs:
-        if CHANNEL:
+        if CHANNEL and only is None:
             try:
-                send(j, CHANNEL, header)
+                send(j, CHANNEL, TXT["en"][header_key] if header_key else "")
             except Exception as e:
                 STATUS["telegram"].append(f"canal: {e}"[:200])
-        for cid in list(SUBS):
-            if not wants(cid, j):
+        for cid in list(only or SUBS):
+            if cid not in SUBS or not wants(cid, j):
                 continue
             try:
-                send(j, cid, header)
+                send(j, cid, T(cid, header_key) if header_key else "")
                 sent += 1
             except urllib.error.HTTPError as e:
                 if e.code in (403, 400):  # bot bloqué / chat supprimé
@@ -475,11 +840,65 @@ def broadcast(jobs, header=""):
     return sent
 
 
+def personal_reminders(open_jobs):
+    """Rappel personnel pour les offres sauvées (⭐) qui ferment dans 1 ou 2 jours."""
+    index, n = {jkey(j): j for j in open_jobs}, 0
+    for cid, s in list(SUBS.items()):
+        done = s.setdefault("rem", [])
+        for k in s.get("saved") or []:
+            j = index.get(k)
+            if j and k not in done and days_left(j) in (1, 2):
+                try:
+                    send(j, cid, T(cid, "my_reminder"))
+                    done.append(k)
+                    n += 1
+                except Exception as e:
+                    STATUS["telegram"].append(f"rappel perso: {e}"[:200])
+        s["saved"] = [k for k in s.get("saved") or [] if k in index]   # on oublie les offres fermées
+        s["rem"] = [k for k in done if k in index]
+    return n
+
+
+def weekly_digest(open_jobs):
+    """Chaque lundi : résumé de la semaine, une seule fois par semaine."""
+    week = TODAY.strftime("%G-W%V")
+    if TODAY.weekday() != 0 or STORE.get("digest_week") == week:
+        return 0
+    since = (TODAY - timedelta(days=7)).isoformat()
+    n = 0
+    for cid in list(SUBS):
+        mine = [j for j in open_jobs if wants(cid, j) and (j.get("posted") or "") >= since]
+        closing = [j for j in open_jobs if wants(cid, j) and days_left(j) is not None and days_left(j) <= 3]
+        lines = [T(cid, "digest_title"), ""]
+        if mine:
+            lines.append(T(cid, "digest_new", n=len(mine)))
+            for j in mine[:10]:
+                lines.append(f"• <a href=\"{html.escape(j['url'])}\">{html.escape(j['title'][:80])}</a>"
+                             f" — {html.escape(j.get('grade') or '')} · {html.escape(j['location'][:30])}"
+                             f" · ⏳ {fmt_date(j['deadline'])}")
+        else:
+            lines.append(T(cid, "digest_none"))
+        if closing:
+            lines += ["", T(cid, "digest_closing", n=len(closing))]
+        lines += ["", f"<i>{T(cid, 'luck')}</i>"]
+        try:
+            say(cid, "\n".join(lines))
+            n += 1
+        except urllib.error.HTTPError as e:
+            if e.code == 403:
+                SUBS.pop(cid, None)
+        except Exception as e:
+            STATUS["telegram"].append(f"résumé: {e}"[:200])
+        time.sleep(0.05)
+    STORE["digest_week"] = week
+    return n
+
+
 def fmt_date(d):
     try:
         return datetime.strptime(d, "%Y-%m-%d").strftime("%d %b %Y")
-    except ValueError:
-        return d or "Not specified"
+    except (ValueError, TypeError):
+        return d or "—"
 
 
 ICON_URL = os.getenv("ICON_URL") or \
@@ -487,43 +906,43 @@ ICON_URL = os.getenv("ICON_URL") or \
 ICON_ID = None  # réutilisé après le premier envoi (plus rapide)
 
 
-def urgency(j):
+def urgency(j, chat):
     d = days_left(j)
     if d is None or d > 3:
         return ""
-    return " — 🔥 <b>closes today!</b>" if d == 0 else f" — 🔥 <b>{d} day{'s' if d > 1 else ''} left</b>"
+    return f" — 🔥 <b>{T(chat, 'today') if d == 0 else T(chat, 'left', d=d)}</b>"
 
 
 def send(j, chat, header=""):
     global ICON_ID
-    flag = ""
-    loc = j["location"] if j["location"] != "Non précisé" else "Not specified"
-    grade = j.get("grade") or "Not specified"
+    L = TXT[lang(chat) if chat != CHANNEL else "en"]
+    ns = L["ns"]
+    loc = j["location"] if j["location"] not in ("Non précisé", "") else ns
+    grade = j.get("grade") if j.get("grade") not in (None, "", "Not specified") else ns
+    dl = fmt_date(j["deadline"]) if j.get("deadline") else ns
     lines = [
-        f"{header}{flag}<b>{html.escape(j['title'])}</b>",
+        f"{header}<b>{html.escape(j['title'])}</b>",
         "",
-        f"🏢 <b>Organization:</b> {html.escape(j['org'] or 'Not specified')}",
-        f"🎖 <b>Grade:</b> {html.escape(grade)}",
-        f"📍 <b>Location:</b> {html.escape(loc)}",
-        f"⏳ <b>Deadline:</b> {fmt_date(j['deadline'])}{urgency(j)}",
-        f"🔗 <b>Apply:</b> {html.escape(j['url'])}",
-        f"📰 <b>Source:</b> {html.escape(j['source'])}",
+        f"🏢 <b>{L['org']}:</b> {html.escape(j['org'] or ns)}",
+        f"🎖 <b>{L['grade']}:</b> {html.escape(grade)}",
+        f"📍 <b>{L['loc']}:</b> {html.escape(loc)}",
+        f"⏳ <b>{L['deadline']}:</b> {dl}{urgency(j, chat)}",
+        f"🔗 <b>{L['apply']}:</b> {html.escape(j['url'])}",
+        f"📰 <b>{L['source']}:</b> {html.escape(j['source'])}",
         "",
-        "<i>🍀 Ser@ AI EXPERT wishes you good luck with your application!</i>",
+        f"<i>{L['luck']}</i>",
         "",
-        f"🤖 <b>Get free job alerts:</b> https://t.me/{BOT_USERNAME}",
+        f"🤖 <b>{L['alerts']}:</b> https://t.me/{BOT_USERNAME}",
     ]
     caption = "\n".join(lines)
     if len(caption) > 1024:  # limite Telegram pour une légende de photo
-        lines[0] = f"{flag}<b>{html.escape(j['title'][:150])}</b>"
-        lines[6] = f"🔗 <b>Apply:</b> <a href=\"{html.escape(j['url'])}\">open the job</a>"
+        lines[0] = f"{header}<b>{html.escape(j['title'][:150])}</b>"
+        lines[6] = f"🔗 <b>{L['apply']}:</b> <a href=\"{html.escape(j['url'])}\">{L['apply']}</a>"
         caption = "\n".join(lines)
-    share_text = f"{j['title']} – {grade} – {loc} – Deadline: {fmt_date(j['deadline'])}\n\n🤖 Get free job alerts: https://t.me/{BOT_USERNAME}"
+    share_text = f"{j['title']} – {grade} – {loc} – Deadline: {dl}\n\n🤖 Job alerts: https://t.me/{BOT_USERNAME}"
     share = "https://t.me/share/url?" + urllib.parse.urlencode({"url": j["url"], "text": share_text})
-    keyboard = json.dumps({"inline_keyboard": [[
-        {"text": "🔗 Apply", "url": j["url"]},
-        {"text": "📤 Share", "url": share},
-    ]]})
+    keyboard = kb([[{"text": f"🔗 {L['apply']}", "url": j["url"]}, {"text": L["share"], "url": share}],
+                   [{"text": L["save"], "callback_data": f"s:{jkey(j)}"}]])
     try:
         r = tg("sendPhoto", chat_id=chat, photo=ICON_ID or ICON_URL, caption=caption,
                parse_mode="HTML", reply_markup=keyboard)
@@ -531,9 +950,8 @@ def send(j, chat, header=""):
         if photos and not ICON_ID:
             ICON_ID = photos[-1]["file_id"]
     except Exception as e:  # si l'icône ne passe pas, on envoie le texte seul
-        if isinstance(e, urllib.error.HTTPError) and e.code in (400, 403):
-            if e.code == 403:
-                raise  # utilisateur qui a bloqué le bot
+        if isinstance(e, urllib.error.HTTPError) and e.code == 403:
+            raise  # utilisateur qui a bloqué le bot
         STATUS["telegram"].append(f"photo refusée, texte envoyé: {e}"[:200])
         tg("sendMessage", chat_id=chat, text=caption, parse_mode="HTML",
            disable_web_page_preview="true", reply_markup=keyboard)
@@ -550,6 +968,9 @@ def main():
                ("Jobicy", src_jobicy)]
     for name, url in CONFIG.get("rss_feeds", {}).items():
         sources.append((name, lambda n=name, u=url: src_rss(n, u)))
+    for name, w in CONFIG.get("workday", {}).items():
+        sources.append((name, lambda n=name, w=w: src_workday(n, w["base"], w["tenant"], w["site"],
+                                                              CONFIG["workday_queries"])))
 
     all_jobs = []
     for name, fn in sources:
@@ -582,33 +1003,37 @@ def finish(relevant):
     open_jobs = relevant
     seen = set(load(SEEN_FILE, []))
     new = [j for j in relevant if j["id"] not in seen][: CONFIG["max_per_run"]]
-    sent = reminders = 0
+    sent = reminders = mine = digests = 0
     if TOKEN:
         try:
             STATUS["bot"] = tg("getMe").get("result", {}).get("username")
             setup_profile()
         except Exception as e:
             STATUS["telegram"].append(f"profil: {e}"[:200])
-        if OWNER and OWNER not in SUBS:
-            SUBS[OWNER] = {"name": "owner", "since": TODAY.isoformat(), "kw": []}
-        handle_updates(open_jobs)
-        if not COMMANDS_ONLY:
-            sent = broadcast(new)
-            seen |= {j["id"] for j in new}
-            # rappel unique 2 jours avant la date limite (RDC/Afrique/humanitaire)
-            reminded = set(load(REMIND_FILE, []))
-            due = [j for j in relevant if j["id"] in seen and j["id"] not in reminded
-                   and priority(j) and days_left(j) in (1, 2)]
-            reminders = broadcast(due, header="⏰ <b>REMINDER — deadline approaching</b>\n")
-            reminded |= {j["id"] for j in due}
-            save(REMIND_FILE, sorted(reminded)[-2000:])
-        save(SUBS_FILE, SUBS)
+        if not STORE_OK:
+            STATUS["telegram"].append("abonnés illisibles : envois annulés pour ne rien perdre")
+        else:
+            handle_updates(open_jobs)
+            if not COMMANDS_ONLY:
+                sent = broadcast(new)
+                seen |= {j["id"] for j in new}
+                # rappel unique 2 jours avant la date limite (RDC/Afrique/humanitaire)
+                reminded = set(load(REMIND_FILE, []))
+                due = [j for j in relevant if j["id"] in seen and j["id"] not in reminded
+                       and priority(j) and days_left(j) in (1, 2)]
+                reminders = broadcast(due, header_key="reminder")
+                reminded |= {j["id"] for j in due}
+                save(REMIND_FILE, sorted(reminded)[-2000:])
+                mine = personal_reminders(open_jobs)
+                digests = weekly_digest(open_jobs)
+            save_store()
     if not COMMANDS_ONLY:
         if not TOKEN:
             seen |= {j["id"] for j in relevant}
         save(SEEN_FILE, sorted(seen)[-5000:])
     STATUS.update(relevant=len(relevant), new=len(new), sent=sent, reminders=reminders,
-                  subscribers=len(SUBS), channel=CHANNEL or None, mode="commands" if COMMANDS_ONLY else "full",
+                  saved_reminders=mine, digests=digests, subscribers=len(SUBS), store_ok=STORE_OK,
+                  channel=CHANNEL or None, mode="commands" if COMMANDS_ONLY else "full",
                   at=datetime.now(timezone.utc).isoformat(timespec="minutes"))
     if not COMMANDS_ONLY or STATUS.get("updates") or STATUS["telegram"]:
         save(ROOT / "docs" / ("status_commands.json" if COMMANDS_ONLY else "status.json"), STATUS)
@@ -616,7 +1041,7 @@ def finish(relevant):
         return
     # page web : on garde les 300 plus récentes
     old = json.loads(JOBS_FILE.read_text()).get("jobs", []) if JOBS_FILE.exists() else []
-    allowed = ("ReliefWeb", "UN Careers", "Remotive", "Jobicy")
+    allowed = ("ReliefWeb", "UN Careers", "Remotive", "Jobicy", "UNHCR", "WFP")
     merged = {j["id"]: j for j in old
               if j["source"].startswith(allowed) and matches(j) and not expired(j)}
     merged.update({j["id"]: j for j in relevant})
@@ -628,6 +1053,7 @@ def finish(relevant):
         {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "jobs": jobs},
         ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"✔ {len(new)} new · {sent} messages · {len(SUBS)} subscribers")
+    return 0
 
 
 if __name__ == "__main__":

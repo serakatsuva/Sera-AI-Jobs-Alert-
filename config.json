@@ -172,5 +172,51 @@
     "ReliefWeb · RDC": "https://reliefweb.int/jobs/rss.xml?search=Democratic%20Republic%20of%20the%20Congo",
     "ReliefWeb · ICT & IT": "https://reliefweb.int/jobs/rss.xml?search=ICT%20OR%20%22information%20technology%22%20OR%20telecommunications%20OR%20%22IT%20officer%22"
   },
-  "resend_version": 1
+  "resend_version": 1,
+  "remote_allowed_locations": [
+    "worldwide",
+    "anywhere",
+    "global",
+    "africa",
+    "emea",
+    "remote",
+    "kenya",
+    "nigeria",
+    "south africa",
+    "ghana",
+    "rwanda",
+    "uganda",
+    "senegal",
+    "egypt",
+    "morocco",
+    "ethiopia",
+    "tanzania",
+    "congo",
+    "drc",
+    "cameroon",
+    "ivory coast",
+    "côte d'ivoire"
+  ],
+  "workday": {
+    "UNHCR": {
+      "base": "https://unhcr.wd3.myworkdayjobs.com",
+      "tenant": "unhcr",
+      "site": "External"
+    },
+    "WFP": {
+      "base": "https://wd3.myworkdaysite.com",
+      "tenant": "wfp",
+      "site": "job_openings"
+    }
+  },
+  "workday_queries": [
+    "information management",
+    "data",
+    "GIS",
+    "monitoring evaluation",
+    "ICT",
+    "statistics",
+    "reporting",
+    "information technology"
+  ]
 }
