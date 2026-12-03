@@ -42,7 +42,48 @@
     "statistician",
     "statistics",
     "data scientist",
-    "data engineer"
+    "data engineer",
+    "ict",
+    "ict4d",
+    "ict officer",
+    "ict assistant",
+    "ict associate",
+    "ict specialist",
+    "it officer",
+    "it assistant",
+    "it associate",
+    "it specialist",
+    "it technician",
+    "it support",
+    "it analyst",
+    "it manager",
+    "information technology",
+    "telecommunications",
+    "telecommunication",
+    "telecom",
+    "network engineer",
+    "network administrator",
+    "network officer",
+    "systems administrator",
+    "system administrator",
+    "systems analyst",
+    "software",
+    "developer",
+    "programmer",
+    "web developer",
+    "cybersecurity",
+    "cyber security",
+    "information security",
+    "digital transformation",
+    "digital solutions",
+    "digital officer",
+    "erp",
+    "sharepoint",
+    "devops",
+    "cloud",
+    "helpdesk",
+    "help desk",
+    "service desk"
   ],
   "strong_keywords": [
     "information management officer",
@@ -60,6 +101,7 @@
     "gestion de l'information"
   ],
   "exclude_keywords": [
+    "account executive",
     "ceo office",
     "chief of staff",
     "content creation",
@@ -75,7 +117,9 @@
     "payments",
     "principal engineer",
     "sales",
+    "sales engineer",
     "senior director",
+    "solutions sales",
     "vice president",
     "werkstudent",
     "working student"
@@ -112,7 +156,9 @@
     "GIS",
     "monitoring evaluation",
     "gestion de l'information",
-    "artificial intelligence"
+    "artificial intelligence",
+    "ICT",
+    "information technology"
   ],
   "rss_feeds": {
     "UN Careers": "https://careers.un.org/jobfeed",
@@ -123,7 +169,8 @@
     "ReliefWeb · AI & Digital": "https://reliefweb.int/jobs/rss.xml?search=%22artificial%20intelligence%22%20OR%20%22machine%20learning%22%20OR%20%22data%20scientist%22",
     "ReliefWeb · Statistics & Reporting": "https://reliefweb.int/jobs/rss.xml?search=statistics%20OR%20%22reporting%20officer%22%20OR%20%22power%20bi%22",
     "ReliefWeb · Mapping & DTM": "https://reliefweb.int/jobs/rss.xml?search=mapping%20OR%20DTM%20OR%20%22displacement%20tracking%22",
-    "ReliefWeb · RDC": "https://reliefweb.int/jobs/rss.xml?search=Democratic%20Republic%20of%20the%20Congo"
+    "ReliefWeb · RDC": "https://reliefweb.int/jobs/rss.xml?search=Democratic%20Republic%20of%20the%20Congo",
+    "ReliefWeb · ICT & IT": "https://reliefweb.int/jobs/rss.xml?search=ICT%20OR%20%22information%20technology%22%20OR%20telecommunications%20OR%20%22IT%20officer%22"
   },
   "resend_version": 1
 }
