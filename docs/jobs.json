@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:05+00:00",
+ "updated": "2026-12-03T21:20+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -52,6 +52,19 @@
    "deadline": "",
    "desc": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach…",
    "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4241246/data-coordinator",
+   "title": "Data Coordinator",
+   "org": "International Rescue Committee",
+   "location": "United States of America",
+   "url": "https://reliefweb.int/job/4241246/data-coordinator",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-03",
+   "deadline": "2027-01-01",
+   "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 1 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen th",
+   "priority": 1
   },
   {
    "grade": "Not specified",
