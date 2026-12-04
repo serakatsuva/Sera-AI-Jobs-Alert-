@@ -5,7 +5,7 @@
   "ReliefWeb": 0,
   "Remotive": 60,
   "Jobicy": 103,
-  "UN Careers": 485,
+  "UN Careers": 488,
   "ReliefWeb · Information Management": 20,
   "ReliefWeb · Data & GIS": 20,
   "ReliefWeb · M&E / MEAL": 20,
@@ -16,20 +16,20 @@
   "ReliefWeb · RDC": 20,
   "ReliefWeb · ICT & IT": 20,
   "UNHCR": "erreur: HTTP Error 429: Too Many Requests",
-  "WFP": 7
+  "WFP": 6
  },
  "telegram": [],
  "bot": "SeraIAJobsAlertIMs_bot",
- "updates": 3,
- "relevant": 82,
+ "updates": 6,
+ "relevant": 80,
  "new": 1,
- "sent": 32,
- "reminders": 0,
+ "sent": 34,
+ "reminders": 34,
  "saved_reminders": 0,
  "digests": 0,
- "subscribers": 32,
+ "subscribers": 34,
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2026-12-03T21:20+00:00"
+ "at": "2026-12-04T01:13+00:00"
 }
