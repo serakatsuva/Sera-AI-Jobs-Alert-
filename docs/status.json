@@ -3,7 +3,7 @@
  "chat_id_secret": false,
  "sources": {
   "ReliefWeb": 0,
-  "Remotive": 64,
+  "Remotive": 60,
   "Jobicy": 104,
   "UN Careers": 454,
   "ReliefWeb · Information Management": 20,
@@ -16,20 +16,20 @@
   "ReliefWeb · RDC": 20,
   "ReliefWeb · ICT & IT": 20,
   "UNHCR": "erreur: HTTP Error 429: Too Many Requests",
-  "WFP": "erreur: Expecting value: line 1 column 1 (char 0)"
+  "WFP": 6
  },
  "telegram": [],
  "bot": "SeraIAJobsAlertIMs_bot",
- "updates": 3,
- "relevant": 79,
- "new": 12,
- "sent": 468,
- "reminders": 78,
+ "updates": 0,
+ "relevant": 76,
+ "new": 1,
+ "sent": 39,
+ "reminders": 0,
  "saved_reminders": 0,
  "digests": 0,
  "subscribers": 39,
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2026-12-05T08:02+00:00"
+ "at": "2026-12-05T17:18+00:00"
 }

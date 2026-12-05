@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:02+00:00",
+ "updated": "2026-12-05T17:18+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -129,6 +129,19 @@
    "posted": "2026-12-05",
    "deadline": "",
    "desc": "Canonical is hiring a Python Software Engineer to join the Certification team, who make the tools which enable us to know that a desktop, laptop, server or IoT device is working properly. We work at the interface of hardware and software, so the ideal candidate is a Python developer familiar with hardware. The Certification team…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/167520-fullstack-software-engineer",
+   "title": "Fullstack Software Engineer",
+   "org": "Amplemarket",
+   "location": "EMEA, LATAM",
+   "url": "https://jobicy.com/jobs/167520-fullstack-software-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-05",
+   "deadline": "",
+   "desc": "What is Amplemarket all about? Amplemarket's premise is that a lot of the playbooks used by B2B sales teams that worked 5 years ago don't cut it anymore. In today's environment, sales teams need to have a tremendous amount of information about their prospects to decide when is the best moment and channel to reach…",
    "priority": 0
   },
   {
