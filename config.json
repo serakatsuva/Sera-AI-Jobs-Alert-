@@ -218,5 +218,83 @@
     "statistics",
     "reporting",
     "information technology"
-  ]
+  ],
+  "news_feeds": {
+    "Centre for Humanitarian Data": {
+      "url": "https://centre.humdata.org/feed/",
+      "tags": [
+        "data",
+        "im"
+      ]
+    },
+    "ReliefWeb · IM & Data reports": {
+      "url": "https://reliefweb.int/updates/rss.xml?search=%22information%20management%22%20OR%20%22humanitarian%20data%22%20OR%20%22data%20responsibility%22",
+      "tags": [
+        "im",
+        "data"
+      ]
+    },
+    "ReliefWeb · DRC analysis": {
+      "url": "https://reliefweb.int/updates/rss.xml?search=%22Democratic%20Republic%20of%20the%20Congo%22%20AND%20(analysis%20OR%20assessment%20OR%20dashboard)",
+      "tags": [
+        "im"
+      ]
+    },
+    "ICTworks (ICT4D)": {
+      "url": "https://www.ictworks.org/feed/",
+      "tags": [
+        "ict"
+      ]
+    },
+    "NetHope": {
+      "url": "https://nethope.org/feed/",
+      "tags": [
+        "ict"
+      ]
+    },
+    "QGIS blog": {
+      "url": "https://blog.qgis.org/feed/",
+      "tags": [
+        "gis"
+      ]
+    },
+    "Esri ArcGIS blog": {
+      "url": "https://www.esri.com/arcgis-blog/feed/",
+      "tags": [
+        "gis"
+      ]
+    },
+    "Microsoft Power BI blog": {
+      "url": "https://powerbi.microsoft.com/en-us/blog/feed/",
+      "tags": [
+        "data"
+      ]
+    },
+    "Google AI blog": {
+      "url": "https://blog.google/technology/ai/rss/",
+      "tags": [
+        "ai"
+      ]
+    },
+    "KDnuggets": {
+      "url": "https://www.kdnuggets.com/feed",
+      "tags": [
+        "data",
+        "ai"
+      ]
+    },
+    "BetterEvaluation": {
+      "url": "https://www.betterevaluation.org/rss.xml",
+      "tags": [
+        "me"
+      ]
+    },
+    "Kobo Toolbox": {
+      "url": "https://www.kobotoolbox.org/feed/",
+      "tags": [
+        "data",
+        "me"
+      ]
+    }
+  }
 }

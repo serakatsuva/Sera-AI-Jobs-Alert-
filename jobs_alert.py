@@ -351,7 +351,7 @@ STORE_FILE = ROOT / "data" / "store.enc"            # abonnés chiffrés (dépô
 OLD_SUBS_FILE = ROOT / "data" / "subscribers.json"   # ancien format en clair (migré puis supprimé)
 CHANNEL = os.getenv("TELEGRAM_CHANNEL", "").strip()  # ex. @SeraAIJobs (optionnel)
 BOT_USERNAME = os.getenv("BOT_USERNAME", "SeraIAJobsAlertIMs_bot")
-PROFILE_VERSION = "5"
+PROFILE_VERSION = "6"
 STORE_KEY_SRC = os.getenv("STORE_KEY", "").strip() or TOKEN
 
 
@@ -501,7 +501,8 @@ TXT = {
             "M&E/MEAL, Statistics and AI</b> from the UN, NGOs and humanitarian organisations.\n\n"
             "<b>Commands</b>\n/latest — latest jobs\n/closing — closing within 3 days\n/drc — DRC, Africa & humanitarian\n"
             "/search <i>keyword</i> — e.g. <code>/search GIS Goma</code>\n/topics — choose your fields\n"
-            "/region — DRC, Africa or worldwide\n/saved — your saved jobs ⭐\n/lang — Français / English\n"
+            "/region — DRC, Africa or worldwide\n/saved — your saved jobs ⭐\n/news — key articles 📚\n"
+            "/feedback — send us your idea 💬\n/lang — Français / English\n"
             "/stop — unsubscribe\n\n<i>New jobs are checked every 4 hours. Every Monday you get a weekly summary.</i>"),
         "topics_q": "🎯 <b>Which fields interest you?</b>\nTap to select (✅). Nothing selected = all fields.",
         "region_q": "📍 <b>Where do you want jobs from?</b>",
@@ -535,7 +536,8 @@ TXT = {
             "Suivi-Évaluation/MEAL, Statistiques et IA</b> de l'ONU, des ONG et des organisations humanitaires.\n\n"
             "<b>Commandes</b>\n/latest — dernières offres\n/closing — clôture sous 3 jours\n/drc — RDC, Afrique & humanitaire\n"
             "/search <i>mot-clé</i> — ex. <code>/search GIS Goma</code>\n/topics — choisir vos domaines\n"
-            "/region — RDC, Afrique ou monde\n/saved — vos offres sauvées ⭐\n/lang — Français / English\n"
+            "/region — RDC, Afrique ou monde\n/saved — vos offres sauvées ⭐\n/news — articles clés 📚\n"
+            "/feedback — envoyez-nous votre idée 💬\n/lang — Français / English\n"
             "/stop — se désabonner\n\n<i>Nouvelles offres vérifiées toutes les 4 heures. Résumé chaque lundi.</i>"),
         "topics_q": "🎯 <b>Quels domaines vous intéressent ?</b>\nTouchez pour sélectionner (✅). Rien = tous les domaines.",
         "region_q": "📍 <b>D'où voulez-vous recevoir les offres ?</b>",
@@ -608,7 +610,8 @@ def setup_profile():
             ("closing", "Jobs closing within 3 days"), ("drc", "Jobs in DRC / Africa / humanitarian"),
             ("search", "Search jobs, e.g. /search GIS"), ("topics", "Choose your fields"),
             ("region", "DRC, Africa or worldwide"), ("saved", "Your saved jobs"),
-            ("lang", "Français / English"), ("stop", "Unsubscribe"), ("help", "How it works")]
+            ("news", "Key articles: daily / weekly / off"), ("lang", "Français / English"),
+            ("feedback", "Send us your idea or problem"), ("stop", "Unsubscribe"), ("help", "How it works")]
     tg("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in cmds]))
     tg("setMyShortDescription", short_description=(
         "Job alerts for Data, Information Management, ICT, GIS, M&E and AI — UN, NGOs & humanitarian. By Ser@ AI EXPERT."))
@@ -657,7 +660,13 @@ def stats_text(open_jobs):
         f"🌐 Language: EN {by_lang['en']} · FR {by_lang['fr']}",
         "📍 Region: " + " · ".join(f"{REGIONS[k]} {v}" for k, v in by_reg.items()),
         "🎯 Topics: " + (" · ".join(f"{k} {v}" for k, v in by_top.items() if v) or "none chosen"),
-        f"⭐ Saved jobs: {sum(len(s.get('saved') or []) for s in subs)}", "",
+        f"⭐ Saved jobs: {sum(len(s.get('saved') or []) for s in subs)}",
+        "📚 Articles: " + " · ".join(f"{k} {sum(1 for s in subs if s.get('news', 'daily') == k)}"
+                                    for k in ("daily", "weekly", "off")),
+        "👋 Why people left: " + (" · ".join(f"{k} {v}" for k, v in STORE.get("stop_reasons", {}).items()) or "—"),
+        f"💬 Feedback received: {len(STORE.get('feedback', []))}"
+        + (f" · last: “{html.escape(STORE['feedback'][-1]['text'][:80])}”" if STORE.get("feedback") else ""),
+        f"🗳 Polls sent: {len(STORE.get('polls', []))}", "",
         f"💼 Open jobs tracked: <b>{len(open_jobs)}</b>",
         f"📤 Last scan: {last.get('at', '?')} UTC · {last.get('new', 0)} new · {last.get('sent', 0)} messages",
     ]
@@ -721,8 +730,11 @@ def handle_command(chat, cid, cmd, arg, msg, open_jobs, newest, index):
     elif cid not in SUBS and cmd not in ("/help", "/lang"):
         say(chat, T(chat, "start_first") + " /start")
     elif cmd == "/stop":
+        lg = lang(cid)
         SUBS.pop(cid, None)
-        say(chat, T(chat, "stop"))
+        say(chat, TXT[lg]["stop"])
+        say(chat, STOP_REASONS[lg]["q"], reply_markup=kb(
+            [[{"text": STOP_REASONS[lg][k], "callback_data": f"why:{k}:{lg}"}] for k in ("many", "irrelevant", "found", "other")]))
     elif cmd == "/latest":
         send_list(chat, [j for j in newest if wants(chat, j)] or newest, "none")
     elif cmd == "/closing":
@@ -752,6 +764,25 @@ def handle_command(chat, cid, cmd, arg, msg, open_jobs, newest, index):
         else:
             SUBS[cid]["kw"] = [k.strip() for k in re.split(r"[,;]", arg) if k.strip()][:10]
             say(chat, T(chat, "filter_on", k=html.escape(", ".join(SUBS[cid]["kw"]))))
+    elif cmd == "/news":
+        if arg.lower() in ("daily", "weekly", "off"):
+            SUBS[cid]["news"] = arg.lower()
+        say(chat, NEWS_TXT[lang(cid)]["q"], reply_markup=news_kb(cid))
+        if not send_news(cid, load(NEWS_FILE, {}).get("articles", []), 5):
+            say(chat, NEWS_TXT[lang(cid)]["none"])
+    elif cmd == "/feedback":
+        F = FEEDBACK_TXT[lang(cid)]
+        if not arg:
+            say(chat, F["help"])
+        else:
+            STORE.setdefault("feedback", []).append({"day": TODAY.isoformat(), "text": arg[:500]})
+            del STORE["feedback"][:-200]
+            if OWNER:
+                say(OWNER, f"💬 <b>Feedback</b> from {html.escape(SUBS[cid].get('name') or '?')} "
+                           f"({SUBS[cid].get('lang', 'en').upper()}):\n\n{html.escape(arg[:1500])}")
+            say(chat, F["ok"])
+    elif cmd == "/poll" and is_owner(cid):
+        send_poll(chat, arg)
     elif cmd == "/stats" and is_owner(cid):
         say(chat, stats_text(open_jobs))
     elif cmd in ("/subscribers", "/abonnes") and is_owner(cid):
@@ -798,7 +829,16 @@ def handle_button(cq, index):
     chat = str(msg.get("chat", {}).get("id", user))
     cid = chat if chat in SUBS else user
     note = ""
-    if data.startswith("s:"):                       # ⭐ sauver une offre
+    if data.startswith("why:"):                     # raison du désabonnement
+        _, reason, lg = (data.split(":") + ["en"])[:3]
+        reasons = STORE.setdefault("stop_reasons", {})
+        reasons[reason] = reasons.get(reason, 0) + 1
+        note = STOP_REASONS.get(lg, STOP_REASONS["en"])["thanks"]
+        try:
+            tg("editMessageText", chat_id=chat, message_id=msg.get("message_id"), text=note)
+        except Exception:
+            pass
+    elif data.startswith("s:"):                     # ⭐ sauver une offre
         if user not in SUBS:
             note = T(user, "start_first")
         else:
@@ -820,6 +860,10 @@ def handle_button(cq, index):
         elif data.startswith("l:") and data[2:] in TXT:
             s["lang"] = data[2:]
             markup = lang_kb(cid)
+        elif data.startswith("n:") and data[2:] in ("daily", "weekly", "off"):
+            s["news"] = data[2:]
+            markup = news_kb(cid)
+            note = NEWS_TXT[lang(cid)]["ok"].format(v=NEWS_TXT[lang(cid)][data[2:]])
         elif data == "ok":
             note = T(cid, "done")
         if markup:
@@ -916,6 +960,219 @@ def weekly_digest(open_jobs):
         time.sleep(0.05)
     STORE["digest_week"] = week
     return n
+
+
+# ---------------------------------------------------------------- articles (Ser@ Knowledge Alerts)
+NEWS_FILE = ROOT / "docs" / "news.json"
+NEWS_SEEN_FILE = ROOT / "data" / "news_seen.json"
+NEWS_TXT = {
+    "en": {"title": "📚 <b>Ser@ Knowledge Alerts</b> — key reads in Data, IM, ICT, GIS, M&E & AI",
+           "read": "Read", "none": "No new articles right now. Check again later!",
+           "q": "📚 <b>Knowledge Alerts</b>\nHow often do you want key articles (Data, IM, ICT, GIS, M&E, AI, careers)?",
+           "daily": "📅 Daily", "weekly": "🗓 Weekly (Monday)", "off": "🔕 Off", "ok": "✅ Saved: {v}"},
+    "fr": {"title": "📚 <b>Ser@ Knowledge Alerts</b> — lectures clés en Data, IM, ICT, SIG, S&E et IA",
+           "read": "Lire", "none": "Pas de nouvel article pour le moment. Revenez plus tard !",
+           "q": "📚 <b>Knowledge Alerts</b>\nÀ quelle fréquence voulez-vous recevoir les articles clés (Data, IM, ICT, SIG, S&E, IA, carrière) ?",
+           "daily": "📅 Chaque jour", "weekly": "🗓 Chaque semaine (lundi)", "off": "🔕 Désactivé",
+           "ok": "✅ Enregistré : {v}"},
+}
+CAREER_WORDS = ["career", "job", "interview", "cv", "resume", "p11", "fellowship", "scholarship", "internship",
+                "training", "course", "certificate", "webinar", "skills", "carrière", "formation", "bourse"]
+
+
+def src_news(name, url, tags):
+    root = ET.fromstring(http_get(url).encode("utf-8"))
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    items = [(it.findtext("title", ""), it.findtext("link", ""), it.findtext("pubDate", ""),
+              it.findtext("description", "")) for it in root.iter("item")]
+    for it in root.findall("a:entry", ns):
+        link = it.find("a:link", ns)
+        items.append((it.findtext("a:title", "", ns), link.get("href", "") if link is not None else "",
+                      it.findtext("a:published", "", ns) or it.findtext("a:updated", "", ns),
+                      it.findtext("a:summary", "", ns) or it.findtext("a:content", "", ns)))
+    for title, link, date, desc in items[:15]:
+        summary = clean(desc)
+        summary = summary[:220].rsplit(" ", 1)[0] + "…" if len(summary) > 220 else summary
+        out.append({"id": link.strip(), "title": clean(title, 180), "url": link.strip(), "source": name,
+                    "date": norm_date(date), "summary": summary, "tags": tags})
+    return out
+
+
+def news_topics(a):
+    t = f"{a['title']} {a['summary']}".lower()
+    found = [k for k, (_, kws) in TOPICS.items() if any(has(w, t) for w in kws)]
+    if any(has(w, t) for w in CAREER_WORDS):
+        found.append("career")
+    return sorted(set(found) | set(a.get("tags", [])))
+
+
+def collect_news():
+    """Lit les flux d'articles, garde les récents (7 jours) et non encore vus."""
+    arts = []
+    for name, f in CONFIG.get("news_feeds", {}).items():
+        try:
+            got = src_news(name, f["url"], f.get("tags", []))
+            STATUS["sources"]["📚 " + name] = len(got)
+            arts += got
+        except Exception as e:
+            STATUS["sources"]["📚 " + name] = f"erreur: {e}"[:150]
+    week = (TODAY - timedelta(days=7)).isoformat()
+    seen = set(load(NEWS_SEEN_FILE, []))
+    fresh, keys = [], set()
+    for a in arts:
+        k = re.sub(r"[^a-z0-9]", "", a["title"].lower())[:60]
+        if a["url"] and a["id"] not in seen and k not in keys and (not a["date"] or a["date"] >= week):
+            a["topics"] = news_topics(a)
+            fresh.append(a)
+            keys.add(k)
+    fresh.sort(key=lambda a: a["date"] or "", reverse=True)
+    old = [a for a in load(NEWS_FILE, {}).get("articles", []) if (a.get("date") or week) >= week]
+    store = {a["id"]: a for a in old}
+    store.update({a["id"]: a for a in fresh})
+    articles = sorted(store.values(), key=lambda a: a.get("date") or "", reverse=True)[:150]
+    save(NEWS_FILE, {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "articles": articles})
+    STATUS["news_new"] = len(fresh)
+    return articles
+
+
+def news_for(cid, articles, n=5):
+    tops = set(SUBS.get(str(cid), {}).get("topics") or [])
+    sent = set(SUBS.get(str(cid), {}).get("news_sent") or [])
+    pool = [a for a in articles if a["id"] not in sent]
+    if tops:  # ses domaines d'abord, puis les conseils carrière
+        pool = [a for a in pool if tops & set(a.get("topics", [])) or "career" in a.get("topics", [])] or pool
+    # une seule fois par source dans la sélection, pour varier
+    picked, srcs = [], set()
+    for a in pool:
+        if a["source"] not in srcs:
+            picked.append(a)
+            srcs.add(a["source"])
+        if len(picked) == n:
+            break
+    return picked
+
+
+def news_message(cid, arts):
+    L = NEWS_TXT[lang(cid)]
+    lines = [L["title"], ""]
+    for a in arts:
+        lines.append(f"🔹 <b>{html.escape(a['title'])}</b>")
+        if a.get("summary"):
+            lines.append(f"<i>{html.escape(a['summary'])}</i>")
+        lines.append(f"📰 {html.escape(a['source'])} · <a href=\"{html.escape(a['url'])}\">{L['read']} →</a>")
+        lines.append("")
+    lines.append(f"🤖 https://t.me/{BOT_USERNAME}")
+    return "\n".join(lines)
+
+
+def send_news(cid, articles, n=5):
+    arts = news_for(cid, articles, n)
+    if not arts:
+        return False
+    say(cid, news_message(cid, arts))
+    s = SUBS.get(str(cid))
+    if s is not None:
+        s["news_sent"] = ([*(s.get("news_sent") or []), *[a["id"] for a in arts]])[-200:]
+    return True
+
+
+def news_kb(cid):
+    cur = SUBS.get(cid, {}).get("news", "daily")
+    L = NEWS_TXT[lang(cid)]
+    return kb([[{"text": ("✅ " if cur == k else "") + L[k], "callback_data": f"n:{k}"}] for k in ("daily", "weekly", "off")])
+
+
+def news_round(articles):
+    """Envoi automatique : chaque jour (à partir de 7 h à Kinshasa) ou le lundi pour 'weekly'."""
+    if datetime.now(timezone.utc).hour < 6 or STORE.get("news_day") == TODAY.isoformat():
+        return 0
+    n = 0
+    for cid, s in list(SUBS.items()):
+        mode = s.get("news", "daily")
+        if mode == "off" or (mode == "weekly" and TODAY.weekday() != 0):
+            continue
+        try:
+            n += send_news(cid, articles, 5 if mode == "daily" else 8)
+        except urllib.error.HTTPError as e:
+            if e.code == 403:
+                SUBS.pop(cid, None)
+        except Exception as e:
+            STATUS["telegram"].append(f"articles {cid}: {e}"[:200])
+        time.sleep(0.05)
+    if CHANNEL:
+        try:
+            say(CHANNEL, news_message(CHANNEL, articles[:5]))
+        except Exception as e:
+            STATUS["telegram"].append(f"canal articles: {e}"[:200])
+    STORE["news_day"] = TODAY.isoformat()
+    save(NEWS_SEEN_FILE, sorted({a["id"] for a in articles} | set(load(NEWS_SEEN_FILE, [])))[-3000:])
+    return n
+
+
+# ---------------------------------------------------------------- feedback, sondages, rapports
+STOP_REASONS = {
+    "en": {"many": "📨 Too many messages", "irrelevant": "🎯 Jobs not relevant to me", "found": "🎉 I found a job",
+           "other": "💬 Other reason", "q": "Before you go 🙏 — why are you leaving? (one tap, it helps us improve)",
+           "thanks": "Thank you for your feedback 🙏"},
+    "fr": {"many": "📨 Trop de messages", "irrelevant": "🎯 Offres pas pour moi", "found": "🎉 J'ai trouvé un emploi",
+           "other": "💬 Autre raison", "q": "Avant de partir 🙏 — pourquoi nous quittez-vous ? (un clic, ça nous aide)",
+           "thanks": "Merci pour votre retour 🙏"},
+}
+FEEDBACK_TXT = {
+    "en": {"help": "💬 Send your idea or problem like this:\n<code>/feedback I would like jobs in Uganda</code>",
+           "ok": "✅ Thank you! Your message was sent to the Ser@ AI EXPERT team 🙏"},
+    "fr": {"help": "💬 Envoyez votre idée ou problème ainsi :\n<code>/feedback J'aimerais des offres en Ouganda</code>",
+           "ok": "✅ Merci ! Votre message a été transmis à l'équipe Ser@ AI EXPERT 🙏"},
+}
+
+
+def stop_kb(cid):
+    R = STOP_REASONS[lang(cid)]
+    return kb([[{"text": R[k], "callback_data": f"why:{k}"}] for k in ("many", "irrelevant", "found", "other")])
+
+
+def send_poll(owner_chat, arg):
+    """/poll Question | choix 1 | choix 2 … : un seul sondage transféré à tous -> résultats cumulés."""
+    parts = [p.strip() for p in arg.split("|") if p.strip()]
+    if len(parts) < 3:
+        say(owner_chat, "Usage: <code>/poll Your question | Option 1 | Option 2 | Option 3</code> (2 to 10 options)")
+        return
+    r = tg("sendPoll", chat_id=owner_chat, question=parts[0][:300],
+           options=json.dumps([{"text": o[:100]} for o in parts[1:11]]), is_anonymous="true")
+    mid = r.get("result", {}).get("message_id")
+    n = 0
+    for cid in list(SUBS):
+        if str(cid) == str(owner_chat):
+            continue
+        try:
+            tg("forwardMessage", chat_id=cid, from_chat_id=owner_chat, message_id=mid)
+            n += 1
+        except urllib.error.HTTPError as e:
+            if e.code == 403:
+                SUBS.pop(cid, None)
+        except Exception:
+            pass
+        time.sleep(0.05)
+    if CHANNEL:
+        try:
+            tg("forwardMessage", chat_id=CHANNEL, from_chat_id=owner_chat, message_id=mid)
+        except Exception:
+            pass
+    STORE.setdefault("polls", []).append({"q": parts[0][:100], "day": TODAY.isoformat(), "sent": n})
+    say(owner_chat, f"✅ Poll sent to {n} subscriber(s). Results are combined in the poll above ☝️")
+
+
+def monthly_report(open_jobs):
+    """Le 1er de chaque mois : rapport au propriétaire."""
+    month = TODAY.strftime("%Y-%m")
+    if TODAY.day != 1 or not OWNER or STORE.get("report_month") == month:
+        return
+    try:
+        say(OWNER, "🗓 <b>Monthly report</b>\n\n" + stats_text(open_jobs))
+        STORE["report_month"] = month
+    except Exception as e:
+        STATUS["telegram"].append(f"rapport mensuel: {e}"[:200])
 
 
 def fmt_date(d):
@@ -1050,6 +1307,11 @@ def finish(relevant):
                 save(REMIND_FILE, sorted(reminded)[-2000:])
                 mine = personal_reminders(open_jobs)
                 digests = weekly_digest(open_jobs)
+                try:
+                    STATUS["news_sent"] = news_round(collect_news())
+                except Exception as e:
+                    STATUS["telegram"].append(f"articles: {e}"[:200])
+                monthly_report(open_jobs)
             save_store()
     if not COMMANDS_ONLY:
         if not TOKEN:

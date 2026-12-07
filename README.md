@@ -38,8 +38,10 @@ Toute personne qui envoie **/start** au bot est abonnée, choisit ses domaines, 
 | `/search GIS Goma` | Recherche par mots-clés |
 | `/topics` · `/region` · `/lang` | Domaines (boutons) · RDC / Afrique / monde · Français / English |
 | `/saved` | Offres sauvées avec ⭐ (rappel personnel 1–2 jours avant la clôture) |
-| `/stop` · `/help` | Désabonnement · aide |
-| `/stats` · `/announce texte` | **Réservé au propriétaire** : statistiques · message à tous les abonnés |
+| `/news` | 📚 Articles clés (Data, IM, ICT, SIG, S&E, IA, carrière) : chaque jour / chaque semaine / désactivé |
+| `/feedback texte` | Envoie une idée ou un problème au propriétaire |
+| `/stop` · `/help` | Désabonnement (avec la raison, en un clic) · aide |
+| `/stats` · `/subscribers` · `/announce texte` · `/poll Question \| A \| B` | **Réservé au propriétaire** : statistiques · noms · message à tous · sondage (résultats cumulés) |
 
 - Nouvelles offres : **toutes les 4 heures** (`jobs.yml`) · commandes : **toutes les 15 minutes** (`commands.yml`).
 - Résumé hebdomadaire chaque **lundi**.
