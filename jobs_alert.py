@@ -981,7 +981,10 @@ CAREER_WORDS = ["career", "job", "interview", "cv", "resume", "p11", "fellowship
 
 
 def src_news(name, url, tags):
-    root = ET.fromstring(http_get(url).encode("utf-8"))
+    raw = http_get(url)
+    raw = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)", "&amp;", raw)  # flux mal formés (& isolés)
+    raw = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", raw)
+    root = ET.fromstring(raw.encode("utf-8"))
     ns = {"a": "http://www.w3.org/2005/Atom"}
     out = []
     items = [(it.findtext("title", ""), it.findtext("link", ""), it.findtext("pubDate", ""),

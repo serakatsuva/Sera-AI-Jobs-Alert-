@@ -220,13 +220,6 @@
     "information technology"
   ],
   "news_feeds": {
-    "Centre for Humanitarian Data": {
-      "url": "https://centre.humdata.org/feed/",
-      "tags": [
-        "data",
-        "im"
-      ]
-    },
     "ReliefWeb · IM & Data reports": {
       "url": "https://reliefweb.int/updates/rss.xml?search=%22information%20management%22%20OR%20%22humanitarian%20data%22%20OR%20%22data%20responsibility%22",
       "tags": [
@@ -252,12 +245,6 @@
         "ict"
       ]
     },
-    "QGIS blog": {
-      "url": "https://blog.qgis.org/feed/",
-      "tags": [
-        "gis"
-      ]
-    },
     "Esri ArcGIS blog": {
       "url": "https://www.esri.com/arcgis-blog/feed/",
       "tags": [
@@ -276,24 +263,30 @@
         "ai"
       ]
     },
-    "KDnuggets": {
-      "url": "https://www.kdnuggets.com/feed",
+    "ReliefWeb · GIS & mapping": {
+      "url": "https://reliefweb.int/updates/rss.xml?search=GIS%20OR%20mapping%20OR%20geospatial%20OR%20%22satellite%20imagery%22",
       "tags": [
-        "data",
-        "ai"
+        "gis"
       ]
     },
-    "BetterEvaluation": {
-      "url": "https://www.betterevaluation.org/rss.xml",
+    "ReliefWeb · M&E / MEAL": {
+      "url": "https://reliefweb.int/updates/rss.xml?search=%22monitoring%20and%20evaluation%22%20OR%20MEAL%20OR%20accountability",
       "tags": [
         "me"
       ]
     },
-    "Kobo Toolbox": {
-      "url": "https://www.kobotoolbox.org/feed/",
+    "ReliefWeb · AI & digital": {
+      "url": "https://reliefweb.int/updates/rss.xml?search=%22artificial%20intelligence%22%20OR%20%22digital%20transformation%22%20OR%20%22data%20protection%22",
+      "tags": [
+        "ai",
+        "ict"
+      ]
+    },
+    "Humanitarian Data Exchange (HDX) news": {
+      "url": "https://centre.humdata.org/feed",
       "tags": [
         "data",
-        "me"
+        "im"
       ]
     }
   }
