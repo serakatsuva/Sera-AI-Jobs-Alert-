@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:28+00:00",
+ "updated": "2026-12-07T20:21+00:00",
  "jobs": [
   {
    "grade": "Senior",
@@ -13,6 +13,19 @@
    "deadline": "",
    "desc": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
    "priority": 0
+  },
+  {
+   "grade": "P4",
+   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Cloud-Infrastructure-Services-Team-Lead--P4-_JR126585",
+   "title": "Cloud Infrastructure Services Team Lead (P4)",
+   "org": "WFP",
+   "location": "Rome, Italy",
+   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Cloud-Infrastructure-Services-Team-Lead--P4-_JR126585",
+   "source": "WFP",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-21",
+   "desc": "DEADLINE FOR APPLICATIONS 20 December 2026-23:59-GMT+01:00 Central European Time (Rome) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistan",
+   "priority": 2
   },
   {
    "grade": "Not specified",
@@ -158,13 +171,26 @@
    "priority": 0
   },
   {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4241485/meal-officer-national-position",
+   "title": "MEAL Officer, National Position",
+   "org": "Near East Foundation",
+   "location": "Jordan",
+   "url": "https://reliefweb.int/job/4241485/meal-officer-national-position",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-05",
+   "deadline": "2026-12-31",
+   "desc": "Country: Jordan Organization: Near East Foundation Closing date: 31 Dec 2026 Position Title: MEAL Officer Reports to: Project Manager, with technical guidance from the global MEAL team Location: Amman, Jordan Travel: Frequent travel between project sites within Jordan. Pending final funding confirmation. The Near East Foundation (NEF) anticipates implementing the Jordan MSME Evergreen Fund, a multi-year enterprise development and innovative financing programme designed to expand access to appropriate finance and tailored business support for underserved micro, small, and medium enterprises (MS",
+   "priority": 0
+  },
+  {
    "grade": "Senior",
    "id": "https://reliefweb.int/job/4239610/senior-data-quality-assurance-specialist",
    "title": "Senior Data & Quality Assurance Specialist",
    "org": "International Rescue Committee",
    "location": "United States of America",
    "url": "https://reliefweb.int/job/4239610/senior-data-quality-assurance-specialist",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · M&E / MEAL",
    "posted": "2026-12-04",
    "deadline": "2027-01-31",
    "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
