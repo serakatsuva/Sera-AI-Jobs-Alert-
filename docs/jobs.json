@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-06T22:50+00:00",
+ "updated": "2026-12-07T08:28+00:00",
  "jobs": [
+  {
+   "grade": "Senior",
+   "id": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
+   "title": "Senior Juju Software Engineer (Go)",
+   "org": "Canonical",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
+   "source": "Jobicy",
+   "posted": "2026-12-07",
+   "deadline": "",
+   "desc": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
+   "priority": 0
+  },
   {
    "grade": "Not specified",
    "id": "https://jobicy.com/jobs/158800-ai-trainers-network-swahili",
@@ -550,19 +563,6 @@
   },
   {
    "grade": "Not specified",
-   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Geospatial-AI-and-Vulnerability-Analytics-Specialist--CST-II-_JR128367",
-   "title": "Geospatial AI and Vulnerability Analytics Specialist (CST II)",
-   "org": "WFP",
-   "location": "Rome, Italy",
-   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Geospatial-AI-and-Vulnerability-Analytics-Specialist--CST-II-_JR128367",
-   "source": "WFP",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-06",
-   "desc": "DEADLINE FOR APPLICATIONS 5 December 2026-23:59-GMT+01:00 Central European Time (Rome) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistanc",
-   "priority": 2
-  },
-  {
-   "grade": "Not specified",
    "id": "https://reliefweb.int/job/4239858/information-technology-specialist-scientific-computing",
    "title": "Information Technology Specialist (Scientific Computing)",
    "org": "Pacific Community",
@@ -836,19 +836,6 @@
   },
   {
    "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/288320?language=en",
-   "title": "National Consultant for AI for Climate-Smart Smallholder Agriculture Capacity Building",
-   "org": "Technology Bank for the Least Developed Countries",
-   "location": "Gebze",
-   "url": "https://careers.un.org/jobSearchDescription/288320?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-06",
-   "desc": "Level : CON Job ID : 288320 Job Network : Job Family : Department/Office : Technology Bank for the Least Developed Countries Duty Station : Gebze Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 11/13/2026 00:00:00 AM (New York time) Deadline : 12/06/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
    "id": "https://careers.un.org/jobSearchDescription/289487?language=en",
    "title": "Consultant for a Training Workshop on Artificial Intelligence Applications and Governance in Moroccan Public Administration",
    "org": "Economic and Social Commission for Western Asia",
@@ -1082,19 +1069,6 @@
    "priority": 0
   },
   {
-   "grade": "P-3",
-   "id": "https://careers.un.org/jobSearchDescription/287081?language=en",
-   "title": "Information Technology (IT) Manager",
-   "org": "International Seabed Authority",
-   "location": "KINGSTON",
-   "url": "https://careers.un.org/jobSearchDescription/287081?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-06",
-   "desc": "Level : P-3 Job ID : 287081 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : International Seabed Authority Duty Station : KINGSTON Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 10/22/2026 00:00:00 AM (New York time) Deadline : 12/06/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "CON",
    "id": "https://careers.un.org/jobSearchDescription/289410?language=en",
    "title": "Information Technology Support Associate",
@@ -1222,6 +1196,19 @@
    "posted": "",
    "deadline": "2026-12-13",
    "desc": "Level : P-3 Job ID : 286251 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 10/29/2026 00:00:00 AM (New York time) Deadline : 12/13/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "Intern",
+   "id": "https://careers.un.org/jobSearchDescription/289491?language=en",
+   "title": "Telecommunications/ Network Engineer - For internal candidates only",
+   "org": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "AMMAN",
+   "url": "https://careers.un.org/jobSearchDescription/289491?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-20",
+   "desc": "Level : Job ID : 289491 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : AMMAN Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings - Fixed Term Limited Posted Date : 12/07/2026 00:00:00 AM (New York time) Deadline : 12/20/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
