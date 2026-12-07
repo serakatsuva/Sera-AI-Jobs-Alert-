@@ -4,7 +4,7 @@ Bot Telegram (@SeraIAJobsAlertIMs_bot) qui cherche automatiquement les offres en
 **Information Management, Data, GIS, M&E, BI et IA**, met en avant la **RDC, l'Afrique
 et l'humanitaire**, et publie une page web filtrable.
 
-Tourne gratuitement sur **GitHub Actions** (toutes les 4 heures (6 fois par jour)
+Tourne gratuitement sur **GitHub Actions** (toutes les heures
 
 ## Sources
 | Source | Type | Note |
@@ -43,7 +43,7 @@ Toute personne qui envoie **/start** au bot est abonnée, choisit ses domaines, 
 | `/stop` · `/help` | Désabonnement (avec la raison, en un clic) · aide |
 | `/stats` · `/subscribers` · `/announce texte` · `/poll Question \| A \| B` | **Réservé au propriétaire** : statistiques · noms · message à tous · sondage (résultats cumulés) |
 
-- Nouvelles offres : **toutes les 4 heures** (`jobs.yml`) · commandes : **toutes les 15 minutes** (`commands.yml`).
+- Nouvelles offres : **toutes les heures** (`jobs.yml`) · commandes : **toutes les 15 minutes** (`commands.yml`).
 - Résumé hebdomadaire chaque **lundi**.
 - La liste des abonnés est **chiffrée** (`data/store.enc`) avec le token du bot : si tu changes le token,
   ajoute d'abord l'ancien en secret `STORE_KEY`, sinon la liste devient illisible.

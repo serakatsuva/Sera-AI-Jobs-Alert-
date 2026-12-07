@@ -2,7 +2,7 @@ name: Sera Jobs Alert
 
 on:
   schedule:
-    - cron: "17 */4 * * *"       # toutes les 4 heures
+    - cron: "17 * * * *"         # toutes les heures
   workflow_dispatch:              # bouton "Run workflow" pour lancer à la main
   push:                           # se lance aussi après chaque mise à jour du code
     branches: [main]

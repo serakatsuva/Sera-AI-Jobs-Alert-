@@ -503,7 +503,7 @@ TXT = {
             "/search <i>keyword</i> — e.g. <code>/search GIS Goma</code>\n/topics — choose your fields\n"
             "/region — DRC, Africa or worldwide\n/saved — your saved jobs ⭐\n/news — key articles 📚\n"
             "/feedback — send us your idea 💬\n/lang — Français / English\n"
-            "/stop — unsubscribe\n\n<i>New jobs are checked every 4 hours. Every Monday you get a weekly summary.</i>"),
+            "/stop — unsubscribe\n\n<i>New jobs are checked every hour. Every Monday you get a weekly summary.</i>"),
         "topics_q": "🎯 <b>Which fields interest you?</b>\nTap to select (✅). Nothing selected = all fields.",
         "region_q": "📍 <b>Where do you want jobs from?</b>",
         "lang_q": "🌐 Choose your language / Choisissez votre langue",
@@ -538,7 +538,7 @@ TXT = {
             "/search <i>mot-clé</i> — ex. <code>/search GIS Goma</code>\n/topics — choisir vos domaines\n"
             "/region — RDC, Afrique ou monde\n/saved — vos offres sauvées ⭐\n/news — articles clés 📚\n"
             "/feedback — envoyez-nous votre idée 💬\n/lang — Français / English\n"
-            "/stop — se désabonner\n\n<i>Nouvelles offres vérifiées toutes les 4 heures. Résumé chaque lundi.</i>"),
+            "/stop — se désabonner\n\n<i>Nouvelles offres vérifiées toutes les heures. Résumé chaque lundi.</i>"),
         "topics_q": "🎯 <b>Quels domaines vous intéressent ?</b>\nTouchez pour sélectionner (✅). Rien = tous les domaines.",
         "region_q": "📍 <b>D'où voulez-vous recevoir les offres ?</b>",
         "lang_q": "🌐 Choisissez votre langue / Choose your language",
