@@ -5,15 +5,15 @@
  "telegram": [],
  "bot": "SeraIAJobsAlertIMs_bot",
  "updates": 2,
- "relevant": 88,
- "new": 1,
+ "relevant": 91,
+ "new": 0,
  "sent": 0,
  "reminders": 0,
  "saved_reminders": 0,
  "digests": 0,
- "subscribers": 39,
+ "subscribers": 41,
  "store_ok": true,
  "channel": null,
  "mode": "commands",
- "at": "2026-12-04T18:32+00:00"
+ "at": "2026-12-08T14:59+00:00"
 }
