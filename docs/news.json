@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-07T20:41+00:00",
+ "updated": "2026-12-08T07:15+00:00",
  "articles": [
+  {
+   "id": "https://www.ictworks.org/ambitious-ai-in-education-will-beat-11-per-child-phone-tutoring/",
+   "title": "Ambitious AI in Education Can Beat $11 Per Child Phone Tutoring",
+   "url": "https://www.ictworks.org/ambitious-ai-in-education-will-beat-11-per-child-phone-tutoring/",
+   "source": "ICTworks (ICT4D)",
+   "date": "2026-12-08",
+   "summary": "Ethan Mollick directs the Generative AI Lab at Wharton. He wrote on LinkedIn that frontier models can now cheaply give anyone with a cellphone the equivalent of very good personalized human help. He argued that human…",
+   "tags": [
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/declaration-preserving-humanity-war-enarptruzh",
+   "title": "World: Declaration on Preserving Humanity in War [EN/AR/PT/RU/ZH]",
+   "url": "https://reliefweb.int/report/world/declaration-preserving-humanity-war-enarptruzh",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-08",
+   "summary": "Country: World Source: International Committee of the Red Cross Please refer to the attached files. War divides States. Humanity unites them. The declaration below was adopted at the High-Level Conference on Humanity in…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/democratic-republic-congo/mobility-and-around-health-zones-affected-2026-bundibugyo-ebola-outbreak-democratic-republic-congo-cohort-time-shares-origin-and-destination-health-zone-based-privacy-secure",
    "title": "Mobility in and around the health zones affected by the 2026 Bundibugyo Ebola outbreak in the Democratic Republic of the Congo — Cohort time shares per origin and destination healt",
@@ -158,6 +187,91 @@
     "me"
    ],
    "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/unhcr-route-based-approach-update-advancing-operationalization-2026-december-2026",
+   "title": "World: UNHCR Route-Based Approach Update: Advancing Operationalization in 2026 (December 2026)",
+   "url": "https://reliefweb.int/report/world/unhcr-route-based-approach-update-advancing-operationalization-2026-december-2026",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-07",
+   "summary": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. This update highlights progress of UNHCR and partners in operationalizing the route-based approach in 2026, including…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/un-women-statement-international-human-rights-day-2026",
+   "title": "World: UN Women statement for International Human Rights Day 2026",
+   "url": "https://reliefweb.int/report/world/un-women-statement-international-human-rights-day-2026",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-07",
+   "summary": "Country: World Source: UN Women Human rights belong to everyone. They are not privileges to be granted or taken away. As we mark Human Rights Day (10 December) and commemorate the adoption of the Universal Declaration…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/haiti/recommendations-54th-session-universal-periodic-review",
+   "title": "Haiti: Recommendations for the 54th Session of the Universal Periodic Review",
+   "url": "https://reliefweb.int/report/haiti/recommendations-54th-session-universal-periodic-review",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-07",
+   "summary": "Countries: Haiti, South Sudan, Sudan, Syrian Arab Republic, Ukraine, Venezuela (Bolivarian Republic of) Source: Global Centre for the Responsibility to Protect Your Excellency, The Global Centre for the Responsibility…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/myanmar/remarks-special-envoy-myanmar-security-council-delivered-united-nations-peace-operations",
+   "title": "Remarks by Special Envoy on Myanmar to the Security Council [as delivered] | United Nations Peace Operations",
+   "url": "https://reliefweb.int/report/myanmar/remarks-special-envoy-myanmar-security-council-delivered-united-nations-peace-operations",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-07",
+   "summary": "Country: Myanmar Source: UN Department of Political and Peacebuilding Affairs Security Council VTC Julie Bishop, Special Envoy of the Secretary-General on Myanmar Mr. President, On 19 November, the International Court…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/myanmar/statement-40th-special-session-human-rights-council-statement-nicholas-koumjian-head-independent-investigative-mechanism-myanmar",
+   "title": "Statement at the 40th Special Session of the Human Rights Council: Statement by Nicholas Koumjian, Head of the Independent Investigative Mechanism for Myanmar",
+   "url": "https://reliefweb.int/report/myanmar/statement-40th-special-session-human-rights-council-statement-nicholas-koumjian-head-independent-investigative-mechanism-myanmar",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-07",
+   "summary": "Country: Myanmar Source: UN Human Rights Council Mister President, Excellencies, The Gambia versus Myanmar judgment at the International Court of Justice is a historic moment for international law. The Court found that…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/somalia/gpei-321-high-level-gpei-interview-he-hamza-abdi-barre-prime-minister-federal-republic-somalia",
+   "title": "GPEI 321 High Level GPEI interview with H.E. Hamza Abdi Barre, Prime Minister of the Federal Republic of Somalia",
+   "url": "https://reliefweb.int/report/somalia/gpei-321-high-level-gpei-interview-he-hamza-abdi-barre-prime-minister-federal-republic-somalia",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-07",
+   "summary": "Country: Somalia Source: Global Polio Eradication Initiative The fifth in a series of 321 high-level interviews. 321: 3 Questions, 2 Drops, 1 Goal: #EndPolio Question 1: Somalia has made important progress in polio…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "career",
     "me"
    ]
   },
@@ -852,135 +966,6 @@
    "topics": [
     "data",
     "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-nov-2026-02-nov-2026",
-   "title": "Afghanistan Education Cluster: Monthly Education Cluster Meeting Minutes - Nov 2026 (02 Nov 2026)",
-   "url": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-nov-2026-02-nov-2026",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-11-30",
-   "summary": "Country: Afghanistan Sources: Education Cluster, Save the Children, UN Children's Fund Please refer to the attached file. Agenda: National-level updates: CBS, HNRP 2027 and Cluster Coordination Performance Monitoring…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im",
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/syrian-arab-republic/syria-protection-sector-q3-report-july-september-2026",
-   "title": "Syria Protection Sector Q3 Report | July – September 2026",
-   "url": "https://reliefweb.int/report/syrian-arab-republic/syria-protection-sector-q3-report-july-september-2026",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-11-30",
-   "summary": "Country: Syrian Arab Republic Source: Protection Cluster Please refer to the attached file. 1. Overview Returns continued alongside new and protracted displacement during the third quarter of 2026. UNHCR estimated that…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://www.ictworks.org/apply-now-11-9-million-for-humanitarian-data-and-responsible-ai/",
-   "title": "Apply Now: £11.9 Million for Humanitarian Data and Responsible AI",
-   "url": "https://www.ictworks.org/apply-now-11-9-million-for-humanitarian-data-and-responsible-ai/",
-   "source": "ICTworks (ICT4D)",
-   "date": "2026-11-30",
-   "summary": "People in crisis should have a say in how humanitarian organizations collect, share and use their data. That requires responsible data-sharing practices and safeguards against digital harm. Funding should help…",
-   "tags": [
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "data",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "title": "How agents are reshaping software engineering",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "source": "Google AI blog",
-   "date": "2026-11-30",
-   "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "source": "Google AI blog",
-   "date": "2026-11-30",
-   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "career",
-    "data"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-oct-2026-05-oct-2026",
-   "title": "Afghanistan Education Cluster: Monthly Education Cluster Meeting Minutes - Oct 2026 (05 Oct 2026)",
-   "url": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-oct-2026-05-oct-2026",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-11-30",
-   "summary": "Country: Afghanistan Sources: Education Cluster, Save the Children, UN Children's Fund Please refer to the attached file. Agenda: Welcome and national-level updates Education and Skills Joint Platform update GBV risk…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "career",
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/humanity-solidarity-and-subsidiarity-time-humanitarian-contraction",
-   "title": "World: Humanity, Solidarity and Subsidiarity in a Time of Humanitarian Contraction",
-   "url": "https://reliefweb.int/report/world/humanity-solidarity-and-subsidiarity-time-humanitarian-contraction",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-11-30",
-   "summary": "Country: World Source: Caritas By Alistair Dutton, Secretary General of Caritas Internationalis, and Karam Abi Yazbeck, Caritas Middle East and North Africa Regional Coordinator The global humanitarian system is facing…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/unodc-global-report-trafficking-persons-2026",
-   "title": "World: UNODC Global Report on Trafficking in Persons 2026",
-   "url": "https://reliefweb.int/report/world/unodc-global-report-trafficking-persons-2026",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-11-30",
-   "summary": "Country: World Source: UN Office on Drugs and Crime Please refer to the attached files. UNODC global human trafficking report: trafficking to run scam operations proliferates worldwide as technology transforms how…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
    ]
   }
  ]

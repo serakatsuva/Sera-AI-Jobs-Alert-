@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-07T20:41+00:00",
+ "updated": "2026-12-08T07:15+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/159606-web-developer",
+   "title": "Web Developer",
+   "org": "Canonical",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/159606-web-developer",
+   "source": "Jobicy",
+   "posted": "2026-12-08",
+   "deadline": "",
+   "desc": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/159592-staff-design-engineer-cloud-networking-ux",
+   "title": "Staff Design Engineer - Cloud Networking UX",
+   "org": "Canonical",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/159592-staff-design-engineer-cloud-networking-ux",
+   "source": "Jobicy",
+   "posted": "2026-12-08",
+   "deadline": "",
+   "desc": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4241682/regional-fisheries-data-manager",
+   "title": "Regional Fisheries Data Manager",
+   "org": "Pacific Community",
+   "location": "New Caledonia (France)",
+   "url": "https://reliefweb.int/job/4241682/regional-fisheries-data-manager",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-08",
+   "deadline": "2027-01-31",
+   "desc": "Country: New Caledonia (France) Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our unique organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health surveillance, geoscience, an",
+   "priority": 0
+  },
   {
    "grade": "Senior",
    "id": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
@@ -190,11 +229,37 @@
    "org": "International Rescue Committee",
    "location": "United States of America",
    "url": "https://reliefweb.int/job/4239610/senior-data-quality-assurance-specialist",
-   "source": "ReliefWeb · M&E / MEAL",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-04",
    "deadline": "2027-01-31",
    "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power t",
    "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4241408/grants-reporting-officer-jpo-mali",
+   "title": "Grants & reporting officer (jpo) mali",
+   "org": "Terre des hommes",
+   "location": "Mali",
+   "url": "https://reliefweb.int/job/4241408/grants-reporting-officer-jpo-mali",
+   "source": "ReliefWeb · Gestion de l'information",
+   "posted": "2026-12-04",
+   "deadline": "2027-01-03",
+   "desc": "Country: Mali Organization: Terre des hommes Closing date: 3 Jan 2027 Entrée en fonction : 25.01.2027 Durée : 6 mois Lieu de travail : Bamako, MALI Statut : non-accompagné Délai d’envoi des candidatures : Terre des hommes ne fixe pas de délai de candidature pour ce poste, le recrutement est ouvert jusqu’à ce que la position soit pourvue. Terre des hommes (Tdh) : La Fondation Terre des hommes (Tdh), dont le siège est à Lausanne et le bureau à Zurich, est la plus grande organisation suisse de défense des droits de l'enfant avec plus de 2000 collaborateurs et collaboratrices dans le monde. Nous n",
+   "priority": 0
+  },
+  {
+   "grade": "Consultant",
+   "id": "https://reliefweb.int/job/4241377/stakeholder-mapping-and-identification-potential-health-sector-engagement-only-open-consultants-located-nepal",
+   "title": "Stakeholder Mapping and Identification of Potential Health Sector Engagement (only open for consultants located in Nepal)",
+   "org": "German Doctors e.V.",
+   "location": "Nepal",
+   "url": "https://reliefweb.int/job/4241377/stakeholder-mapping-and-identification-potential-health-sector-engagement-only-open-consultants-located-nepal",
+   "source": "ReliefWeb · Statistics & Reporting",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-15",
+   "desc": "Country: Nepal Organization: German Doctors e.V. Closing date: 15 Dec 2026 1. Background The German Doctors e.V. (GD) is a non-governmental, charitable non-profit organization with legal capacity registered in Bonn, Germany, focusing on the provision of medical services for vulnerable people in regions with limited access to medical treatment. GD is currently working in eleven countries, supporting partner organizations in the implementation of medical projects with local teams, with a particular focus on Primary Health Care (PHC). Where possible and applicable, German volunteer doctors suppor",
+   "priority": 0
   },
   {
    "grade": "Not specified",
@@ -275,42 +340,16 @@
    "priority": 1
   },
   {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240992/information-management-officer",
-   "title": "Information Management Officer",
-   "org": "INTERSOS",
-   "location": "Nigeria",
-   "url": "https://reliefweb.int/job/4240992/information-management-officer",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-07",
-   "desc": "Country: Nigeria Organization: INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE The Information Management Officer is responsible for developing and maintaining Information Management (IM) strategy and tools in accordance with INTERSOS standards IM Approach (covering Data Collection, Data Storing, Data Analysis, Data Reporting and Sharing, Data Archiving), to improve data management and quality, and promote internal and external communications. Create operational data management systems to enable effective collection, management, analysis of data, in compliance with quality standards and data pro",
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240984/meal-officer",
-   "title": "MEAL Officer",
-   "org": "INTERSOS",
-   "location": "Nigeria",
-   "url": "https://reliefweb.int/job/4240984/meal-officer",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-07",
-   "desc": "Country: Nigeria Organization: INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE Under the technical supervision of the MEAL Manager and according to the organizational standards, The MEAL Officer is responsible for developing MEAL Framework for each project, guarantee proper data collection and conduct qualitative and quantitative data analysis and reporting , ensuring accountability and efficiency of the established data collection system and of the related findings and results. RESPONSIBILITIES Contribute to the development and update of MEAL Framework for programmes and projects, following INT",
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240982/meal-manager",
-   "title": "MEAL Manager",
-   "org": "INTERSOS",
-   "location": "Nigeria",
-   "url": "https://reliefweb.int/job/4240982/meal-manager",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-07",
-   "desc": "Country: Nigeria Organization: INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE The MEAL Manager is responsible for supporting the MEAL Coordinator, Programme Coordinator and Head of Mission on the management and implementation of MEAL processes, activities and tools throughout the project cycle and as per the MEAL plans, in order to guarantee the quality and relevance of the intervention. Work closely with the MEAL Coordinator and Head of Mission to guarantee proper accountability and complaints management in the mission, as well as to foster a culture of learning and knowledge management. RESPO",
+   "grade": "Consultant",
+   "id": "https://reliefweb.int/job/4241066/pooling-consultant-gis-and-spatial-data-specialist-maniladavao-filipino-nationals-only",
+   "title": "Pooling - Consultant: GIS and Spatial Data Specialist - Manila/Davao (Filipino Nationals Only)",
+   "org": "Acción contra el Hambre España",
+   "location": "Philippines",
+   "url": "https://reliefweb.int/job/4241066/pooling-consultant-gis-and-spatial-data-specialist-maniladavao-filipino-nationals-only",
+   "source": "ReliefWeb · Mapping & DTM",
+   "posted": "2026-12-03",
+   "deadline": "2027-01-02",
+   "desc": "Country: Philippines Organization: Acción contra el Hambre España Closing date: 2 Jan 2027 Start date : 07-Dec-2026 Key activities in your role will include Develop GIS databases, spatial analysis workflows, mapping products, and geospatial decision-support tools; support data management, visualization, and integration of EO-derived information into operational systems. Do you meet the profile required criteria? Degree in GIS, Geomatics, Geography, Computer Science, or related field Minimum 5 years of professional GIS experience Proficiency in ArcGIS, QGIS, spatial databases, and geospatial da",
    "priority": 0
   },
   {
@@ -433,45 +472,6 @@
   },
   {
    "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240386/management-information-systems-mis-officer",
-   "title": "Management Information Systems (MIS) Officer",
-   "org": "Somali Lifeline Organization",
-   "location": "Kenya",
-   "url": "https://reliefweb.int/job/4240386/management-information-systems-mis-officer",
-   "source": "ReliefWeb · ICT & IT",
-   "posted": "2026-11-28",
-   "deadline": "2026-12-07",
-   "desc": "Country: Kenya Organization: Somali Lifeline Organization Closing date: 7 Dec 2026 Organization Summary Somali Lifeline Organization (SOLO) is a national humanitarian and development organization operating in Kenya. SOLO works with crisis affected and underserved communities to deliver principled, locally-led and accountable programmes across various sectors such as Health and Nutrition, Protection and Gender-Based Violence, Water Sanitation and Hygiene, Food Security and Livelihoods, Multipurpose Cash Assistance, Education, Peacebuilding, Climate Resilience and Anticipatory Action. Through es",
-   "priority": 1
-  },
-  {
-   "grade": "Assistant",
-   "id": "https://reliefweb.int/job/4240379/registration-data-assistant",
-   "title": "Registration & Data Assistant",
-   "org": "Somali Lifeline Organization",
-   "location": "Kenya",
-   "url": "https://reliefweb.int/job/4240379/registration-data-assistant",
-   "source": "ReliefWeb · ICT & IT",
-   "posted": "2026-11-28",
-   "deadline": "2026-12-07",
-   "desc": "Country: Kenya Organization: Somali Lifeline Organization Closing date: 7 Dec 2026 Organization Summary Somali Lifeline Organization (SOLO) is a national humanitarian and development organization operating in Kenya. SOLO works with crisis affected and underserved communities to deliver principled, locally-led and accountable programmes across various sectors such as Health and Nutrition, Protection and Gender-Based Violence, Water Sanitation and Hygiene, Food Security and Livelihoods, Multipurpose Cash Assistance, Education, Peacebuilding, Climate Resilience and Anticipatory Action. Through es",
-   "priority": 1
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240387/terms-reference-tor-cross-border-stakeholder-mapping-afmadow-corridor-garissa-county-kenya-and-dobley-district-jubaland-state-somalia",
-   "title": "Terms of Reference (TOR) For Cross-Border Stakeholder Mapping Afmadow Corridor | Garissa County, Kenya and Dobley District, Jubaland State, Somalia",
-   "org": "Somali Lifeline Organization",
-   "location": "Kenya",
-   "url": "https://reliefweb.int/job/4240387/terms-reference-tor-cross-border-stakeholder-mapping-afmadow-corridor-garissa-county-kenya-and-dobley-district-jubaland-state-somalia",
-   "source": "ReliefWeb · Mapping & DTM",
-   "posted": "2026-11-28",
-   "deadline": "2026-12-07",
-   "desc": "Country: Kenya Organization: Somali Lifeline Organization Closing date: 7 Dec 2026 1. Background and Rationale NABAD WAARTA is a four-year programme led by Garissa University through the Institute of Peace, Security and Humanitarian Studies (IPSHS), with funding from the Swiss Agency for Development and Cooperation (SDC). The programme seeks to strengthen inclusive peace governance, the management of shared natural resources and cross-border cooperation in northern Kenya and Jubaland State, Somalia. SOLO is the collaborating partner responsible for implementing the cross-border activities assi",
-   "priority": 1
-  },
-  {
-   "grade": "Not specified",
    "id": "https://reliefweb.int/job/4240370/request-proposal-ai-performance-tool-npr",
    "title": "Request For Proposal - AI Performance Tool - NPR",
    "org": "Seefar",
@@ -481,19 +481,6 @@
    "posted": "2026-11-27",
    "deadline": "2027-01-15",
    "desc": "Organization: Seefar Closing date: 15 Jan 2027 Request for Proposals AI-Powered Social Media Performance Tool Seefar Foundation invites proposals for an AI-powered social media performance tool to support the NPR digital campaign. The contract is capped at EUR 25,000 including VAT and runs to the end of the project in May 2029. Acronyms AI: Artificial intelligence AMIF: Asylum, Migration and Integration Fund BAMF: Federal Office for Migration and Refugees (Germany) BMI: Federal Ministry of the Interior (Austria) CAM: Crisis Adaptation Mechanism DG HOME: Directorate-General for Migration and Ho",
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240263/officer-monitoring-evaluation-accountability-and-learning-meal",
-   "title": "Officer, Monitoring, Evaluation, Accountability and Learning (MEAL)",
-   "org": "Center for Civilians in Conflict",
-   "location": "Benin",
-   "url": "https://reliefweb.int/job/4240263/officer-monitoring-evaluation-accountability-and-learning-meal",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-07",
-   "desc": "Country: Benin Organization: Center for Civilians in Conflict Closing date: 7 Dec 2026 About CIVIC Center for Civilians in Conflict (CIVIC) is an international nonprofit with offices around the world working to improve protection for civilians caught in conflict zones. CIVIC envisions a world in which no civilian is harmed in conflict. Our mission is to support communities affected by conflict in their quest for protection and strengthen the resolve and capacity of armed actors to prevent and respond to civilian harm. We are advocates who believe that no civilian caught in conflict should be i",
    "priority": 0
   },
   {
@@ -560,19 +547,6 @@
    "deadline": "2026-12-08",
    "desc": "Country: Syrian Arab Republic Organization: Catholic Relief Services Closing date: 8 Dec 2026 \"This is a domestic hire, expected to be based in Syria, and we will only hire nationals or candidates who have the independent legal right to work in this country.\" About CRS: CRS is an international humanitarian and development agency working to save, protect, and transform lives in need in more than 100 countries, without regard to race, religion or nationality. CRS’ relief and development work is accomplished through programs of emergency response, health, agriculture, education, microfinance and ",
    "priority": 1
-  },
-  {
-   "grade": "Senior",
-   "id": "https://reliefweb.int/job/4240216/meal-team-leader-data-digitalisation",
-   "title": "MEAL Team Leader - Data & Digitalisation",
-   "org": "World Vision",
-   "location": "Central African Republic",
-   "url": "https://reliefweb.int/job/4240216/meal-team-leader-data-digitalisation",
-   "source": "ReliefWeb · Mapping & DTM",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-07",
-   "desc": "Country: Central African Republic Organization: World Vision Closing date: 7 Dec 2026 With 75 years of experience, our focus is on helping the most vulnerable children overcome poverty and experience fullness of life. We help children of all backgrounds, even in the most dangerous places, inspired by our Christian faith. Come join our 33,000+ staff working in nearly 100 countries and share the joy of transforming vulnerable children’s life stories! Here’s where you come in: As MEAL Team Leader - Data & Digitalisation , you will lead the monitoring, evaluation, accountability and learning of pr",
-   "priority": 0
   },
   {
    "grade": "Not specified",
@@ -718,19 +692,6 @@
    "priority": 1
   },
   {
-   "grade": "G-5",
-   "id": "https://careers.un.org/jobSearchDescription/289479?language=en",
-   "title": "INFORMATION SYSTEMS ASSISTANT",
-   "org": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "ABYEI",
-   "url": "https://careers.un.org/jobSearchDescription/289479?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-07",
-   "desc": "Level : G-5 Job ID : 289479 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/07/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "P-3",
    "id": "https://careers.un.org/jobSearchDescription/286258?language=en",
    "title": "Data Analyst",
@@ -754,32 +715,6 @@
    "posted": "",
    "deadline": "2026-12-09",
    "desc": "Level : CON Job ID : 289124 Job Network : Job Family : Department/Office : United Nations Environment Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "P-5",
-   "id": "https://careers.un.org/jobSearchDescription/286069?language=en",
-   "title": "Chief, Data, Digital & Innovation",
-   "org": "Resident Coordinator System",
-   "location": "NEW YORK",
-   "url": "https://careers.un.org/jobSearchDescription/286069?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-07",
-   "desc": "Level : P-5 Job ID : 286069 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 10/23/2026 00:00:00 AM (New York time) Deadline : 12/07/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "FS-5",
-   "id": "https://careers.un.org/jobSearchDescription/288734?language=en",
-   "title": "INFORMATION SYSTEMS ASSISTANT",
-   "org": "United Nations Assistance Mission in Afghanistan",
-   "location": "KABUL",
-   "url": "https://careers.un.org/jobSearchDescription/288734?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-07",
-   "desc": "Level : FS-5 Job ID : 288734 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Assistance Mission in Afghanistan Duty Station : KABUL Staffing Exercise : undefined Posted Date : 11/22/2026 00:00:00 AM (New York time) Deadline : 12/07/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -858,19 +793,6 @@
    "posted": "",
    "deadline": "2027-05-07",
    "desc": "Level : I-1 Job ID : 276487 Job Network : Job Family : Political Affairs Department/Office : Department of Political and Peacebuilding Affairs-Department of Peace Operations-Shared Structure Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Candidate Pool - Intern Posted Date : 05/08/2026 00:00:00 AM (New York time) Deadline : 05/07/2027 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289487?language=en",
-   "title": "Consultant for a Training Workshop on Artificial Intelligence Applications and Governance in Moroccan Public Administration",
-   "org": "Economic and Social Commission for Western Asia",
-   "location": "BEIRUT",
-   "url": "https://careers.un.org/jobSearchDescription/289487?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-07",
-   "desc": "Level : CON Job ID : 289487 Job Network : Job Family : Public Administration Department/Office : Economic and Social Commission for Western Asia Duty Station : BEIRUT Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/07/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1147,19 +1069,6 @@
    "priority": 0
   },
   {
-   "grade": "G-5",
-   "id": "https://careers.un.org/jobSearchDescription/289483?language=en",
-   "title": "TELECOMMUNICATIONS ASSISTANT",
-   "org": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "ABYEI",
-   "url": "https://careers.un.org/jobSearchDescription/289483?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-07",
-   "desc": "Level : G-5 Job ID : 289483 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/07/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "CON",
    "id": "https://careers.un.org/jobSearchDescription/289329?language=en",
    "title": "UI Developer",
@@ -1235,6 +1144,45 @@
    "posted": "",
    "deadline": "2026-12-20",
    "desc": "Level : Job ID : 289491 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : AMMAN Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings - Fixed Term Limited Posted Date : 12/07/2026 00:00:00 AM (New York time) Deadline : 12/20/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/288601?language=en",
+   "title": "INFORMATION ANALYST, POLITICAL AFFAIRS",
+   "org": "INDEPENDENT INVESTIGATIVE MECHANISM FOR MYANMAR",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/288601?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-18",
+   "desc": "Level : P-3 Job ID : 288601 Job Network : Political, Peace and Humanitarian Job Family : Political Affairs Department/Office : INDEPENDENT INVESTIGATIVE MECHANISM FOR MYANMAR Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings - Fixed Term Limited Posted Date : 12/04/2026 00:00:00 AM (New York time) Deadline : 12/18/2026 23:59:59 PM (New York time)",
+   "priority": 1
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/289680?language=en",
+   "title": "Specialist of the Geographic Information Systems for the Caribbean Biological Corridor",
+   "org": "United Nations Environment Programme",
+   "location": "PANAMA CITY",
+   "url": "https://careers.un.org/jobSearchDescription/289680?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-16",
+   "desc": "Level : CON Job ID : 289680 Job Network : Job Family : Information Management Systems and Technology Department/Office : United Nations Environment Programme Duty Station : PANAMA CITY Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/07/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/289755?language=en",
+   "title": "Data Analyst",
+   "org": "Resident Coordinator System",
+   "location": "AMMAN",
+   "url": "https://careers.un.org/jobSearchDescription/289755?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-20",
+   "desc": "Level : P-3 Job ID : 289755 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : AMMAN Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/07/2026 00:00:00 AM (New York time) Deadline : 01/20/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
