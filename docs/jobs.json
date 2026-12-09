@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:55+00:00",
+ "updated": "2026-12-09T19:08+00:00",
  "jobs": [
   {
    "grade": "Associate",
@@ -12,6 +12,45 @@
    "posted": "2026-12-09",
    "deadline": "2026-12-22",
    "desc": "Country: Tonga Organization: International Organization for Migration Closing date: 22 Dec 2026 Under the overall supervision of the Chief of Mission from the Coordination Office for the South Pacific (COSP) and the direct supervision of the Programme Officer (Migration & Climate Change), and in close coordination with the Programme Support Unit (PSU) based in Suva, Fiji and relevant Units at Headquarters (HQs) and the Regional Office (RO), the Associate Monitoring and Evaluation Officer will be responsible for supporting all aspects of projects/programmes/strategy related to Monitoring and Ev",
+   "priority": 0
+  },
+  {
+   "grade": "Associate",
+   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist-Associate_JR129133",
+   "title": "Data Scientist Associate",
+   "org": "WFP",
+   "location": "Cairo, Egypt, Republic of",
+   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist-Associate_JR129133",
+   "source": "WFP",
+   "posted": "2026-12-09",
+   "deadline": "2026-12-16",
+   "desc": "DEADLINE FOR APPLICATIONS 15 December 2026-23:59-GMT+02:00 Eastern European Standard Time (Cairo) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using foo",
+   "priority": 2
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist_JR129129",
+   "title": "Data Scientist",
+   "org": "WFP",
+   "location": "Cairo, Egypt, Republic of",
+   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist_JR129129",
+   "source": "WFP",
+   "posted": "2026-12-09",
+   "deadline": "2026-12-16",
+   "desc": "DEADLINE FOR APPLICATIONS 15 December 2026-23:59-GMT+02:00 Eastern European Standard Time (Cairo) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using foo",
+   "priority": 2
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4241925/call-expression-interest-developing-customised-data-management-system-dms-education-out-loud",
+   "title": "Call for Expression of Interest: Developing a customised Data Management System (DMS) for Education Out Loud",
+   "org": "Oxfam",
+   "location": "Non précisé",
+   "url": "https://reliefweb.int/job/4241925/call-expression-interest-developing-customised-data-management-system-dms-education-out-loud",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-09",
+   "deadline": "2027-01-11",
+   "desc": "Organization: Oxfam Closing date: 11 Jan 2027 Oxfam Denmark is seeking a Data Management System service provider with an existing DMS platform to customise and host a Data Management System for Education Out Loud. Check the Call for Expression of Interest on the Education Out Loud website. Education Out Loud (EOL) supports +80 civil society organisations/alliance/coalitions in more than 63 countries. By funding civil society partners, the programme contributes to transform education systems including strengthening civil society organisations to mobilise citizens and affect policy change in the",
    "priority": 0
   },
   {
@@ -1157,6 +1196,45 @@
    "posted": "",
    "deadline": "2027-01-21",
    "desc": "Level : P-4 Job ID : 289857 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Joint Staff Pension Fund - Pension Administration Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/08/2026 00:00:00 AM (New York time) Deadline : 01/21/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/289076?language=en",
+   "title": "Consultant – Instructional Coaching and Teacher Support Mapping-Internatinal",
+   "org": "UNRWA - Programme Education - Headquarters Amman",
+   "location": "HQ Amman",
+   "url": "https://careers.un.org/jobSearchDescription/289076?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-15",
+   "desc": "Level : CON Job ID : 289076 Job Network : Job Family : Programme Management Department/Office : UNRWA - Programme Education - Headquarters Amman Duty Station : HQ Amman Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/15/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290003?language=en",
+   "title": "Geospatial Data Analyst",
+   "org": "United Nations Human Settlements Programme",
+   "location": "NAIROBI",
+   "url": "https://careers.un.org/jobSearchDescription/290003?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-17",
+   "desc": "Level : CON Job ID : 290003 Job Network : Job Family : Statistics Department/Office : United Nations Human Settlements Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/17/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/288288?language=en",
+   "title": "Statistician",
+   "org": "United Nations Conference on Trade and Development",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/288288?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-15",
+   "desc": "Level : CON Job ID : 288288 Job Network : Job Family : Economic Affairs Department/Office : United Nations Conference on Trade and Development Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/15/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
