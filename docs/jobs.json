@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-08T19:39+00:00",
+ "updated": "2026-12-09T04:55+00:00",
  "jobs": [
+  {
+   "grade": "Associate",
+   "id": "https://reliefweb.int/job/4241855/24359-associate-monitoring-and-evaluation-officer-p",
+   "title": "24359 Associate Monitoring and Evaluation Officer (P)",
+   "org": "International Organization for Migration",
+   "location": "Tonga",
+   "url": "https://reliefweb.int/job/4241855/24359-associate-monitoring-and-evaluation-officer-p",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-09",
+   "deadline": "2026-12-22",
+   "desc": "Country: Tonga Organization: International Organization for Migration Closing date: 22 Dec 2026 Under the overall supervision of the Chief of Mission from the Coordination Office for the South Pacific (COSP) and the direct supervision of the Programme Officer (Migration & Climate Change), and in close coordination with the Programme Support Unit (PSU) based in Suva, Fiji and relevant Units at Headquarters (HQs) and the Regional Office (RO), the Associate Monitoring and Evaluation Officer will be responsible for supporting all aspects of projects/programmes/strategy related to Monitoring and Ev",
+   "priority": 0
+  },
   {
    "grade": "Not specified",
    "id": "https://jobicy.com/jobs/159606-web-developer",
@@ -60,7 +73,7 @@
    "org": "Magenta FZE",
    "location": "Non précisé",
    "url": "https://reliefweb.int/job/4241711/ai-operations-consultant-ai-first-operating-model-microsoft-365",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-08",
    "deadline": "2026-12-13",
    "desc": "Organization: Magenta FZE Closing date: 13 Dec 2026 1 SCOPE OF WORK (INDIVIDUAL CONSULTANT OR COMPANY) Assignment Title: AI Operations Consultant: AI-first operating model (Microsoft 365) Assignment Period: TBC Reporting to: Chief Executive Officer (CEO), MAGENTA Engagement Type: Deliverable-based Applications deadline: 13-December-2026 MAGENTA is a leading Social and Behavioural Change (SBC) agency that specialises in understanding human decision-making processes in order to design relevant and impactful solutions to some of the most challenging problems of our time. We implement programmes a",
@@ -425,7 +438,7 @@
    "org": "Danish Refugee Council",
    "location": "Venezuela (Bolivarian Republic of)",
    "url": "https://reliefweb.int/job/4241037/oficial-meal-santa-barbara-edo-zulia",
-   "source": "ReliefWeb · Gestion de l'information",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-02",
    "deadline": "2026-12-13",
    "desc": "Country: Venezuela (Bolivarian Republic of) Organization: Danish Refugee Council Closing date: 13 Dec 2026 Oficial Meal - Santa Bárbara. Edo. Zulia. El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida. Actualmente, DRC está buscando un Oficial MEAL altamente calificado con sede en Santa Bárbara.Edo. Zulia. Acerca del trabajo: DRC está admin",
@@ -575,32 +588,6 @@
    "priority": 1
   },
   {
-   "grade": "Senior",
-   "id": "https://reliefweb.int/job/4240102/senior-project-officer-meal-syria",
-   "title": "Senior Project Officer (MEAL), Syria",
-   "org": "Catholic Relief Services",
-   "location": "Syrian Arab Republic",
-   "url": "https://reliefweb.int/job/4240102/senior-project-officer-meal-syria",
-   "source": "ReliefWeb · ICT & IT",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-08",
-   "desc": "Country: Syrian Arab Republic Organization: Catholic Relief Services Closing date: 8 Dec 2026 \"This is a domestic hire, expected to be based in Syria, and we will only hire nationals or candidates who have the independent legal right to work in this country.\" About CRS: CRS is an international humanitarian and development agency working to save, protect, and transform lives in need in more than 100 countries, without regard to race, religion or nationality. CRS’ relief and development work is accomplished through programs of emergency response, health, agriculture, education, microfinance and ",
-   "priority": 1
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240003/monitoring-evaluation-accountability-and-learning-meal-manager",
-   "title": "Monitoring, Evaluation, Accountability and Learning (MEAL) Manager",
-   "org": "RET Deutschland",
-   "location": "Syrian Arab Republic",
-   "url": "https://reliefweb.int/job/4240003/monitoring-evaluation-accountability-and-learning-meal-manager",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-08",
-   "desc": "Country: Syrian Arab Republic Organization: RET Deutschland Closing date: 8 Dec 2026 About RET Deutschland (RET Germany e.V.) RET Deutschland (RET Germany e.V.) is a Berlin-based non-governmental organisation and part of the RET Alliance. RET works with young people, their families and host communities affected by crisis, displacement and fragility, supporting them through education, economic opportunities and initiatives that strengthen social cohesion and peaceful co-existence. RET Deutschland has supported Syrian refugees and returnees for over a decade and is now opening a project office i",
-   "priority": 0
-  },
-  {
    "grade": "Not specified",
    "id": "https://reliefweb.int/job/4239858/information-technology-specialist-scientific-computing",
    "title": "Information Technology Specialist (Scientific Computing)",
@@ -651,19 +638,6 @@
    "deadline": "2026-12-10",
    "desc": "Organization: Magenta FZE Closing date: 10 Dec 2026 Start date: Roster membership from December 2026; assignments start as and when task orders are secured Duration: Roster valid for up to five years; duration of each assignment set in the relevant task order Type: Time-Based Agreement Remuneration: Daily rate proposed by the applicant (please state your expected daily rate in USD) Application Deadline: 10 December 2026 (applications reviewed on a rolling basis) Work Permissions: Must be legally able to provide services as an independent consultant, and must not be debarred or sanctioned by th",
    "priority": 0
-  },
-  {
-   "grade": "G-6",
-   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Yangon-Myanmar-The-Union-Of/Programme-Associate--Information-Management--G-6-Yangon_JR128657-1",
-   "title": "Programme Associate (Information Management) G-6 Yangon",
-   "org": "WFP",
-   "location": "Yangon, Myanmar, The Union Of",
-   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Yangon-Myanmar-The-Union-Of/Programme-Associate--Information-Management--G-6-Yangon_JR128657-1",
-   "source": "WFP",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-08",
-   "desc": "DEADLINE FOR APPLICATIONS 7 December 2026-23:59-GMT+06:30 Myanmar Time (Yangon) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistance to bu",
-   "priority": 2
   },
   {
    "grade": "Not specified",
@@ -796,19 +770,6 @@
    "priority": 0
   },
   {
-   "grade": "NO-C",
-   "id": "https://careers.un.org/jobSearchDescription/287957?language=en",
-   "title": "DATA SPECIALIST",
-   "org": "Resident Coordinator System",
-   "location": "YANGON",
-   "url": "https://careers.un.org/jobSearchDescription/287957?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-08",
-   "desc": "Level : NO-C Job ID : 287957 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : YANGON Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 11/16/2026 00:00:00 AM (New York time) Deadline : 12/08/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "I-1",
    "id": "https://careers.un.org/jobSearchDescription/276487?language=en",
    "title": "Political Affairs Intern: Information analysis and data visualisation",
@@ -871,19 +832,6 @@
    "posted": "",
    "deadline": "2026-12-13",
    "desc": "Level : I-1 Job ID : 288510 Job Network : Job Family : Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 11/17/2026 00:00:00 AM (New York time) Deadline : 12/13/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "I-1",
-   "id": "https://careers.un.org/jobSearchDescription/288282?language=en",
-   "title": "Intern - Data Engineering",
-   "org": "United Nations Office at Geneva",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/288282?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-08",
-   "desc": "Level : I-1 Job ID : 288282 Job Network : Job Family : Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 11/16/2026 00:00:00 AM (New York time) Deadline : 12/08/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -991,19 +939,6 @@
    "priority": 0
   },
   {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289542?language=en",
-   "title": "Data Analyst",
-   "org": "United Nations Human Settlements Programme",
-   "location": "RIO DE JANEIRO",
-   "url": "https://careers.un.org/jobSearchDescription/289542?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-08",
-   "desc": "Level : CON Job ID : 289542 Job Network : Job Family : HST Department/Office : United Nations Human Settlements Programme Duty Station : RIO DE JANEIRO Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/08/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "I-1",
    "id": "https://careers.un.org/jobSearchDescription/289194?language=en",
    "title": "UNEP Finance Initiative (UNEP FI) Data & Digital Internship",
@@ -1066,19 +1001,6 @@
    "posted": "",
    "deadline": "2026-12-21",
    "desc": "Level : P-4 Job ID : 267981 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Logistic Base Duty Station : VALENCIA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 11/06/2026 00:00:00 AM (New York time) Deadline : 12/21/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289191?language=en",
-   "title": "Information Technology Services Consultant",
-   "org": "United Nations Environment Programme",
-   "location": "NAIROBI",
-   "url": "https://careers.un.org/jobSearchDescription/289191?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-08",
-   "desc": "Level : CON Job ID : 289191 Job Network : Job Family : Information Management Systems and Technology Department/Office : United Nations Environment Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 11/28/2026 00:00:00 AM (New York time) Deadline : 12/08/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1209,6 +1131,32 @@
    "posted": "",
    "deadline": "2027-01-20",
    "desc": "Level : P-3 Job ID : 289755 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : AMMAN Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/07/2026 00:00:00 AM (New York time) Deadline : 01/20/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "NO-B",
+   "id": "https://careers.un.org/jobSearchDescription/289763?language=en",
+   "title": "ASSOCIATE DATA SPECIALIST",
+   "org": "United Nations Verification Mission in Colombia",
+   "location": "BOGOTA",
+   "url": "https://careers.un.org/jobSearchDescription/289763?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-17",
+   "desc": "Level : NO-B Job ID : 289763 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : United Nations Verification Mission in Colombia Duty Station : BOGOTA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/08/2026 00:00:00 AM (New York time) Deadline : 12/17/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-4",
+   "id": "https://careers.un.org/jobSearchDescription/289857?language=en",
+   "title": "INFORMATION SYSTEMS OFFICER",
+   "org": "United Nations Joint Staff Pension Fund - Pension Administration",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/289857?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-21",
+   "desc": "Level : P-4 Job ID : 289857 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Joint Staff Pension Fund - Pension Administration Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/08/2026 00:00:00 AM (New York time) Deadline : 01/21/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]

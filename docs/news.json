@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:39+00:00",
+ "updated": "2026-12-09T04:55+00:00",
  "articles": [
   {
    "id": "https://www.ictworks.org/ambitious-ai-in-education-will-beat-11-per-child-phone-tutoring/",
@@ -228,6 +228,65 @@
     "me"
    ],
    "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/sudan/area-based-coordination-abc-dashboard-darfur",
+   "title": "Sudan: Area-Based Coordination (ABC) Dashboard: Darfur",
+   "url": "https://reliefweb.int/report/sudan/area-based-coordination-abc-dashboard-darfur",
+   "source": "ReliefWeb · IM & Data reports",
+   "date": "2026-12-08",
+   "summary": "Country: Sudan Sources: Area-Based Coordination Sudan, IMPACT Initiatives Please refer to the attached file. The ABC Dashboard brings together data from several sources to support humanitarian coordination and…",
+   "tags": [
+    "im",
+    "data"
+   ],
+   "topics": [
+    "data",
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/ebola-deaths-top-6000-drc-millions-struggle-against-acute-hunger-care",
+   "title": "DR Congo: Ebola deaths top 6,000 in DRC as millions struggle against acute hunger - CARE",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-deaths-top-6000-drc-millions-struggle-against-acute-hunger-care",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-08",
+   "summary": "Country: Democratic Republic of the Congo Source: CARE The Democratic Republic of Congo has now confirmed more than 12,000 cases of Ebola. CARE continues to expand its emergency response in the DRC, but as the outbreak…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-masisi-province-nord-kivu-septembre-2026",
+   "title": "DR Congo: Dynamiques de déplacements et besoins prioritaires des populations : Zone de santé de Masisi – Province Nord-Kivu (septembre 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-masisi-province-nord-kivu-septembre-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-08",
+   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Aperçu de l’évaluation Objectif général Suite à l’intensification des affrontements depuis le début du mois de…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/afghanistan/afghanistan-logistics-working-group-lwg-procurement-risk-compliance-refresher-training-25-november-2026",
+   "title": "Afghanistan Logistics Working Group (LWG) - Procurement Risk & Compliance Refresher Training (25 November 2026)",
+   "url": "https://reliefweb.int/report/afghanistan/afghanistan-logistics-working-group-lwg-procurement-risk-compliance-refresher-training-25-november-2026",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-08",
+   "summary": "Country: Afghanistan Sources: Logistics Cluster, World Food Programme Please refer to the attached file. Background Strengthening knowledge and promoting best practices among humanitarian organizations remains a key…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "career",
     "me"
    ]
   },
@@ -1150,36 +1209,6 @@
     "gis"
    ],
    "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://www.ictworks.org/zimbabwe-has-health-records-in-1254-facilities-its-ai-strategy-never-mentions-them/",
-   "title": "Zimbabwe has Health Records in 1,254 Facilities. Its AI Strategy Never Mentions Them.",
-   "url": "https://www.ictworks.org/zimbabwe-has-health-records-in-1254-facilities-its-ai-strategy-never-mentions-them/",
-   "source": "ICTworks (ICT4D)",
-   "date": "2026-12-01",
-   "summary": "Zimbabwe’s new National AI Strategy promises to digitize the country’s health records and open them to AI developers. Zimbabwe’s government started building the system that digitizes them in February 2015. The National…",
-   "tags": [
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/four-un-agencies-join-forces-strengthen-global-data-services",
-   "title": "World: Four UN Agencies join forces to strengthen global data services",
-   "url": "https://reliefweb.int/report/world/four-un-agencies-join-forces-strengthen-global-data-services",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-01",
-   "summary": "Country: World Source: UN Office for Disaster Risk Reduction 1st December 2026 – Four United Nations agencies today launched the UN GRID-Geneva initiative, a new collaboration designed to strengthen the transform…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "data",
     "gis"
    ]
   }
