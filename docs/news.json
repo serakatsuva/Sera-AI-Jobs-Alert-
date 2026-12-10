@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:08+00:00",
+ "updated": "2026-12-10T08:24+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/lebanon/lebanon-inter-agency-child-protection-working-group-war-children-carry-2026",
@@ -229,6 +229,20 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google AI blog",
+   "date": "2026-12-09",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
    ]
   },
   {
@@ -1335,113 +1349,6 @@
    "topics": [
     "ai",
     "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/myanmar/visualising-situation-women-and-girls-myanmar-facts-and-figures-november-2026",
-   "title": "Visualising the Situation of Women and Girls in Myanmar - Facts and figures as of November 2026",
-   "url": "https://reliefweb.int/report/myanmar/visualising-situation-women-and-girls-myanmar-facts-and-figures-november-2026",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-02",
-   "summary": "Country: Myanmar Source: Myanmar Information Management Unit Please refer to the attached Infographic.",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/myanmar/mapping-myanmars-landmineerw-situation-townships-suspected-landmineexplosive-remnants-war-erw-contamination-1999-2026-and-landmineerw-casualties-myanmar-2025-enmy",
-   "title": "Mapping Myanmar's Landmine/ERW Situation - Townships with Suspected Landmine/Explosive Remnants of War (ERW) Contamination (1999–2026) and Landmine/ERW Casualties in Myanmar (2025)",
-   "url": "https://reliefweb.int/report/myanmar/mapping-myanmars-landmineerw-situation-townships-suspected-landmineexplosive-remnants-war-erw-contamination-1999-2026-and-landmineerw-casualties-myanmar-2025-enmy",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-02",
-   "summary": "Country: Myanmar Source: Myanmar Information Management Unit Please refer to the attached Infographic.",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "gis",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/myanmar/visualising-myanmars-landmineerw-situation-insights-suspected-landmineexplosive-remnants-war-erw-contamination-1999-2026-and-casualties-2020-2025-enmy",
-   "title": "Visualising Myanmar's Landmine/ERW Situation - Insights on Suspected Landmine/Explosive Remnants of War (ERW) Contamination (1999–2026) and Casualties (2020–2025) [EN/MY]",
-   "url": "https://reliefweb.int/report/myanmar/visualising-myanmars-landmineerw-situation-insights-suspected-landmineexplosive-remnants-war-erw-contamination-1999-2026-and-casualties-2020-2025-enmy",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-02",
-   "summary": "Country: Myanmar Source: Myanmar Information Management Unit Please refer to the attached Infographic.",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/map/myanmar/townships-suspected-landmineerw-contamination-1999-2026-and-landmineerw-casualties-myanmar-2025",
-   "title": "Townships with Suspected Landmine/ERW Contamination (1999-2026) and Landmine/ERW Casualties in Myanmar (2025)",
-   "url": "https://reliefweb.int/map/myanmar/townships-suspected-landmineerw-contamination-1999-2026-and-landmineerw-casualties-myanmar-2025",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-02",
-   "summary": "Country: Myanmar Source: Myanmar Information Management Unit Please refer to the attached Map.",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/syrian-arab-republic/syria-advances-efforts-establish-national-coordination-mechanism-anticipatory-action",
-   "title": "Syria advances efforts to establish a national coordination mechanism for anticipatory action",
-   "url": "https://reliefweb.int/report/syrian-arab-republic/syria-advances-efforts-establish-national-coordination-mechanism-anticipatory-action",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-02",
-   "summary": "Country: Syrian Arab Republic Source: UN Office for Disaster Risk Reduction On 23 November 2026, a national consultation on anticipatory action brought together government institutions, technical agencies, and…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/syrian-arab-republic/health-sector-syria-update-biweekly-national-and-sub-national-health-sector-coordination-16-30-november-2026",
-   "title": "Health Sector Syria update biweekly national and sub-national health sector coordination 16 - 30 November 2026",
-   "url": "https://reliefweb.int/report/syrian-arab-republic/health-sector-syria-update-biweekly-national-and-sub-national-health-sector-coordination-16-30-november-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-02",
-   "summary": "Country: Syrian Arab Republic Source: Health Cluster Please refer to the attached file. National health sector coordination, including South Hub (Damascus, Rural Damascus, Dar’a, Quneitra, Sweida) • Remained in a daily…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/south-sudan/who-south-sudan-voices-field-issue-27-boots-ground-central-equatoria-yei-hub-moves-preparedness-plans-operational-readiness",
-   "title": "WHO South Sudan - Voices from the Field issue 27 - Boots on the Ground in Central Equatoria: Yei Hub moves from preparedness plans to operational readiness",
-   "url": "https://reliefweb.int/report/south-sudan/who-south-sudan-voices-field-issue-27-boots-ground-central-equatoria-yei-hub-moves-preparedness-plans-operational-readiness",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-02",
-   "summary": "Countries: South Sudan, Democratic Republic of the Congo, Uganda Source: World Health Organization Please refer to the attached file. Yei Hub Moves from Preparedness Plans to Operational Readiness WHO's support in…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
    ]
   }
  ]

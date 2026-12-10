@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-09T19:08+00:00",
+ "updated": "2026-12-10T08:24+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
+   "title": "Staff Backend Software Engineer",
+   "org": "Notabene",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "desc": "About Notabene Notabene is on a mission to make crypto a part of the everyday economy. Leading crypto organizations use our tools to reduce transaction risk and make crypto transfers safe. Working across three continents in eight countries, the Notabene team serves our fantastic community of 100+ customers, including financial institutions, fintechs, exchanges, and more.…",
+   "priority": 0
+  },
   {
    "grade": "Associate",
    "id": "https://reliefweb.int/job/4241855/24359-associate-monitoring-and-evaluation-officer-p",
@@ -640,19 +653,6 @@
    "priority": 0
   },
   {
-   "grade": "Consultant",
-   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Bangui-Central-African-Republic/Programme---Policy-Consultant--CBT--IDM-and-Data-Management_JR128745",
-   "title": "Programme & Policy Consultant, CBT, IDM and Data Management",
-   "org": "WFP",
-   "location": "Bangui, Central African Republic",
-   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Bangui-Central-African-Republic/Programme---Policy-Consultant--CBT--IDM-and-Data-Management_JR128745",
-   "source": "WFP",
-   "posted": "2026-11-25",
-   "deadline": "2026-12-09",
-   "desc": "DEADLINE FOR APPLICATIONS 8 December 2026-23:59-GMT+01:00 West Africa Standard Time (Bangui) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food ass",
-   "priority": 3
-  },
-  {
    "grade": "Not specified",
    "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Advanced-Analytics-and-Digital-Product-Specialist_JR128634-3",
    "title": "Advanced Analytics and Digital Product Specialist",
@@ -692,19 +692,6 @@
    "priority": 0
   },
   {
-   "grade": "P-3",
-   "id": "https://careers.un.org/jobSearchDescription/285238?language=en",
-   "title": "HUMAN RIGHTS OFFICER (Statistical Data) (TJO)",
-   "org": "Office of the High Commissioner for Human Rights",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/285238?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-09",
-   "desc": "Level : P-3 Job ID : 285238 Job Network : Political, Peace and Humanitarian Job Family : Human Rights Affairs Department/Office : Office of the High Commissioner for Human Rights Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 11/26/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 PM (New York time)",
-   "priority": 1
-  },
-  {
    "grade": "I-1",
    "id": "https://careers.un.org/jobSearchDescription/286292?language=en",
    "title": "Artificial Intelligence Intern",
@@ -741,19 +728,6 @@
    "posted": "",
    "deadline": "2026-12-13",
    "desc": "Level : P-3 Job ID : 286258 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : ISTANBUL Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 10/29/2026 00:00:00 AM (New York time) Deadline : 12/13/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289124?language=en",
-   "title": "Data Analysis Consultant",
-   "org": "United Nations Environment Programme",
-   "location": "NAIROBI",
-   "url": "https://careers.un.org/jobSearchDescription/289124?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-09",
-   "desc": "Level : CON Job ID : 289124 Job Network : Job Family : Department/Office : United Nations Environment Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -819,19 +793,6 @@
    "posted": "",
    "deadline": "2027-05-07",
    "desc": "Level : I-1 Job ID : 276487 Job Network : Job Family : Political Affairs Department/Office : Department of Political and Peacebuilding Affairs-Department of Peace Operations-Shared Structure Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Candidate Pool - Intern Posted Date : 05/08/2026 00:00:00 AM (New York time) Deadline : 05/07/2027 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "I-1",
-   "id": "https://careers.un.org/jobSearchDescription/287173?language=en",
-   "title": "Intern - Data Analysis and Visualization",
-   "org": "United Nations Office at Geneva",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/287173?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-09",
-   "desc": "Level : I-1 Job ID : 287173 Job Network : Job Family : Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 10/26/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1017,19 +978,6 @@
    "priority": 0
   },
   {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289410?language=en",
-   "title": "Information Technology Support Associate",
-   "org": "United Nations Environment Programme",
-   "location": "NAIROBI",
-   "url": "https://careers.un.org/jobSearchDescription/289410?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-09",
-   "desc": "Level : CON Job ID : 289410 Job Network : Job Family : Department/Office : United Nations Environment Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/02/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "P-4",
    "id": "https://careers.un.org/jobSearchDescription/267981?language=en",
    "title": "TELECOMMUNICATIONS OFFICER",
@@ -1040,32 +988,6 @@
    "posted": "",
    "deadline": "2026-12-21",
    "desc": "Level : P-4 Job ID : 267981 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Logistic Base Duty Station : VALENCIA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 11/06/2026 00:00:00 AM (New York time) Deadline : 12/21/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289580?language=en",
-   "title": "API Developer",
-   "org": "Office of Information and Communications Technology",
-   "location": "BANGKOK",
-   "url": "https://careers.un.org/jobSearchDescription/289580?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-09",
-   "desc": "Level : CON Job ID : 289580 Job Network : Job Family : Information Management Systems and Technology Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/02/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289329?language=en",
-   "title": "UI Developer",
-   "org": "Office of Information and Communications Technology",
-   "location": "BANGKOK",
-   "url": "https://careers.un.org/jobSearchDescription/289329?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-09",
-   "desc": "Level : CON Job ID : 289329 Job Network : Job Family : Information Management Systems and Technology Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/02/2026 00:00:00 AM (New York time) Deadline : 12/09/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1235,6 +1157,19 @@
    "posted": "",
    "deadline": "2026-12-15",
    "desc": "Level : CON Job ID : 288288 Job Network : Job Family : Economic Affairs Department/Office : United Nations Conference on Trade and Development Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/15/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-6",
+   "id": "https://careers.un.org/jobSearchDescription/288965?language=en",
+   "title": "DATA ANALYSIS ASSISTANT",
+   "org": "Office of Administration of Justice",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/288965?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-29",
+   "desc": "Level : G-6 Job ID : 288965 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Office of Administration of Justice Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/29/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
