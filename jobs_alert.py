@@ -255,6 +255,20 @@ def src_workday(name, base, tenant, site, queries):
     return out
 
 
+MANUAL_FILE = ROOT / "data" / "manual_jobs.json"
+
+
+def src_manual():
+    """Offres ajoutées à la main (LinkedIn, WhatsApp…) via /postjob ou data/manual_jobs.json."""
+    out = []
+    for it in load(MANUAL_FILE, []):
+        j = job(it["title"], it.get("org", ""), it.get("location", ""), it["url"], it.get("source", "Ser@ AI EXPERT"),
+                it.get("posted", ""), it.get("deadline", ""), it.get("desc", ""), it.get("grade", ""))
+        j["manual"] = True
+        out.append(j)
+    return out
+
+
 def src_rss(name, url):
     """Flux RSS/Atom génériques (UNjobs, Impactpool, Devex…) définis dans config.json."""
     root = ET.fromstring(http_get(url).encode("utf-8"))
@@ -308,6 +322,8 @@ def open_to_africa(j):
 
 
 def matches(j):
+    if j.get("manual"):  # offres publiées à la main : toujours retenues
+        return True
     if not open_to_africa(j):
         return False
     text = f"{j['title']} {j['desc']}".lower()
@@ -814,6 +830,24 @@ def handle_command(chat, cid, cmd, arg, msg, open_jobs, newest, index):
                 say(OWNER, f"💬 <b>Feedback</b> from {html.escape(SUBS[cid].get('name') or '?')} "
                            f"({SUBS[cid].get('lang', 'en').upper()}):\n\n{html.escape(arg[:1500])}")
             say(chat, F["ok"])
+    elif cmd == "/postjob" and is_owner(cid):
+        p = [x.strip() for x in arg.split("|")]
+        if len(p) < 5 or not p[4].startswith("http"):
+            say(chat, "Usage:\n<code>/postjob Title | Organization | Location | Deadline (DD/MM/YYYY) | Apply link | Grade (optional)</code>\n\n"
+                      "Example:\n<code>/postjob GIS Officer | FAO | Goma, DRC | 20/12/2026 | https://… | NO-B</code>")
+            return
+        d = re.match(r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})", p[3])
+        item = {"title": p[0], "org": p[1], "location": p[2], "url": p[4],
+                "deadline": f"{d.group(3)}-{int(d.group(2)):02d}-{int(d.group(1)):02d}" if d else norm_date(p[3]),
+                "grade": p[5] if len(p) > 5 else "", "posted": TODAY.isoformat(),
+                "source": p[1] if len(p[1]) <= 40 else "Ser@ AI EXPERT"}
+        items = [x for x in load(MANUAL_FILE, []) if x["url"] != item["url"]] + [item]
+        save(MANUAL_FILE, items[-300:])
+        j = src_manual()[-1]
+        j["grade"] = guess_grade(j)
+        n = broadcast([j])
+        save(SEEN_FILE, sorted(set(load(SEEN_FILE, [])) | {j["id"]})[-5000:])
+        say(chat, f"✅ Job posted to {n} subscriber(s).")
     elif cmd == "/poll" and is_owner(cid):
         send_poll(chat, arg)
     elif cmd == "/stats" and is_owner(cid):
@@ -1269,7 +1303,7 @@ def main():
         relevant = [j for j in load(JOBS_FILE, {}).get("jobs", []) if not expired(j)]
         relevant.sort(key=priority, reverse=True)
         return finish(relevant)
-    sources = [("ReliefWeb", src_reliefweb), ("Remotive", src_remotive),
+    sources = [("Manual", src_manual), ("ReliefWeb", src_reliefweb), ("Remotive", src_remotive),
                ("Jobicy", src_jobicy)]
     for name, url in CONFIG.get("rss_feeds", {}).items():
         sources.append((name, lambda n=name, u=url: src_rss(n, u)))
@@ -1352,7 +1386,7 @@ def finish(relevant):
         return
     # page web : on garde les 300 plus récentes
     old = json.loads(JOBS_FILE.read_text()).get("jobs", []) if JOBS_FILE.exists() else []
-    allowed = ("ReliefWeb", "UN Careers", "Remotive", "Jobicy", "UNHCR", "WFP")
+    allowed = ("ReliefWeb", "UN Careers", "Remotive", "Jobicy", "UNHCR", "WFP", "FAO", "Ser@")
     merged = {j["id"]: j for j in old
               if j["source"].startswith(allowed) and matches(j) and not expired(j)}
     merged.update({j["id"]: j for j in relevant})

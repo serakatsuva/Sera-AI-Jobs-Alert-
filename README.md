@@ -41,6 +41,7 @@ Toute personne qui envoie **/start** au bot est abonnée, choisit ses domaines, 
 | `/news` | 📚 Articles clés (Data, IM, ICT, SIG, S&E, IA, carrière) : chaque jour / chaque semaine / désactivé |
 | `/feedback texte` | Envoie une idée ou un problème au propriétaire |
 | `/stop` · `/help` | Désabonnement (avec la raison, en un clic) · aide |
+| `/postjob Titre \| Organisation \| Lieu \| JJ/MM/AAAA \| Lien \| Grade` | **Propriétaire** : publier une offre trouvée ailleurs (LinkedIn, WhatsApp…) |
 | `/stats` · `/subscribers` · `/announce texte` · `/poll Question \| A \| B` | **Réservé au propriétaire** : statistiques · noms · message à tous · sondage (résultats cumulés) |
 
 - Nouvelles offres : **toutes les heures** (`jobs.yml`) · commandes : **toutes les 15 minutes** (`commands.yml`).
