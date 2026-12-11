@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-11T02:49+00:00",
+ "updated": "2026-12-11T07:12+00:00",
  "articles": [
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/que-dieu-aide-notre-gouvernement-afin-que-ce-probleme-termine-perceptions-suggestions-et-craintes-des-personnes-vivant-au-coeur-de-lepidemie-debola-bulletin-republique-democratique-du-congo-9-juin-2026",
+   "title": "DR Congo: « Que Dieu aide notre gouvernement afin que ce problème termine.» Perceptions, suggestions et craintes des personnes vivant au coeur de l’épidémie d’Ebola - Bulletin | Ré",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/que-dieu-aide-notre-gouvernement-afin-que-ce-probleme-termine-perceptions-suggestions-et-craintes-des-personnes-vivant-au-coeur-de-lepidemie-debola-bulletin-republique-democratique-du-congo-9-juin-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-11",
+   "summary": "Country: Democratic Republic of the Congo Source: Ground Truth Solutions Please refer to the attached file. Contexte La République démocratique du Congo (RDC) a déclaré sa 17e épidémie d’Ebola le 15 mai 2026 après que…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/may-god-help-our-government-solve-problem-perceptions-suggestions-and-fears-people-living-centre-ebola-outbreak-bulletin-democratic-republic-congo-9-june-2026",
+   "title": "“May God help our government solve this problem.” Perceptions, suggestions and fears of people living at the centre of the Ebola outbreak - Bulletin | Democratic Republic of the Co",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/may-god-help-our-government-solve-problem-perceptions-suggestions-and-fears-people-living-centre-ebola-outbreak-bulletin-democratic-republic-congo-9-june-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-11",
+   "summary": "Country: Democratic Republic of the Congo Source: Ground Truth Solutions Please refer to the attached file. Background The Democratic Republic of the Congo (DRC) declared its 17th Ebola outbreak on 15 May 2026 after…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/may-my-children-never-again-depend-humanitarian-aid-community-perspectives-wellbeing-aid-and-future-north-kivu-and-south-kivu-drc-december-2026",
+   "title": "DR Congo: “May my children never again depend on humanitarian aid.” Community perspectives on wellbeing, aid and the future in North Kivu and South Kivu - DRC | December 2026",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/may-my-children-never-again-depend-humanitarian-aid-community-perspectives-wellbeing-aid-and-future-north-kivu-and-south-kivu-drc-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-11",
+   "summary": "Country: Democratic Republic of the Congo Source: Ground Truth Solutions Please refer to the attached file. 1 Introduction The conflict in eastern Democratic Republic of the Congo (DRC) escalated significantly in 2025…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://www.ictworks.org/a-referral-is-not-an-outcome-in-digital-case-management/",
+   "title": "A Referral Is Not an Outcome in Digital Case Management",
+   "url": "https://www.ictworks.org/a-referral-is-not-an-outcome-in-digital-case-management/",
+   "source": "ICTworks (ICT4D)",
+   "date": "2026-12-11",
+   "summary": "Imagine a social worker helping someone who needs medical care, counseling, shelter and legal assistance. The worker creates four referrals. Each receiving organization may have a different intake process, spreadsheet…",
+   "tags": [
+    "ict"
+   ],
+   "topics": [
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/fao-puts-60-years-water-data-and-live-satellite-monitoring-countries-hands-fight-drought",
+   "title": "World: FAO puts 60 years of water data and live satellite monitoring in countries' hands to fight drought",
+   "url": "https://reliefweb.int/report/world/fao-puts-60-years-water-data-and-live-satellite-monitoring-countries-hands-fight-drought",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-11",
+   "summary": "Country: World Source: Food and Agriculture Organization of the United Nations Enhanced AQUAMAPS portal helps countries address water scarcity, delivering on FAO’s Water Action Agenda commitment ahead of the 2026 UN…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "data",
+    "gis",
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/people-driven-blueprint-recovery-palestine-community-perceptions-agency-aid-and-rebuilding-west-bank-and-gaza-strip-october-2026-enar",
+   "title": "oPt: A people-driven blueprint for recovery in Palestine. Community perceptions on agency, aid and rebuilding in the West Bank and the Gaza Strip - October 2026 [EN/AR]",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/people-driven-blueprint-recovery-palestine-community-perceptions-agency-aid-and-rebuilding-west-bank-and-gaza-strip-october-2026-enar",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-11",
+   "summary": "Country: occupied Palestinian territory Source: Ground Truth Solutions Please refer to the attached files. 1 Introduction The people of Palestine have, to many around the world, become a symbol of resilience and…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/first-death-newborn-infant-hypothermia-reported-nasser-hospital-gaza",
+   "title": "oPt: First death of newborn infant from hypothermia reported by Nasser Hospital in Gaza",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/first-death-newborn-infant-hypothermia-reported-nasser-hospital-gaza",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-11",
+   "summary": "Country: occupied Palestinian territory Source: Medical Aid for Palestinians Medical teams at Nasser Hospital have reported the death of an 11-day-old baby due to hypothermia as Israel's aid restrictions and military…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
    "title": "World: WMO: Recent water trends have serious future implications",
@@ -240,6 +340,35 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/rwanda/unhcr-rwanda-population-dashboard-overview-refugees-and-asylum-seekers-rwanda-30-november-2026",
+   "title": "UNHCR Rwanda: Population Dashboard - Overview of Refugees and Asylum-seekers in Rwanda as of 30 November 2026",
+   "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-population-dashboard-overview-refugees-and-asylum-seekers-rwanda-30-november-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-10",
+   "summary": "Countries: Rwanda, Afghanistan, Burundi, Democratic Republic of the Congo, Eritrea, South Sudan, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "data",
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina-enuk",
+   "title": "Accountability to Affected People Guide for Partners and Affected People in Collective Sites 2026 Ukraine / Рекомендації з інформування та підзвітності в місцях тимчасового прожива",
+   "url": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina-enuk",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-10",
+   "summary": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files. Рекомендації з підзвітності постраждалим людям у місцях тимчасового проживання (МТП) розроблені Робочою групою з…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {
@@ -493,6 +622,20 @@
    "source": "ReliefWeb · M&E / MEAL",
    "date": "2026-12-09",
    "summary": "Countries: Lebanon, El Salvador, Myanmar Source: Global Centre for the Responsibility to Protect Atrocity Alert is a weekly publication by the Global Centre for the Responsibility to Protect highlighting situations…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/statement-principles-international-responsibility-and-occupied-palestinian-territory",
+   "title": "Statement of Principles: International Responsibility and the Occupied Palestinian Territory",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/statement-principles-international-responsibility-and-occupied-palestinian-territory",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-09",
+   "summary": "Country: occupied Palestinian territory Sources: ActionAid, American Friends Service Committee, Amnesty International, CIVICUS, Committee to Protect Journalists, Global Centre for the Responsibility to Protect, HelpAge…",
    "tags": [
     "me"
    ],
