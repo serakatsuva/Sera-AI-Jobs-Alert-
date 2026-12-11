@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-10T08:24+00:00",
+ "updated": "2026-12-11T02:49+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242292/database-adviser",
+   "title": "Database Adviser",
+   "org": "Pacific Community",
+   "location": "Fiji",
+   "url": "https://reliefweb.int/job/4242292/database-adviser",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-31",
+   "desc": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
+   "priority": 0
+  },
   {
    "grade": "Not specified",
    "id": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
@@ -12,6 +25,84 @@
    "posted": "2026-12-10",
    "deadline": "",
    "desc": "About Notabene Notabene is on a mission to make crypto a part of the everyday economy. Leading crypto organizations use our tools to reduce transaction risk and make crypto transfers safe. Working across three continents in eight countries, the Notabene team serves our fantastic community of 100+ customers, including financial institutions, fintechs, exchanges, and more.…",
+   "priority": 0
+  },
+  {
+   "grade": "Consultant",
+   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Consultant-Information-Technology_JR126531",
+   "title": "Cybersecurity Advisory Consultant (IAM & Endpoint Protection)",
+   "org": "WFP",
+   "location": "Rome, Italy",
+   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Consultant-Information-Technology_JR126531",
+   "source": "WFP",
+   "posted": "2026-12-10",
+   "deadline": "2027-01-04",
+   "desc": "DEADLINE FOR APPLICATIONS 3 January 2027-23:59-GMT+01:00 Central European Time (Rome) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistance",
+   "priority": 2
+  },
+  {
+   "grade": "Senior",
+   "id": "https://reliefweb.int/job/4242180/senior-advisor-meal-community-based-data-collection-systems-and-tools",
+   "title": "Senior Advisor MEAL (Community-Based Data Collection Systems and Tools)",
+   "org": "Norwegian People's Aid",
+   "location": "Norway",
+   "url": "https://reliefweb.int/job/4242180/senior-advisor-meal-community-based-data-collection-systems-and-tools",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-10",
+   "deadline": "2027-01-04",
+   "desc": "Country: Norway Organization: Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to help ensure that the needs and priorities of affected communities inform humanitarian and development programmes. In this role, you will provide expert advice, strengthen community-based research and data collection standards, and help country offices and partners use evidence to design and improve programmes. We welcome applications from experienced professionals who combine expertise in particip",
+   "priority": 1
+  },
+  {
+   "grade": "Senior",
+   "id": "https://reliefweb.int/job/4242179/senior-advisor-meal-global-results-management",
+   "title": "Senior Advisor MEAL (Global Results Management)",
+   "org": "Norwegian People's Aid",
+   "location": "Norway",
+   "url": "https://reliefweb.int/job/4242179/senior-advisor-meal-global-results-management",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-10",
+   "deadline": "2027-01-04",
+   "desc": "Country: Norway Organization: Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to ensure knowledge-based programming, and strengthen how the organisation measures results and uses evidence to improve its humanitarian and development programmes. Based in Oslo, you will help shape NPA’s global MEAL framework and advise country offices on programme planning, monitoring and reporting. Working with programme teams and technical specialists, you will develop practical tools for resul",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242268/nutrition-data-analyst",
+   "title": "Nutrition Data Analyst",
+   "org": "International Rescue Committee",
+   "location": "United States of America",
+   "url": "https://reliefweb.int/job/4242268/nutrition-data-analyst",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-10",
+   "deadline": "2027-02-28",
+   "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Position Overview: The International Rescue Committee (IRC) is leveraging the power of cutting-edge research, data, and artificial intelligence to transform how we prevent and treat malnutrition in some ",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242141/meal-officer",
+   "title": "MEAL Officer",
+   "org": "Feed the Children",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242141/meal-officer",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-10",
+   "deadline": "2026-12-28",
+   "desc": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a MEAL Officer to support evidence-based decision-making, continuous improvement, and impact measurement across FEED programs at the area and field level. Reporting directly to the Country MEAL Manager, the postholder supports the day-to-day implementation of the country’s Monitoring, Evaluation, Accountability, and Learning (MEAL) plans, translating MEAL frameworks and tools into practical field-level routines that ensure quality data, sound analysis, and timely reporting f",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242140/country-meal-specialist",
+   "title": "Country MEAL Specialist",
+   "org": "Feed the Children",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242140/country-meal-specialist",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-10",
+   "deadline": "2026-12-28",
+   "desc": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs. Reporting to the Regional MEAL Manager, the postholder provides technical leadership for the design and execution of the country’s Monitoring, Evaluation, Accountability, and Learning plans, translating FEED’s regional MEAL strategy into robust country systems that ensure quality data, sound analysis, and clear reporting to key stakeholders.",
    "priority": 0
   },
   {
@@ -346,7 +437,7 @@
    "org": "Terre des hommes",
    "location": "Mali",
    "url": "https://reliefweb.int/job/4241408/grants-reporting-officer-jpo-mali",
-   "source": "ReliefWeb · Gestion de l'information",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-04",
    "deadline": "2027-01-03",
    "desc": "Country: Mali Organization: Terre des hommes Closing date: 3 Jan 2027 Entrée en fonction : 25.01.2027 Durée : 6 mois Lieu de travail : Bamako, MALI Statut : non-accompagné Délai d’envoi des candidatures : Terre des hommes ne fixe pas de délai de candidature pour ce poste, le recrutement est ouvert jusqu’à ce que la position soit pourvue. Terre des hommes (Tdh) : La Fondation Terre des hommes (Tdh), dont le siège est à Lausanne et le bureau à Zurich, est la plus grande organisation suisse de défense des droits de l'enfant avec plus de 2000 collaborateurs et collaboratrices dans le monde. Nous n",
@@ -510,19 +601,6 @@
    "priority": 1
   },
   {
-   "grade": "Senior",
-   "id": "https://reliefweb.int/job/4240544/senior-information-management-officer-pays-cotiers-h-f",
-   "title": "Senior Information Management Officer Pays Côtiers (H / F)",
-   "org": "Humanity & Inclusion",
-   "location": "Non précisé",
-   "url": "https://reliefweb.int/job/4240544/senior-information-management-officer-pays-cotiers-h-f",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-10",
-   "desc": "Countries: Benin, Senegal, Togo Organization: Humanity & Inclusion Closing date: 10 Dec 2026 Vous êtes expérimenté(e) en gestion de l’information et souhaitez mettre votre expertise au service de la qualité des programmes humanitaires ? Vous maîtrisez les systèmes de gestion des données, la visualisation et les outils cartographiques ? Rejoignez Humanité & Inclusion pour contribuer au pilotage opérationnel et à l’amélioration de ses interventions au Bénin, au Sénégal et au Togo. Contexte et enjeux du poste : Humanité & Inclusion (HI), organisation de solidarité internationale à but non lucrati",
-   "priority": 0
-  },
-  {
    "grade": "Not specified",
    "id": "https://reliefweb.int/job/4240562/coordonnateurtrice-adjointe-programmes-meal",
    "title": "Coordonnateur(trice) Adjoint(e) Programmes / MEAL",
@@ -602,19 +680,6 @@
   },
   {
    "grade": "Assistant",
-   "id": "https://reliefweb.int/job/4240223/sr-monitoring-and-evaluation-assistant",
-   "title": "Sr. Monitoring and Evaluation Assistant",
-   "org": "International Organization for Migration",
-   "location": "Philippines",
-   "url": "https://reliefweb.int/job/4240223/sr-monitoring-and-evaluation-assistant",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-10",
-   "desc": "Country: Philippines Organization: International Organization for Migration Closing date: 10 Dec 2026 Under the overall and direct supervision of the Head of Sub-Office (HoSO) in Cotabato and the technical supervision of the National Monitoring and Evaluation Officer, the successful candidate will provide operational and technical support for information management, monitoring, evaluation and learning activities for programmes in Mindanao, with a focus on projects related to peacebuilding, community stabilization, durable solutions, climate mobility, and migration management and protection. Ba",
-   "priority": 0
-  },
-  {
-   "grade": "Assistant",
    "id": "https://reliefweb.int/job/4240198/data-assistant-gors",
    "title": "Data Assistant - GORS",
    "org": "Global Emergency Group",
@@ -625,19 +690,6 @@
    "deadline": "2026-12-11",
    "desc": "Country: Democratic Republic of the Congo Organization: Global Emergency Group Closing date: 11 Dec 2026 Location: Tshopo Province with travel within or to other provinces as necessary and visit to Kisangani Office Length of contract: 3 months with possibility of extension Hourly Rate: Competitive for DRC Start Date : ASAP Background Global Outbreak Response Support (GORS) delivered by Global Emergency Group, Inc. (GEG), under a cooperative agreement with the U.S. Department of State's Bureau of Global Health Security and Diplomacy (GHSD), provides rapid activation, surge response, and transit",
    "priority": 3
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4240099/reach-data-analyst",
-   "title": "REACH–DATA ANALYST",
-   "org": "Agency for Technical Cooperation and Development",
-   "location": "Nairobi, Kenya",
-   "url": "https://reliefweb.int/job/4240099/reach-data-analyst",
-   "source": "ReliefWeb · AI & Digital",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-10",
-   "desc": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 10 Dec 2026 Position: REACH Data Analyst Department: REACH Duty Station: Nairobi Starting Date: 04/01/2027 Type of Contract: Fixed Term Duration: 3 Months About ACTED/REACH Since 1993, as an international non-governmental organization, ACTED has been committed to immediate humanitarian relief to support those in urgent need and protect people’s dignity, while co-creating longer term opportunities for sustainable growth and fulfilling people’s potential. ACTED endeavours to respond to humanitarian crises",
-   "priority": 1
   },
   {
    "grade": "Not specified",
@@ -664,19 +716,6 @@
    "deadline": "2026-12-16",
    "desc": "DEADLINE FOR APPLICATIONS 15 December 2026-23:59-GMT+01:00 Central European Time (Rome) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistan",
    "priority": 2
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4239474/ai-security-and-robustness-specialist-expert-roster",
-   "title": "AI Security and Robustness Specialist (Expert Roster)",
-   "org": "Magenta FZE",
-   "location": "Non précisé",
-   "url": "https://reliefweb.int/job/4239474/ai-security-and-robustness-specialist-expert-roster",
-   "source": "ReliefWeb · AI & Digital",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-10",
-   "desc": "Organization: Magenta FZE Closing date: 10 Dec 2026 Start date: Roster membership from December 2026; assignments start as and when task orders are secured Duration: Roster valid for up to five years; duration of each assignment set in the relevant task order Type: Time-Based Agreement Remuneration: Daily rate proposed by the applicant (please state your expected daily rate in USD) Application Deadline: 10 December 2026 (applications reviewed on a rolling basis) Work Permissions: Must be legally able to provide services as an independent consultant, and must not be debarred or sanctioned by th",
-   "priority": 0
   },
   {
    "grade": "Not specified",
@@ -1170,6 +1209,97 @@
    "posted": "",
    "deadline": "2026-12-29",
    "desc": "Level : G-6 Job ID : 288965 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Office of Administration of Justice Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/29/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "FS-5",
+   "id": "https://careers.un.org/jobSearchDescription/290199?language=en",
+   "title": "TELECOMMUNICATIONS ASSISTANT",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "KINSHASA",
+   "url": "https://careers.un.org/jobSearchDescription/290199?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-24",
+   "desc": "Level : FS-5 Job ID : 290199 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Recruit from Roster Job Openings Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 12/24/2026 23:59:59 PM (New York time)",
+   "priority": 2
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/290186?language=en",
+   "title": "INFORMATION MANAGEMENT OFFICER",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "KINSHASA",
+   "url": "https://careers.un.org/jobSearchDescription/290186?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-24",
+   "desc": "Level : P-3 Job ID : 290186 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Recruit from Roster Job Openings Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 12/24/2026 23:59:59 PM (New York time)",
+   "priority": 2
+  },
+  {
+   "grade": "I-1",
+   "id": "https://careers.un.org/jobSearchDescription/289733?language=en",
+   "title": "ICT support in IT Network maintenance and upgrade works",
+   "org": "Economic Commission for Africa",
+   "location": "ADDIS ABABA",
+   "url": "https://careers.un.org/jobSearchDescription/289733?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-16",
+   "desc": "Level : I-1 Job ID : 289733 Job Network : Job Family : Information Management Systems and Technology Department/Office : Economic Commission for Africa Duty Station : ADDIS ABABA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
+   "priority": 1
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290013?language=en",
+   "title": "Geospatial Data Analysis Assistant",
+   "org": "United Nations Human Settlements Programme",
+   "location": "NAIROBI",
+   "url": "https://careers.un.org/jobSearchDescription/290013?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-20",
+   "desc": "Level : CON Job ID : 290013 Job Network : Job Family : Statistics Department/Office : United Nations Human Settlements Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 12/20/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-5",
+   "id": "https://careers.un.org/jobSearchDescription/288582?language=en",
+   "title": "Senior Statistician",
+   "org": "United Nations Conference on Trade and Development",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/288582?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-23",
+   "desc": "Level : P-5 Job ID : 288582 Job Network : Economic, Social and Development Job Family : Statistics Department/Office : United Nations Conference on Trade and Development Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 01/23/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-2",
+   "id": "https://careers.un.org/jobSearchDescription/289687?language=en",
+   "title": "ASSOCIATE STATISTICIAN",
+   "org": "International Civil Service Commission",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/289687?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-23",
+   "desc": "Level : P-2 Job ID : 289687 Job Network : Economic, Social and Development Job Family : Statistics Department/Office : International Civil Service Commission Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 01/23/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/289487?language=en",
+   "title": "Consultant for a Training Workshop on Artificial Intelligence Applications and Governance in Moroccan Public Administration",
+   "org": "Economic and Social Commission for Western Asia",
+   "location": "BEIRUT",
+   "url": "https://careers.un.org/jobSearchDescription/289487?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-16",
+   "desc": "Level : CON Job ID : 289487 Job Network : Job Family : Public Administration Department/Office : Economic and Social Commission for Western Asia Duty Station : BEIRUT Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]

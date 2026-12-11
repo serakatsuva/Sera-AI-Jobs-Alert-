@@ -1,6 +1,247 @@
 {
- "updated": "2026-12-10T08:24+00:00",
+ "updated": "2026-12-11T02:49+00:00",
  "articles": [
+  {
+   "id": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
+   "title": "World: WMO: Recent water trends have serious future implications",
+   "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-10",
+   "summary": "Countries: World, Afghanistan, Algeria, Angola, Argentina, Australia, Austria, Bangladesh, Belgium, Bonaire, Saint Eustatius and Saba (The Netherlands), Brazil, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon,…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+   "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+   "source": "Microsoft Power BI blog",
+   "date": "2026-12-10",
+   "summary": "In August, we introduced  VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop.  Now, we’re…",
+   "tags": [
+    "data"
+   ],
+   "topics": [
+    "data"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "Google AI blog",
+   "date": "2026-12-10",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "source": "Google AI blog",
+   "date": "2026-12-10",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "source": "Google AI blog",
+   "date": "2026-12-10",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "source": "Google AI blog",
+   "date": "2026-12-10",
+   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai",
+    "career"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/wmo-highlights-sand-and-dust-storm-hotspots-impacts-and-research",
+   "title": "World: WMO highlights sand and dust storm hotspots, impacts and research",
+   "url": "https://reliefweb.int/report/world/wmo-highlights-sand-and-dust-storm-hotspots-impacts-and-research",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-10",
+   "summary": "Country: World Source: World Meteorological Organization Geneva, Switzerland (WMO) – Some parts of the world, including China and the US-Mexican border, experienced record- breaking sand and dust storms in 2025,…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/namibia/namibia-integration-helps-protect-over-500000-children-measles-rubella-and-polio-gpei",
+   "title": "Namibia: integration helps protect over 500,000 children from measles, rubella and polio | GPEI",
+   "url": "https://reliefweb.int/report/namibia/namibia-integration-helps-protect-over-500000-children-measles-rubella-and-polio-gpei",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-10",
+   "summary": "Country: Namibia Source: Global Polio Eradication Initiative Windhoek, Namibia, 9 November 2026 – The Government of Namibia, through the Ministry of Health and Social Services (MoHSS), launched an integrated…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/global-disaster-management-annual-overview-2026",
+   "title": "World: Global Disaster Management Annual Overview 2026",
+   "url": "https://reliefweb.int/report/world/global-disaster-management-annual-overview-2026",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-10",
+   "summary": "Country: World Source: World Vision Please refer to the attached file. “If I returned to school, I would be happy”: World Vision warns children cannot afford a humanitarian system that simply tries to do more with less…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/cuba/cuba-project-highlights-multihazard-anticipatory-action-plan-protect-food-security-osrocub037ire",
+   "title": "Cuba: Project highlights - Multihazard Anticipatory Action Plan to protect food security (OSRO/CUB/037/IRE)",
+   "url": "https://reliefweb.int/report/cuba/cuba-project-highlights-multihazard-anticipatory-action-plan-protect-food-security-osrocub037ire",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-10",
+   "summary": "Country: Cuba Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Objective To protect food security among the most vulnerable people in Cuba against the risks posed by…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/colombia/la-fundacion-rockefeller-y-el-programa-mundial-de-alimentos-impulsan-el-dialogo-sobre-alimentacion-escolar-como-motor-de-desarrollo-rural-en-colombia",
+   "title": "La Fundación Rockefeller y el Programa Mundial de Alimentos impulsan el diálogo sobre alimentación escolar como motor de desarrollo rural en Colombia",
+   "url": "https://reliefweb.int/report/colombia/la-fundacion-rockefeller-y-el-programa-mundial-de-alimentos-impulsan-el-dialogo-sobre-alimentacion-escolar-como-motor-de-desarrollo-rural-en-colombia",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-10",
+   "summary": "Country: Colombia Sources: The Rockefeller Foundation, World Food Programme Bogotá, Colombia — La Fundación Rockefeller (The Rockefeller Foundation) y el Programa Mundial de Alimentos lideraron en Bogotá el encuentro de…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina",
+   "title": "Accountability to Affected People Guide for Partners and Affected People in Collective Sites 2026 Ukraine / Рекомендації з інформування та підзвітності в місцях тимчасового прожива",
+   "url": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-10",
+   "summary": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files. Рекомендації з підзвітності постраждалим людям у місцях тимчасового проживання (МТП) розроблені Робочою групою з…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/evaluation-unhcrs-policy-cash-based-interventions-2022-2026-main-report-november-2026-commissioned-gppi-evo202616",
+   "title": "World: Evaluation of UNHCR’s Policy on Cash-Based Interventions (2022-2026) - Main Report | November 2026, Commissioned to GPPI (EvO/2026/16)",
+   "url": "https://reliefweb.int/report/world/evaluation-unhcrs-policy-cash-based-interventions-2022-2026-main-report-november-2026-commissioned-gppi-evo202616",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-10",
+   "summary": "Countries: World, Afghanistan, Armenia, Brazil, Egypt, Sudan, Uganda, Ukraine Sources: Global Public Policy Institute, UN High Commissioner for Refugees Please refer to the attached files. Why Not Cash? - Lessons from…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/zimbabwe/zimbabwe-key-message-update-household-food-stocks-support-food-access-erratic-start-season-delays-planting-november-2026-may-2027",
+   "title": "Zimbabwe - Key Message Update: Household food stocks support food access as erratic start to season delays planting, November 2026 - May 2027",
+   "url": "https://reliefweb.int/report/zimbabwe/zimbabwe-key-message-update-household-food-stocks-support-food-access-erratic-start-season-delays-planting-november-2026-may-2027",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-10",
+   "summary": "Country: Zimbabwe Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Crisis (IPC Phase 3) outcomes are likely ongoing across fewer areas than previously anticipated, concentrated…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/united-republic-tanzania/tanzania-mbeya-floods-and-landslides-dref-final-report-mdrtz044",
+   "title": "Tanzania: Mbeya Floods and landslides - DREF Final Report (MDRTZ044)",
+   "url": "https://reliefweb.int/report/united-republic-tanzania/tanzania-mbeya-floods-and-landslides-dref-final-report-mdrtz044",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-10",
+   "summary": "Country: United Republic of Tanzania Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 25-03-2026 What happened, where and…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/rebuilding-childhood-gaza-bare-survival-fair-future-0",
+   "title": "oPt: Rebuilding childhood in Gaza: From bare survival to a fair future",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/rebuilding-childhood-gaza-bare-survival-fair-future-0",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-10",
+   "summary": "Country: occupied Palestinian territory Source: Islamic Relief Please refer to the attached file. Childhood in Gaza is being erased, warns new Islamic Relief report as 350+ children killed since ceasefire New research…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/scanning-future-global-trends-potential-impacts-food-safety-foresight-analysis",
+   "title": "World: Scanning the future: global trends with potential impacts on food safety - A foresight analysis",
+   "url": "https://reliefweb.int/report/world/scanning-future-global-trends-potential-impacts-food-safety-foresight-analysis",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-10",
+   "summary": "Country: World Source: Food and Agriculture Organization of the United Nations Rome – Unsafe food affects millions of people worldwide, causing illnesses and deaths that are often preventable. But while addressing…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "ict"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/lebanon/lebanon-inter-agency-child-protection-working-group-war-children-carry-2026",
    "title": "Lebanon: Inter-Agency - Child Protection Working Group - The War Children Carry (2026)",
@@ -243,6 +484,20 @@
    ],
    "topics": [
     "ai"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/lebanon/atrocity-alert-no-506-lebanon-myanmar-burma-and-el-salvador",
+   "title": "Atrocity Alert No. 506: Lebanon, Myanmar (Burma) and El Salvador",
+   "url": "https://reliefweb.int/report/lebanon/atrocity-alert-no-506-lebanon-myanmar-burma-and-el-salvador",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-09",
+   "summary": "Countries: Lebanon, El Salvador, Myanmar Source: Global Centre for the Responsibility to Protect Atrocity Alert is a weekly publication by the Global Centre for the Responsibility to Protect highlighting situations…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {
@@ -534,6 +789,20 @@
    "topics": [
     "career",
     "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-kabambare-lusangi-et-saramabila-province-du-maniema-suivi-de-la-situation-humanitaire-hsm-octobre-2026",
+   "title": "DR Congo: Dynamiques de déplacements et besoins prioritaires des populations : Zone de santé de Kabambare, Lusangi et Saramabila - Province du Maniema | Suivi de la Situation Human",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-kabambare-lusangi-et-saramabila-province-du-maniema-suivi-de-la-situation-humanitaire-hsm-octobre-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-08",
+   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Aperçu de l’évaluation Objectif général Suite à l’intensification de l’insécurité entre juillet et octobre 2026 dans…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
    ]
   },
   {
@@ -1187,168 +1456,6 @@
    ],
    "topics": [
     "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-november-2026-emergency-telecommunications-cluster-etc",
-   "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - November 2026 | Emergency Telecommunications Cluster (ETC)",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-november-2026-emergency-telecommunications-cluster-etc",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-03",
-   "summary": "Country: occupied Palestinian territory Sources: Emergency Telecommunications Cluster, Logistics Cluster, World Food Programme Please refer to the attached file. Operation overview The WFP-led Emergency…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "ict",
-    "im"
-   ]
-  },
-  {
-   "id": "https://www.ictworks.org/offline-local-and-cited-child-health-answers-for-parents-in-africa/",
-   "title": "Offline, Local and Cited: Child-Health Answers for Parents in Africa",
-   "url": "https://www.ictworks.org/offline-local-and-cited-child-health-answers-for-parents-in-africa/",
-   "source": "ICTworks (ICT4D)",
-   "date": "2026-12-03",
-   "summary": "My son went through a very bad stretch of bronchitis and laryngitis, and at one point he was close to pneumonia. I was looking for information I could trust. I had some books at home, but that meant searching through a…",
-   "tags": [
-    "ict"
-   ],
-   "topics": [
-    "ict"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Google AI blog",
-   "date": "2026-12-03",
-   "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "title": "The latest AI news we announced in November 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "source": "Google AI blog",
-   "date": "2026-12-03",
-   "summary": "Here are Google’s latest AI updates from November 2026",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "source": "Google AI blog",
-   "date": "2026-12-03",
-   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/how-can-open-mapping-drive-better-climate-health-work",
-   "title": "World: How Can Open Mapping Drive Better Climate-Health Work?",
-   "url": "https://reliefweb.int/report/world/how-can-open-mapping-drive-better-climate-health-work",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-03",
-   "summary": "Country: World Source: Humanitarian OpenStreetMap Team Last we left off in these updates, we were having conversations with practitioners within the realms of climate, health, humanitarian response, population data,…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "data",
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-conflict-ltc-situation-report-telecoms-area-75-reporting-period-november-2026",
-   "title": "oPt: Palestine - Conflict LTC Situation Report (Telecoms Area) #75 (Reporting Period: November 2026)",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-conflict-ltc-situation-report-telecoms-area-75-reporting-period-november-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-03",
-   "summary": "Country: occupied Palestinian territory Sources: Emergency Telecommunications Cluster, Logistics Cluster, World Food Programme Please refer to the attached file. The World Food Programme (WFP)-led Emergency…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/ltc-drc-situation-report-telecoms-area-14-november-2026-emergency-telecommunications-cluster-etc",
-   "title": "DR Congo: LTC DRC Situation Report (Telecoms Area) #14: November 2026 | Emergency Telecommunications Cluster (ETC)",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/ltc-drc-situation-report-telecoms-area-14-november-2026-emergency-telecommunications-cluster-etc",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-03",
-   "summary": "Country: Democratic Republic of the Congo Source: Emergency Telecommunications Cluster Please refer to the attached file. Summary Points • Following completion of ICT needs assessments across all 18 common operational…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/lebanon/united-nations-high-commissioner-human-rights-volker-turk-remarks-launch-report-lebanon-assessment-mission-geneva-2-december-2026",
-   "title": "United Nations High Commissioner for Human Rights Volker Türk - Remarks to the launch of the Report of the Lebanon Assessment Mission (Geneva, 2 December 2026)",
-   "url": "https://reliefweb.int/report/lebanon/united-nations-high-commissioner-human-rights-volker-turk-remarks-launch-report-lebanon-assessment-mission-geneva-2-december-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-03",
-   "summary": "Country: Lebanon Source: UN Office of the High Commissioner for Human Rights Deputy Prime Minister, Excellencies, Distinguished delegates, Today I am presenting the report of my Office’s assessment mission to Lebanon.…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/fiji/fiji-neoc-situation-report-03-national-drought-response-2026",
-   "title": "Fiji | NEOC Situation Report 03: National Drought Response 2026",
-   "url": "https://reliefweb.int/report/fiji/fiji-neoc-situation-report-03-national-drought-response-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-03",
-   "summary": "Country: Fiji Source: Government of Fiji Please refer to the attached file. 1. Highlights ● The National Disaster Risk Management Council (NDRMC), chaired by Hon. Mosese Bulitavu, met on 30 September 2026 and endorsed…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/ukraine/minister-anand-announces-new-funding-strengthen-ukraines-security-and-protect-civilians",
-   "title": "Minister Anand announces new funding to strengthen Ukraine’s security and protect civilians",
-   "url": "https://reliefweb.int/report/ukraine/minister-anand-announces-new-funding-strengthen-ukraines-security-and-protect-civilians",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-03",
-   "summary": "Countries: Ukraine, Canada Source: Government of Canada News release December 3, 2026 - Lugano, Switzerland - Global Affairs Canada The Honourable Anita Anand, Minister of Foreign Affairs, today announced $8.32 million…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
    ]
   }
  ]
