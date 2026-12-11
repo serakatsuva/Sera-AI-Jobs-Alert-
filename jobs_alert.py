@@ -1359,8 +1359,9 @@ def finish(relevant):
                 seen |= {j["id"] for j in new}
                 # rappel unique 2 jours avant la date limite (RDC/Afrique/humanitaire)
                 reminded = set(load(REMIND_FILE, []))
-                due = [j for j in relevant if j["id"] in seen and j["id"] not in reminded
-                       and priority(j) and days_left(j) in (1, 2)]
+                due = [j for j in relevant if j["id"] in seen and j["id"] not in reminded and (
+                       (priority(j) and days_left(j) in (1, 2))
+                       or (j.get("manual") and days_left(j) in (0, 1, 2)))]   # offres publiées à la main
                 reminders = broadcast(due, header_key="reminder")
                 reminded |= {j["id"] for j in due}
                 save(REMIND_FILE, sorted(reminded)[-2000:])
