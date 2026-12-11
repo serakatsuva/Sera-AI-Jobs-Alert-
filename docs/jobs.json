@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:15+00:00",
+ "updated": "2026-12-11T19:50+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -8,7 +8,7 @@
    "org": "Pacific Community",
    "location": "Fiji",
    "url": "https://reliefweb.int/job/4242292/database-adviser",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · M&E / MEAL",
    "posted": "2026-12-11",
    "deadline": "2027-01-31",
    "desc": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
@@ -142,6 +142,71 @@
   },
   {
    "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242416/data-engineer-api-dashboard-and-interoperability-specialist",
+   "title": "Data Engineer / API, Dashboard and Interoperability Specialist",
+   "org": "CORUS International",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242416/data-engineer-api-dashboard-and-interoperability-specialist",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-11",
+   "deadline": "2027-03-11",
+   "desc": "Country: Kenya Organization: CORUS International Closing date: 11 Mar 2027 Position Summary The Data Engineer designs and implements the unified data interoperability layer of the Africa RISE Gateway, enabling data exchange between national implementation units, programme partners, the Regional Geospatial Analytics Platform and the Gateway’s benchmarking dashboards. The role owns data validation, lineage and version control, and the traffic-light alert logic behind the executive dashboard. The Africa RISE Gateway is the centralised Digital Orchestration Hub of the Africa RISE Multiphase Progra",
+   "priority": 1
+  },
+  {
+   "grade": "Senior",
+   "id": "https://reliefweb.int/job/4242415/lead-software-developer-gateway-solution-architect",
+   "title": "Lead Software Developer / Gateway Solution Architect",
+   "org": "CORUS International",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242415/lead-software-developer-gateway-solution-architect",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-11",
+   "deadline": "2027-03-11",
+   "desc": "Country: Kenya Organization: CORUS International Closing date: 11 Mar 2027 Position Summary The Lead Software Developer / Gateway Solution Architect designs and builds the Africa RISE Gateway: its core platform, knowledge-resource and innovation-management functions, API layer, benchmarking modules and executive dashboard. The role carries the largest share of Key Expert effort and is responsible for secure, scalable, role-based software that passes staging and user-acceptance testing and is handed over to AUDA-NEPAD. The Africa RISE Gateway is the centralised Digital Orchestration Hub of the ",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist",
+   "title": "Cybersecurity and Cloud Infrastructure Specialist",
+   "org": "CORUS International",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-11",
+   "deadline": "2027-03-11",
+   "desc": "Country: Kenya Organization: CORUS International Closing date: 11 Mar 2027 Position Summary The Cybersecurity and Cloud Infrastructure Specialist designs the secure hosting environment for the Africa RISE Gateway and ensures it is hardened, access-controlled, tested and recoverable before go-live. The role also defines the hosting, security and maintenance requirements needed to run the Gateway after the project ends. The Africa RISE Gateway is the centralised Digital Orchestration Hub of the Africa RISE Multiphase Programmatic Approach, a regional digital platform supporting irrigation develo",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242411/gis-geospatial-platform-integration-specialist",
+   "title": "GIS / Geospatial Platform Integration Specialist",
+   "org": "CORUS International",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242411/gis-geospatial-platform-integration-specialist",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-11",
+   "deadline": "2027-03-11",
+   "desc": "Country: Kenya Organization: CORUS International Closing date: 11 Mar 2027 Position Summary The GIS / Geospatial Platform Integration Specialist integrates the Africa RISE Regional Geospatial Analytics Platform’s data products and map services into the Gateway and its dashboards. The role makes sure geospatial outputs flow reliably into the Gateway using open standards and are presented clearly to users. The Africa RISE Gateway is the centralised Digital Orchestration Hub of the Africa RISE Multiphase Programmatic Approach, a regional digital platform supporting irrigation development, knowled",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/168504-software-engineer-19",
+   "title": "Software Engineer",
+   "org": "Carrot",
+   "location": "Anywhere",
+   "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+   "source": "Jobicy",
+   "posted": "2026-12-11",
+   "deadline": "",
+   "desc": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
    "id": "https://jobicy.com/jobs/160701-staff-backend-software-engineer",
    "title": "Staff Backend Software Engineer",
    "org": "Notabene",
@@ -199,7 +264,7 @@
    "org": "International Rescue Committee",
    "location": "United States of America",
    "url": "https://reliefweb.int/job/4242268/nutrition-data-analyst",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · AI & Digital",
    "posted": "2026-12-10",
    "deadline": "2027-02-28",
    "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Position Overview: The International Rescue Committee (IRC) is leveraging the power of cutting-edge research, data, and artificial intelligence to transform how we prevent and treat malnutrition in some ",
@@ -212,7 +277,7 @@
    "org": "Feed the Children",
    "location": "Kenya",
    "url": "https://reliefweb.int/job/4242141/meal-officer",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-10",
    "deadline": "2026-12-28",
    "desc": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a MEAL Officer to support evidence-based decision-making, continuous improvement, and impact measurement across FEED programs at the area and field level. Reporting directly to the Country MEAL Manager, the postholder supports the day-to-day implementation of the country’s Monitoring, Evaluation, Accountability, and Learning (MEAL) plans, translating MEAL frameworks and tools into practical field-level routines that ensure quality data, sound analysis, and timely reporting f",
@@ -225,7 +290,7 @@
    "org": "Feed the Children",
    "location": "Kenya",
    "url": "https://reliefweb.int/job/4242140/country-meal-specialist",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-10",
    "deadline": "2026-12-28",
    "desc": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs. Reporting to the Regional MEAL Manager, the postholder provides technical leadership for the design and execution of the country’s Monitoring, Evaluation, Accountability, and Learning plans, translating FEED’s regional MEAL strategy into robust country systems that ensure quality data, sound analysis, and clear reporting to key stakeholders.",
@@ -1427,6 +1492,19 @@
    "deadline": "2026-12-16",
    "desc": "Level : CON Job ID : 289487 Job Network : Job Family : Public Administration Department/Office : Economic and Social Commission for Western Asia Duty Station : BEIRUT Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
    "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/290265?language=en",
+   "title": "INFORMATION SYSTEMS OFFICER",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "KINSHASA",
+   "url": "https://careers.un.org/jobSearchDescription/290265?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-25",
+   "desc": "Level : P-3 Job ID : 290265 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Recruit from Roster Job Openings Posted Date : 12/11/2026 00:00:00 AM (New York time) Deadline : 12/25/2026 23:59:59 PM (New York time)",
+   "priority": 2
   }
  ]
 }
