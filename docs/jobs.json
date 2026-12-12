@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:50+00:00",
+ "updated": "2026-12-12T10:38+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -12,20 +12,6 @@
    "posted": "2026-12-11",
    "deadline": "2027-01-31",
    "desc": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://lnkd.in/eZ82T3t2",
-   "title": "Data Management and Evaluation Specialist (2602401)",
-   "org": "FAO (Food and Agriculture Organization of the UN)",
-   "location": "Home-Based",
-   "url": "https://lnkd.in/eZ82T3t2",
-   "source": "FAO Jobs",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-11",
-   "desc": "",
-   "manual": true,
    "priority": 0
   },
   {
@@ -754,19 +740,6 @@
   },
   {
    "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4241038/full-stack-software-developer",
-   "title": "FULL STACK SOFTWARE DEVELOPER",
-   "org": "Farsight Africa Group",
-   "location": "Kenya",
-   "url": "https://reliefweb.int/job/4241038/full-stack-software-developer",
-   "source": "ReliefWeb · Information Management",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-11",
-   "desc": "Country: Kenya Organization: Farsight Africa Group Closing date: 11 Dec 2026 AfricaPay Solutions is a subsidiary of Farsight Africa Group that aims to digitally enable and empower last frontier markets by promoting technology adoption in politically vulnerable states and focuses on developing robust software and hardware solutions that address the gaping needs for automation of government services. These include financial management information systems, tax revenue collection and administration, and public utility service provision platforms About AfricaPay: AfricaPay Solutions is a digital pa",
-   "priority": 1
-  },
-  {
-   "grade": "Not specified",
    "id": "https://reliefweb.int/job/4241037/oficial-meal-santa-barbara-edo-zulia",
    "title": "Oficial MEAL - Santa Bárbara. Edo. Zulia.",
    "org": "Danish Refugee Council",
@@ -868,19 +841,6 @@
    "deadline": "2027-01-10",
    "desc": "Country: Fiji Organization: Pacific Community Closing date: 10 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
    "priority": 0
-  },
-  {
-   "grade": "Assistant",
-   "id": "https://reliefweb.int/job/4240198/data-assistant-gors",
-   "title": "Data Assistant - GORS",
-   "org": "Global Emergency Group",
-   "location": "Democratic Republic of the Congo",
-   "url": "https://reliefweb.int/job/4240198/data-assistant-gors",
-   "source": "ReliefWeb · RDC",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-11",
-   "desc": "Country: Democratic Republic of the Congo Organization: Global Emergency Group Closing date: 11 Dec 2026 Location: Tshopo Province with travel within or to other provinces as necessary and visit to Kisangani Office Length of contract: 3 months with possibility of extension Hourly Rate: Competitive for DRC Start Date : ASAP Background Global Outbreak Response Support (GORS) delivered by Global Emergency Group, Inc. (GEG), under a cooperative agreement with the U.S. Department of State's Bureau of Global Health Security and Diplomacy (GHSD), provides rapid activation, surge response, and transit",
-   "priority": 3
   },
   {
    "grade": "Not specified",
@@ -1062,19 +1022,6 @@
    "posted": "",
    "deadline": "2026-12-13",
    "desc": "Level : I-1 Job ID : 288510 Job Network : Job Family : Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 11/17/2026 00:00:00 AM (New York time) Deadline : 12/13/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "I-1",
-   "id": "https://careers.un.org/jobSearchDescription/288910?language=en",
-   "title": "Data, Monitoring and Reporting Intern",
-   "org": "Resident Coordinator System",
-   "location": "BEIJING",
-   "url": "https://careers.un.org/jobSearchDescription/288910?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-11",
-   "desc": "Level : I-1 Job ID : 288910 Job Network : Job Family : Department/Office : Resident Coordinator System Duty Station : BEIJING Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 11/26/2026 00:00:00 AM (New York time) Deadline : 12/11/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1505,6 +1452,19 @@
    "deadline": "2026-12-25",
    "desc": "Level : P-3 Job ID : 290265 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Recruit from Roster Job Openings Posted Date : 12/11/2026 00:00:00 AM (New York time) Deadline : 12/25/2026 23:59:59 PM (New York time)",
    "priority": 2
+  },
+  {
+   "grade": "P-2",
+   "id": "https://careers.un.org/jobSearchDescription/290329?language=en",
+   "title": "Associate Cyber Security Officer (Threat, Incident and Vulnerability Management)",
+   "org": "United Nations Joint Staff Pension Fund – Office of Investment Management",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/290329?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-20",
+   "desc": "Level : P-2 Job ID : 290329 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Joint Staff Pension Fund – Office of Investment Management Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/11/2026 00:00:00 AM (New York time) Deadline : 12/20/2026 23:59:59 PM (New York time)",
+   "priority": 0
   }
  ]
 }
