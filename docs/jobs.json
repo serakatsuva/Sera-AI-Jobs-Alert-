@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:38+00:00",
+ "updated": "2026-12-13T03:03+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -8,7 +8,7 @@
    "org": "Pacific Community",
    "location": "Fiji",
    "url": "https://reliefweb.int/job/4242292/database-adviser",
-   "source": "ReliefWeb · M&E / MEAL",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-11",
    "deadline": "2027-01-31",
    "desc": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
@@ -190,6 +190,19 @@
    "deadline": "",
    "desc": "About Carrot: Carrot is the leading global fertility and family care platform, built on intelligent care orchestration: the right clinical guidance, at the right moment, in the context of each member’s life. More than a thousand multinational employers, health plans, and health systems trust Carrot to support millions of members across 195 countries – from…",
    "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242438/data-specialist-nvppa",
+   "title": "Data Specialist, NVPPA",
+   "org": "International Rescue Committee",
+   "location": "United States of America",
+   "url": "https://reliefweb.int/job/4242438/data-specialist-nvppa",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-11",
+   "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 11 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen t",
+   "priority": 1
   },
   {
    "grade": "Not specified",
@@ -788,19 +801,6 @@
    "posted": "2026-11-30",
    "deadline": "2026-12-22",
    "desc": "DEADLINE FOR APPLICATIONS 21 December 2026-23:59-GMT+01:00 Central European Time (Rome) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistan",
-   "priority": 2
-  },
-  {
-   "grade": "SSA",
-   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Phnom-Penh-Cambodia/National-Consultant---Digital-Systems-Developer-and-Support-Consultant---SFIS-_JR128822-2",
-   "title": "National Consultant - Digital Systems Developer and Support Consultant (SFIS)",
-   "org": "WFP",
-   "location": "Phnom-Penh, Cambodia",
-   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Phnom-Penh-Cambodia/National-Consultant---Digital-Systems-Developer-and-Support-Consultant---SFIS-_JR128822-2",
-   "source": "WFP",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-12",
-   "desc": "DEADLINE FOR APPLICATIONS 11 December 2026-23:59-GMT+07:00 Indochina Time (Phnom Penh) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistanc",
    "priority": 2
   },
   {
