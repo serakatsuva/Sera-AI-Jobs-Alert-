@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:58+00:00",
+ "updated": "2026-12-14T08:04+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/south-sudan/antalya-addis-ababa-advancing-climate-priorities-and-politics-who-pays",
@@ -1234,52 +1234,6 @@
     "me"
    ],
    "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/jordan/unhcr-jordan-refugee-experience-and-satisfaction-survey-summary-report",
-   "title": "UNHCR Jordan: Refugee Experience and Satisfaction Survey Summary Report",
-   "url": "https://reliefweb.int/report/jordan/unhcr-jordan-refugee-experience-and-satisfaction-survey-summary-report",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-06",
-   "summary": "Countries: Jordan, occupied Palestinian territory, Syrian Arab Republic Source: UN High Commissioner for Refugees Please refer to the attached file. Understanding refugees' experiences and perceptions of UNHCR services…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me",
-    "stats"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/lebanon/who-cares-under-war-and-occupation-how-war-deepens-unequal-costs-care-women-lebanon-occupied-palestinian-territory-and-syria",
-   "title": "Who Cares Under War and Occupation? How war deepens the unequal costs of care for women in Lebanon, the Occupied Palestinian Territory and Syria",
-   "url": "https://reliefweb.int/report/lebanon/who-cares-under-war-and-occupation-how-war-deepens-unequal-costs-care-women-lebanon-occupied-palestinian-territory-and-syria",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-06",
-   "summary": "Countries: Lebanon, occupied Palestinian territory, Syrian Arab Republic Source: Oxfam Please refer to the attached file. Overview Who Cares Under War and Occupation? exposes how war, occupation and institutional…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/sudan/first-protection-monitoring-snapshot-september-october-2026",
-   "title": "Sudan: First Protection Monitoring Snapshot (September - October 2026)",
-   "url": "https://reliefweb.int/report/sudan/first-protection-monitoring-snapshot-september-october-2026",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-06",
-   "summary": "Country: Sudan Sources: Alight, INTERSOS, Protection Cluster, Triangle Génération Humanitaire, UN High Commissioner for Refugees, World Relief, World Vision Please refer to the attached file. This snapshot is primarily…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict",
     "me"
    ]
   }
