@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-14T08:04+00:00",
+ "updated": "2026-12-15T05:23+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242632/protection-information-management-officer-borno-state",
+   "title": "Protection Information Management Officer _Borno State",
+   "org": "INTERSOS",
+   "location": "Nigeria",
+   "url": "https://reliefweb.int/job/4242632/protection-information-management-officer-borno-state",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-17",
+   "desc": "Country: Nigeria Organization: INTERSOS Closing date: 17 Dec 2026 Main Purpose Under the direct supervision of the Protection Coordinator and working closely with the MEAL department, the Protection Quality and Data Management Officer will be responsible for gathering and analysing at field level, data generated through protection interventions to enhance consistent, accurate reporting and develop evidence-based information to inform program development and adaptation. The position will play a crucial role in supporting INTERSOS to enhance analysis and reporting on the quality and impact of pr",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242485/meal-officer",
+   "title": "MEAL Officer",
+   "org": "The Day After",
+   "location": "Syria – TDA Damascus office, with regular travel to the project locations, Syrian Arab Republic",
+   "url": "https://reliefweb.int/job/4242485/meal-officer",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-13",
+   "deadline": "2026-12-21",
+   "desc": "Country: Syrian Arab Republic Organization: The Day After Closing date: 21 Dec 2026 Overview of The Day After The Day After (TDA) is an independent, Syrian-led civil society organization working to support a democratic transition in Syria. Since 2012, TDA has contributed to transition planning and has since shifted toward implementing programs that promote rule of law, good governance, constitutional reform, and civic engagement. TDA works closely with Syrian civil society actors, policymakers, and international stakeholders to develop evidence-based policy recommendations that support inclusi",
+   "priority": 0
+  },
   {
    "grade": "Not specified",
    "id": "https://reliefweb.int/job/4242292/database-adviser",
@@ -159,7 +185,7 @@
    "org": "CORUS International",
    "location": "Kenya",
    "url": "https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · ICT & IT",
    "posted": "2026-12-11",
    "deadline": "2027-03-11",
    "desc": "Country: Kenya Organization: CORUS International Closing date: 11 Mar 2027 Position Summary The Cybersecurity and Cloud Infrastructure Specialist designs the secure hosting environment for the Africa RISE Gateway and ensures it is hardened, access-controlled, tested and recoverable before go-live. The role also defines the hosting, security and maintenance requirements needed to run the Gateway after the project ends. The Africa RISE Gateway is the centralised Digital Orchestration Hub of the Africa RISE Multiphase Programmatic Approach, a regional digital platform supporting irrigation develo",
@@ -172,7 +198,7 @@
    "org": "CORUS International",
    "location": "Kenya",
    "url": "https://reliefweb.int/job/4242411/gis-geospatial-platform-integration-specialist",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · Mapping & DTM",
    "posted": "2026-12-11",
    "deadline": "2027-03-11",
    "desc": "Country: Kenya Organization: CORUS International Closing date: 11 Mar 2027 Position Summary The GIS / Geospatial Platform Integration Specialist integrates the Africa RISE Regional Geospatial Analytics Platform’s data products and map services into the Gateway and its dashboards. The role makes sure geospatial outputs flow reliably into the Gateway using open standards and are presented clearly to users. The Africa RISE Gateway is the centralised Digital Orchestration Hub of the Africa RISE Multiphase Programmatic Approach, a regional digital platform supporting irrigation development, knowled",
@@ -203,6 +229,45 @@
    "deadline": "2027-01-11",
    "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 11 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen t",
    "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242358/ict-supervisor-application-support",
+   "title": "ICT SUPERVISOR APPLICATION SUPPORT",
+   "org": "MSF - Holland",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242358/ict-supervisor-application-support",
+   "source": "ReliefWeb · ICT & IT",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-29",
+   "desc": "Country: Kenya Organization: MSF - Holland Closing date: 29 Dec 2026 EXTERNAL VACANCY ANNOUNCEMENT Médecins Sans Frontières (MSF) is an international, independent, medical humanitarian organization that delivers emergency aid to people affected by armed conflict, epidemics, natural disasters and exclusion from healthcare. MSF offers assistance to people based on need, irrespective of race, religion, gender or political affiliation. MSF actions are guided by medical ethics and the principles of neutrality and impartiality. Thousands of health professionals, logistical and administrative staff –",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242302/responsable-de-la-collecte-coordonnateurs-regionaux-et-enqueteurs-collecte-de-donnees-quantitatives-au-maroc",
+   "title": "Responsable de la collecte, coordonnateurs régionaux et enquêteurs : collecte de données quantitatives au Maroc",
+   "org": "Development Expertise Lab",
+   "location": "Morocco",
+   "url": "https://reliefweb.int/job/4242302/responsable-de-la-collecte-coordonnateurs-regionaux-et-enqueteurs-collecte-de-donnees-quantitatives-au-maroc",
+   "source": "ReliefWeb · Gestion de l'information",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-15",
+   "desc": "Country: Morocco Organization: Development Expertise Lab Closing date: 15 Dec 2026 Development Expertise Lab ( https://www.devexpertiselab.com/ ) est un cabinet de recherche et de conseil en développement international. Development Expertise Lab (DEL) est spécialisé dans la collecte de données, l'analyse de données et les activités de recherche dans les pays en développement. Dans le cadre du développement de ses activités au Maroc, DEL constitue une équipe pour une collecte de données quantitatives en milieu rural, dans les provinces d'Essaouira, de Taroudant, de Tiznit et de Chtouka-Aït Baha",
+   "priority": 0
+  },
+  {
+   "grade": "Consultant",
+   "id": "https://reliefweb.int/job/4242373/request-proposal-consultancy-conduct-kbest-midline-assessment-data-collection-and-analysis",
+   "title": "REQUEST FOR PROPOSAL FOR CONSULTANCY TO CONDUCT THE KBEST MIDLINE ASSESSMENT (DATA COLLECTION AND ANALYSIS)",
+   "org": "Colleges and Institutes Canada",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4242373/request-proposal-consultancy-conduct-kbest-midline-assessment-data-collection-and-analysis",
+   "source": "ReliefWeb · Statistics & Reporting",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-30",
+   "desc": "Country: Kenya Organization: Colleges and Institutes Canada Closing date: 30 Dec 2026 Colleges and Institutes Canada (CICan) is partnering with Global Affairs Canada to implement the Kenya Blue Economy Skills Training (KBEST) Program. KBEST is a seven-year program (2022-2029) implemented in close collaboration with the Kenyan Ministry of Education, primarily through the State Department of Vocational and Technical Training, and with other relevant ministries, including the Ministry of Mining, Blue Economy and Maritime Affairs. The main goal of KBEST is to have youth, especially adolescent girl",
+   "priority": 0
   },
   {
    "grade": "Not specified",
@@ -294,6 +359,19 @@
    "deadline": "2026-12-28",
    "desc": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs. Reporting to the Regional MEAL Manager, the postholder provides technical leadership for the design and execution of the country’s Monitoring, Evaluation, Accountability, and Learning plans, translating FEED’s regional MEAL strategy into robust country systems that ensure quality data, sound analysis, and clear reporting to key stakeholders.",
    "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242266/technical-implementation-manager",
+   "title": "Technical Implementation Manager",
+   "org": "KoboToolbox",
+   "location": "Non précisé",
+   "url": "https://reliefweb.int/job/4242266/technical-implementation-manager",
+   "source": "ReliefWeb · Statistics & Reporting",
+   "posted": "2026-12-10",
+   "deadline": "2026-12-31",
+   "desc": "Organization: KoboToolbox Closing date: 31 Dec 2026 About Kobo Kobo is a nonprofit technology for good organization that improves how data is collected, analyzed, visualized, managed, and used in humanitarian, development, and human rights work, as well as other work in the NGO and nonprofit space. Through our initiatives, Kobo advances equitable data solutions. We equip communities and organizations with the technology, training, insights, and services they need to turn field data into real-world change. Users worldwide use KoboToolbox to collect more than 25 million surveys per month, drivin",
+   "priority": 1
   },
   {
    "grade": "Associate",
@@ -614,7 +692,7 @@
    "org": "Terre des hommes",
    "location": "Mali",
    "url": "https://reliefweb.int/job/4241408/grants-reporting-officer-jpo-mali",
-   "source": "ReliefWeb · Statistics & Reporting",
+   "source": "ReliefWeb · ICT & IT",
    "posted": "2026-12-04",
    "deadline": "2027-01-03",
    "desc": "Country: Mali Organization: Terre des hommes Closing date: 3 Jan 2027 Entrée en fonction : 25.01.2027 Durée : 6 mois Lieu de travail : Bamako, MALI Statut : non-accompagné Délai d’envoi des candidatures : Terre des hommes ne fixe pas de délai de candidature pour ce poste, le recrutement est ouvert jusqu’à ce que la position soit pourvue. Terre des hommes (Tdh) : La Fondation Terre des hommes (Tdh), dont le siège est à Lausanne et le bureau à Zurich, est la plus grande organisation suisse de défense des droits de l'enfant avec plus de 2000 collaborateurs et collaboratrices dans le monde. Nous n",
@@ -644,32 +722,6 @@
    "posted": "2026-12-03",
    "deadline": "2027-01-31",
    "desc": "Country: occupied Palestinian territory Organization: Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services. Code of conduct All personnel are expected to act with respect, integrity, accountability and transparency; prevent sexual exploitation, abuse, harassment and trafficking in persons; protect confidential information; and report concerns, including conflicts of interest, fraud or corruption",
-   "priority": 1
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4241213/vietnamese-community-mapping-exercise",
-   "title": "Vietnamese Community Mapping Exercise",
-   "org": "International Organization for Migration",
-   "location": "United Kingdom of Great Britain and Northern Ireland",
-   "url": "https://reliefweb.int/job/4241213/vietnamese-community-mapping-exercise",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-14",
-   "desc": "Country: United Kingdom of Great Britain and Northern Ireland Organization: International Organization for Migration Closing date: 14 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to",
-   "priority": 1
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4241198/albanian-community-mapping-exercise",
-   "title": "Albanian Community Mapping Exercise",
-   "org": "International Organization for Migration",
-   "location": "United Kingdom of Great Britain and Northern Ireland",
-   "url": "https://reliefweb.int/job/4241198/albanian-community-mapping-exercise",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-14",
-   "desc": "Country: United Kingdom of Great Britain and Northern Ireland Organization: International Organization for Migration Closing date: 14 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of all. It saves lives and protects people on the move, drives solutions to displacement, and facilitates pathways for regular migration, while providing services and advice to",
    "priority": 1
   },
   {
@@ -931,19 +983,6 @@
    "posted": "",
    "deadline": "2027-05-07",
    "desc": "Level : I-1 Job ID : 276487 Job Network : Job Family : Political Affairs Department/Office : Department of Political and Peacebuilding Affairs-Department of Peace Operations-Shared Structure Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Candidate Pool - Intern Posted Date : 05/08/2026 00:00:00 AM (New York time) Deadline : 05/07/2027 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289420?language=en",
-   "title": "the Development of Data Governance Policy in Yemen",
-   "org": "Economic and Social Commission for Western Asia",
-   "location": "BEIRUT",
-   "url": "https://careers.un.org/jobSearchDescription/289420?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-14",
-   "desc": "Level : CON Job ID : 289420 Job Network : Job Family : Information Management Systems and Technology Department/Office : Economic and Social Commission for Western Asia Duty Station : BEIRUT Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/14/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1399,6 +1438,45 @@
    "posted": "",
    "deadline": "2026-12-26",
    "desc": "Level : I-1 Job ID : 289972 Job Network : Job Family : Political Affairs Department/Office : Department of Peace Operations Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/14/2026 00:00:00 AM (New York time) Deadline : 12/26/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-6",
+   "id": "https://careers.un.org/jobSearchDescription/290393?language=en",
+   "title": "TELECOMMUNICATIONS ASSISTANT",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "GOMA",
+   "url": "https://careers.un.org/jobSearchDescription/290393?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-20",
+   "desc": "Level : G-6 Job ID : 290393 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : GOMA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/14/2026 00:00:00 AM (New York time) Deadline : 12/20/2026 23:59:59 PM (New York time)",
+   "priority": 2
+  },
+  {
+   "grade": "G-5",
+   "id": "https://careers.un.org/jobSearchDescription/284198?language=en",
+   "title": "INFORMATION SYSTEMS ASSISTANT",
+   "org": "United Nations Logistic Base",
+   "location": "BRINDISI",
+   "url": "https://careers.un.org/jobSearchDescription/284198?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-28",
+   "desc": "Level : G-5 Job ID : 284198 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Logistic Base Duty Station : BRINDISI Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/14/2026 00:00:00 AM (New York time) Deadline : 12/28/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-6",
+   "id": "https://careers.un.org/jobSearchDescription/289472?language=en",
+   "title": "INFORMATION TECHNOLOGY ASSISTANT",
+   "org": "Department for General Assembly and Conference Management – DCS Nairobi",
+   "location": "NAIROBI",
+   "url": "https://careers.un.org/jobSearchDescription/289472?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-12",
+   "desc": "Level : G-6 Job ID : 289472 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : Department for General Assembly and Conference Management – DCS Nairobi Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings - Fixed Term Limited Posted Date : 12/14/2026 00:00:00 AM (New York time) Deadline : 01/12/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
