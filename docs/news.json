@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:23+00:00",
+ "updated": "2026-12-16T02:31+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/south-sudan/unmiss-calls-de-escalation-amid-tensions-jonglei-state-and-greater-pibor-administrative-area",
@@ -8,6 +8,177 @@
    "source": "ReliefWeb · M&E / MEAL",
    "date": "2026-12-15",
    "summary": "Country: South Sudan Source: UN Mission in South Sudan JUBA - The United Nations Mission in South Sudan is concerned by reports of attacks and the mobilization of armed youth amid rising tensions between communities in…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/food-assistance-outlook-brief-december-2026",
+   "title": "World: Food Assistance Outlook Brief, December 2026",
+   "url": "https://reliefweb.int/report/world/food-assistance-outlook-brief-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-15",
+   "summary": "Country: World Source: Famine Early Warning System Network Please refer to the attached file. FEWS NET’s projected population in need (PIN) of urgent food assistance in June 2027* Key messages In June 2027, FEWS NET…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
+   "title": "Nigeria: West and Central Africa: Latest Events at a glance (8–14 December 2026)",
+   "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-15",
+   "summary": "Countries: Nigeria, Central African Republic, Democratic Republic of the Congo, Niger Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Nigeria Yobe State confirms…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
+   "title": "Sudan: IRC 2027 Emergency Watchlist: Forever wars, fewer limits",
+   "url": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-15",
+   "summary": "Countries: Sudan, Democratic Republic of the Congo, Ethiopia, Haiti, Lebanon, Myanmar, occupied Palestinian territory, Somalia, South Sudan, Yemen Source: International Rescue Committee Please refer to the attached…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://www.ictworks.org/gender-mainstreaming-responsible-ai/",
+   "title": "What Gender Mainstreaming Can Teach Us About Responsible AI",
+   "url": "https://www.ictworks.org/gender-mainstreaming-responsible-ai/",
+   "source": "ICTworks (ICT4D)",
+   "date": "2026-12-15",
+   "summary": "At an international development meeting last November, women and men each filled half the seats, a balance people pointed out when I arrived as the gender specialist. During the meeting, the men did all the speaking and…",
+   "tags": [
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "ict"
+   ]
+  },
+  {
+   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+   "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+   "source": "Microsoft Power BI blog",
+   "date": "2026-12-15",
+   "summary": "In  Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what…",
+   "tags": [
+    "data"
+   ],
+   "topics": [
+    "data"
+   ]
+  },
+  {
+   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+   "title": "Power BI December 2026 Feature Summary",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+   "source": "Microsoft Power BI blog",
+   "date": "2026-12-15",
+   "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power…",
+   "tags": [
+    "data"
+   ],
+   "topics": [
+    "data"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google AI blog",
+   "date": "2026-12-15",
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI blog",
+   "date": "2026-12-15",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "source": "Google AI blog",
+   "date": "2026-12-15",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai",
+    "data"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "source": "Google AI blog",
+   "date": "2026-12-15",
+   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai",
+    "data"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/afghanistan/unhcr-regional-workshop-operationalizing-route-based-approach-rba-asia-and-pacific-concept-note-agenda",
+   "title": "Afghanistan: UNHCR Regional Workshop on Operationalizing the Route-Based Approach (RBA) in Asia and the Pacific - Concept Note & Agenda",
+   "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-workshop-operationalizing-route-based-approach-rba-asia-and-pacific-concept-note-agenda",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-15",
+   "summary": "Countries: Afghanistan, Bangladesh, India, Indonesia, Iran (Islamic Republic of), Kazakhstan, Kyrgyzstan, Malaysia, Myanmar, Pakistan Source: UN High Commissioner for Refugees Please refer to the attached file.…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-impede-aid-near-shifting-yellow-line-enar",
+   "title": "oPt: Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’ [EN/AR]",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-impede-aid-near-shifting-yellow-line-enar",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-15",
+   "summary": "Country: occupied Palestinian territory Source: Human Rights Watch Please refer to the attached file. Palestinians Effectively Denied Essential Humanitarian Services (Beirut) – The Israeli military’s conduct along the…",
    "tags": [
     "me"
    ],
@@ -218,6 +389,20 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/kenya/joint-weekly-moyale-emergency-response-update-8-7-11-december-2026",
+   "title": "Kenya: Joint Weekly Moyale Emergency Response Update #8, 7-11 December 2026",
+   "url": "https://reliefweb.int/report/kenya/joint-weekly-moyale-emergency-response-update-8-7-11-december-2026",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-14",
+   "summary": "Countries: Kenya, Ethiopia Source: UN High Commissioner for Refugees Please refer to the attached file. Situation and security overview This week (week of 14 December), senior Government officials, including…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
    ]
   },
   {
@@ -976,311 +1161,6 @@
    ],
    "topics": [
     "me"
-   ]
-  },
-  {
-   "id": "https://www.ictworks.org/ambitious-ai-in-education-will-beat-11-per-child-phone-tutoring/",
-   "title": "Ambitious AI in Education Can Beat $11 Per Child Phone Tutoring",
-   "url": "https://www.ictworks.org/ambitious-ai-in-education-will-beat-11-per-child-phone-tutoring/",
-   "source": "ICTworks (ICT4D)",
-   "date": "2026-12-08",
-   "summary": "Ethan Mollick directs the Generative AI Lab at Wharton. He wrote on LinkedIn that frontier models can now cheaply give anyone with a cellphone the equivalent of very good personalized human help. He argued that human…",
-   "tags": [
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/declaration-preserving-humanity-war-enarptruzh",
-   "title": "World: Declaration on Preserving Humanity in War [EN/AR/PT/RU/ZH]",
-   "url": "https://reliefweb.int/report/world/declaration-preserving-humanity-war-enarptruzh",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Country: World Source: International Committee of the Red Cross Please refer to the attached files. War divides States. Humanity unites them. The declaration below was adopted at the High-Level Conference on Humanity in…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-dec-2026-07-dec-2026",
-   "title": "Afghanistan Education Cluster: Monthly Education Cluster Meeting Minutes - Dec 2026 (07 Dec 2026)",
-   "url": "https://reliefweb.int/report/afghanistan/afghanistan-education-cluster-monthly-education-cluster-meeting-minutes-dec-2026-07-dec-2026",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-08",
-   "summary": "Country: Afghanistan Sources: Education Cluster, Save the Children, UN Children's Fund Please refer to the attached file. Agenda: National Cluster and HNRP 2027 updates Education and Skills Joint Platform update…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "career",
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-friction-and-population-displacement-around-ebola-response",
-   "title": "DR Congo: Crisis Analysis Team - Friction and population displacement around the Ebola response",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-friction-and-population-displacement-around-ebola-response",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-08",
-   "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Summary This note offers a comparative reading of six months of monitoring, from May to October 2026, of friction and…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im",
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-frictions-et-deplacements-de-population-autour-de-la-riposte-ebola",
-   "title": "DR Congo: Crisis Analysis Team - Frictions et déplacements de population autour de la riposte Ebola",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-frictions-et-deplacements-de-population-autour-de-la-riposte-ebola",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-08",
-   "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Résumé Cette note propose une lecture comparative, sur six mois, de mai à octobre 2026, du suivi des frictions et des…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-mise-jour-des-messages-cles-continuite-de-lescalade-des-violences-dans-les-zones-en-urgence-au-pic-de-la-soudure-novembre-2026-mai-2027",
-   "title": "DR Congo: République démocratique du Congo - Mise à jour des messages clés : Continuité de l’escalade des violences dans les zones en Urgence au pic de la soudure, Novembre 2026 - ",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-mise-jour-des-messages-cles-continuite-de-lescalade-des-violences-dans-les-zones-en-urgence-au-pic-de-la-soudure-novembre-2026-mai-2027",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-08",
-   "summary": "Country: Democratic Republic of the Congo Source: Famine Early Warning System Network Please refer to the attached file. Messages clé Les résultats d’Urgence (Phase 4 de l’IPC) devraient persister jusqu’en janvier 2027…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "source": "Google AI blog",
-   "date": "2026-12-08",
-   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "source": "Google AI blog",
-   "date": "2026-12-08",
-   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "data"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-education-cluster-strategy-2027-2028",
-   "title": "Occupied Palestinian Territory Education Cluster Strategy 2027–2028",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-education-cluster-strategy-2027-2028",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Country: occupied Palestinian territory Sources: Education Cluster, Save the Children, UN Children's Fund Please refer to the attached file. The Occupied Palestinian Territory (oPt) Education Cluster Strategy 2027–2028…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/rb-esa-region-strengthening-engagement-and-partnership-organisations-led-forcibly-displaced-and-stateless-persons",
-   "title": "World: RB ESA REGION: STRENGTHENING ENGAGEMENT AND PARTNERSHIP WITH ORGANISATIONS LED BY FORCIBLY DISPLACED AND STATELESS PERSONS",
-   "url": "https://reliefweb.int/report/world/rb-esa-region-strengthening-engagement-and-partnership-organisations-led-forcibly-displaced-and-stateless-persons",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Country: World Source: UN High Commissioner for Refugees Please refer to the attached file. 1. Purpose This internal note provides guidance to UNHCR Country Operations (COs) and Multi-Country Offices (MCOs),…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/syrian-arab-republic/joint-statement-high-representative-kallas-and-commissioners-suica-and-lahbib-2nd-anniversary-fall-assad-regime",
-   "title": "Syria: Joint statement by High Representative Kallas and Commissioners Šuica and Lahbib on the 2nd anniversary of the fall of the Assad regime",
-   "url": "https://reliefweb.int/report/syrian-arab-republic/joint-statement-high-representative-kallas-and-commissioners-suica-and-lahbib-2nd-anniversary-fall-assad-regime",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Country: Syrian Arab Republic Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations 2 years ago, the Syrian people ended decades of oppression and opened a new…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/gavi-gpei-boards-move-integrated-planning-integrated-delivery",
-   "title": "World: Gavi-GPEI Boards Move Integrated Planning, Integrated Delivery",
-   "url": "https://reliefweb.int/report/world/gavi-gpei-boards-move-integrated-planning-integrated-delivery",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Countries: World, Afghanistan, Democratic Republic of the Congo, Nigeria, Pakistan Source: GAVI Alliance Boards review results from strengthened collaboration in four high-risk countries and set 2027 priorities to…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/gavi-alliance-and-global-polio-eradication-initiative-boards-move-integrated-planning-integrated-delivery-third-joint-session-gpei",
-   "title": "World: Gavi Alliance and Global Polio Eradication Initiative Boards move from integrated planning to integrated delivery at Third Joint Session | GPEI",
-   "url": "https://reliefweb.int/report/world/gavi-alliance-and-global-polio-eradication-initiative-boards-move-integrated-planning-integrated-delivery-third-joint-session-gpei",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Countries: World, Afghanistan, Democratic Republic of the Congo, Nigeria, Pakistan Source: Global Polio Eradication Initiative Geneva, Switzerland, 8 December 2026 —The Board of Gavi, the Vaccine Alliance (Gavi) and the…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/guidance-inter-agency-identity-management-humanitarian-action-december-2026",
-   "title": "World: Guidance on Inter-agency Identity Management in Humanitarian Action - December 2026",
-   "url": "https://reliefweb.int/report/world/guidance-inter-agency-identity-management-humanitarian-action-december-2026",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-08",
-   "summary": "Country: World Sources: International Organization for Migration, UN Children's Fund, UN High Commissioner for Refugees, UN Office for the Coordination of Humanitarian Affairs, World Food Programme Please refer to the…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/ethiopia/unhcr-gondar-protection-factsheet-july-october-2026",
-   "title": "Ethiopia: UNHCR Gondar Protection Factsheet (July - October 2026)",
-   "url": "https://reliefweb.int/report/ethiopia/unhcr-gondar-protection-factsheet-july-october-2026",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Country: Ethiopia Source: UN High Commissioner for Refugees Please refer to the attached file. HIGHLIGHTS ▪ UNHCR and protection partners continued to deliver life-saving protection services in Alemwach and Aftit…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/angola/angola-key-message-update-november-2026-may-2027-crisis-ipc-phase-3-aligned-outcomes-persist-southern-angola-despite-early-rains",
-   "title": "Angola Key Message Update November 2026 - May 2027: Crisis (IPC Phase 3)-aligned outcomes persist in southern Angola despite early rains",
-   "url": "https://reliefweb.int/report/angola/angola-key-message-update-november-2026-may-2027-crisis-ipc-phase-3-aligned-outcomes-persist-southern-angola-despite-early-rains",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Country: Angola Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Crisis (IPC Phase 3)-aligned outcomes persist across southern agropastoral and pastoral provinces of Cunene,…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/sudan/area-based-coordination-abc-dashboard-darfur",
-   "title": "Sudan: Area-Based Coordination (ABC) Dashboard: Darfur",
-   "url": "https://reliefweb.int/report/sudan/area-based-coordination-abc-dashboard-darfur",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-08",
-   "summary": "Country: Sudan Sources: Area-Based Coordination Sudan, IMPACT Initiatives Please refer to the attached file. The ABC Dashboard brings together data from several sources to support humanitarian coordination and…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/ebola-deaths-top-6000-drc-millions-struggle-against-acute-hunger-care",
-   "title": "DR Congo: Ebola deaths top 6,000 in DRC as millions struggle against acute hunger - CARE",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-deaths-top-6000-drc-millions-struggle-against-acute-hunger-care",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-08",
-   "summary": "Country: Democratic Republic of the Congo Source: CARE The Democratic Republic of Congo has now confirmed more than 12,000 cases of Ebola. CARE continues to expand its emergency response in the DRC, but as the outbreak…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-masisi-province-nord-kivu-septembre-2026",
-   "title": "DR Congo: Dynamiques de déplacements et besoins prioritaires des populations : Zone de santé de Masisi – Province Nord-Kivu (septembre 2026)",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-masisi-province-nord-kivu-septembre-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-08",
-   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Aperçu de l’évaluation Objectif général Suite à l’intensification des affrontements depuis le début du mois de…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/afghanistan/afghanistan-logistics-working-group-lwg-procurement-risk-compliance-refresher-training-25-november-2026",
-   "title": "Afghanistan Logistics Working Group (LWG) - Procurement Risk & Compliance Refresher Training (25 November 2026)",
-   "url": "https://reliefweb.int/report/afghanistan/afghanistan-logistics-working-group-lwg-procurement-risk-compliance-refresher-training-25-november-2026",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-08",
-   "summary": "Country: Afghanistan Sources: Logistics Cluster, World Food Programme Please refer to the attached file. Background Strengthening knowledge and promoting best practices among humanitarian organizations remains a key…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "career",
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-kabambare-lusangi-et-saramabila-province-du-maniema-suivi-de-la-situation-humanitaire-hsm-octobre-2026",
-   "title": "DR Congo: Dynamiques de déplacements et besoins prioritaires des populations : Zone de santé de Kabambare, Lusangi et Saramabila - Province du Maniema | Suivi de la Situation Human",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/dynamiques-de-deplacements-et-besoins-prioritaires-des-populations-zone-de-sante-de-kabambare-lusangi-et-saramabila-province-du-maniema-suivi-de-la-situation-humanitaire-hsm-octobre-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-08",
-   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Aperçu de l’évaluation Objectif général Suite à l’intensification de l’insécurité entre juillet et octobre 2026 dans…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
    ]
   }
  ]

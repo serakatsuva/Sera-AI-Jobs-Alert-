@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-15T05:23+00:00",
+ "updated": "2026-12-16T02:31+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance",
+   "title": "Microsoft 365 Information Architect – SharePoint & Content Governance",
+   "org": "International Rescue Committee",
+   "location": "Non précisé",
+   "url": "https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-15",
+   "deadline": "2027-02-28",
+   "desc": "Countries: Kenya, United Kingdom of Great Britain and Northern Ireland Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Job Background / Overview The Microsoft 365 Information Architect designs and builds SharePoint as the organization's primary platform for document collaboration. Thi",
+   "priority": 0
+  },
   {
    "grade": "Not specified",
    "id": "https://reliefweb.int/job/4242632/protection-information-management-officer-borno-state",
@@ -8,10 +21,36 @@
    "org": "INTERSOS",
    "location": "Nigeria",
    "url": "https://reliefweb.int/job/4242632/protection-information-management-officer-borno-state",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-14",
    "deadline": "2026-12-17",
    "desc": "Country: Nigeria Organization: INTERSOS Closing date: 17 Dec 2026 Main Purpose Under the direct supervision of the Protection Coordinator and working closely with the MEAL department, the Protection Quality and Data Management Officer will be responsible for gathering and analysing at field level, data generated through protection interventions to enhance consistent, accurate reporting and develop evidence-based information to inform program development and adaptation. The position will play a crucial role in supporting INTERSOS to enhance analysis and reporting on the quality and impact of pr",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242701/expert-en-suivi-et-evaluation",
+   "title": "Expert en Suivi et Évaluation",
+   "org": "Société de Développement International",
+   "location": "Democratic Republic of the Congo",
+   "url": "https://reliefweb.int/job/4242701/expert-en-suivi-et-evaluation",
+   "source": "ReliefWeb · M&E / MEAL",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-04",
+   "desc": "Country: Democratic Republic of the Congo Organization: Société de Développement International Closing date: 4 Jan 2027 1. Contexte Le Gouvernement de la République Démocratique du Congo a reçu de l'Association Internationale de Développement (IDA – Banque mondiale) un financement pour le Projet de Stabilisation et de Relèvement de la RDC (STAR-RDC). Dans ce cadre, le Projet recrute un Partenaire Facilitateur (ONG) chargé d'accompagner les Activités Génératrices de Revenus (AGR) des sous-composantes 2.2 (réintégration à base communautaire, incluant les participants au P-DDRCS) et 6.3 (réinsert",
+   "priority": 3
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242696/responsable-suivi-evaluation",
+   "title": "Responsable suivi-évaluation",
+   "org": "Société de Développement International",
+   "location": "Burundi",
+   "url": "https://reliefweb.int/job/4242696/responsable-suivi-evaluation",
+   "source": "ReliefWeb · M&E / MEAL",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-28",
+   "desc": "Country: Burundi Organization: Société de Développement International Closing date: 28 Dec 2026 1. Contexte Dans le cadre de la préparation d'une offre pour un projet financé par la Banque mondiale au Burundi, le Groupement SDI INC / GMC GROUP / YAM PUKRI recherche des experts pour une mission de formation de formateurs en technologies de l'information et de la communication (TIC), de formation de jeunes aux compétences numériques et de lancement et d'animation de clubs numériques extrascolaires dans des télécentres communautaires. La mission prévoit notamment la conception de modules de forma",
    "priority": 0
   },
   {
@@ -38,34 +77,6 @@
    "posted": "2026-12-11",
    "deadline": "2027-01-31",
    "desc": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://lnkd.in/ejg-z2QD",
-   "title": "Science, Technology and Innovation (STI) Financing Specialist (2602440)",
-   "org": "FAO (Food and Agriculture Organization of the UN)",
-   "location": "Various Locations",
-   "url": "https://lnkd.in/ejg-z2QD",
-   "source": "FAO Jobs",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-15",
-   "desc": "",
-   "manual": true,
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://lnkd.in/egqBDaRb",
-   "title": "Science, Technology and Innovation (STI) Policy Analysis Specialist (2602438)",
-   "org": "FAO (Food and Agriculture Organization of the UN)",
-   "location": "Various Locations",
-   "url": "https://lnkd.in/egqBDaRb",
-   "source": "FAO Jobs",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-15",
-   "desc": "",
-   "manual": true,
    "priority": 0
   },
   {
@@ -242,19 +253,6 @@
    "deadline": "2026-12-29",
    "desc": "Country: Kenya Organization: MSF - Holland Closing date: 29 Dec 2026 EXTERNAL VACANCY ANNOUNCEMENT Médecins Sans Frontières (MSF) is an international, independent, medical humanitarian organization that delivers emergency aid to people affected by armed conflict, epidemics, natural disasters and exclusion from healthcare. MSF offers assistance to people based on need, irrespective of race, religion, gender or political affiliation. MSF actions are guided by medical ethics and the principles of neutrality and impartiality. Thousands of health professionals, logistical and administrative staff –",
    "priority": 1
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4242302/responsable-de-la-collecte-coordonnateurs-regionaux-et-enqueteurs-collecte-de-donnees-quantitatives-au-maroc",
-   "title": "Responsable de la collecte, coordonnateurs régionaux et enquêteurs : collecte de données quantitatives au Maroc",
-   "org": "Development Expertise Lab",
-   "location": "Morocco",
-   "url": "https://reliefweb.int/job/4242302/responsable-de-la-collecte-coordonnateurs-regionaux-et-enqueteurs-collecte-de-donnees-quantitatives-au-maroc",
-   "source": "ReliefWeb · Gestion de l'information",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-15",
-   "desc": "Country: Morocco Organization: Development Expertise Lab Closing date: 15 Dec 2026 Development Expertise Lab ( https://www.devexpertiselab.com/ ) est un cabinet de recherche et de conseil en développement international. Development Expertise Lab (DEL) est spécialisé dans la collecte de données, l'analyse de données et les activités de recherche dans les pays en développement. Dans le cadre du développement de ses activités au Maroc, DEL constitue une équipe pour une collecte de données quantitatives en milieu rural, dans les provinces d'Essaouira, de Taroudant, de Tiznit et de Chtouka-Aït Baha",
-   "priority": 0
   },
   {
    "grade": "Consultant",
@@ -699,19 +697,6 @@
    "priority": 0
   },
   {
-   "grade": "Consultant",
-   "id": "https://reliefweb.int/job/4241377/stakeholder-mapping-and-identification-potential-health-sector-engagement-only-open-consultants-located-nepal",
-   "title": "Stakeholder Mapping and Identification of Potential Health Sector Engagement (only open for consultants located in Nepal)",
-   "org": "German Doctors e.V.",
-   "location": "Nepal",
-   "url": "https://reliefweb.int/job/4241377/stakeholder-mapping-and-identification-potential-health-sector-engagement-only-open-consultants-located-nepal",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-15",
-   "desc": "Country: Nepal Organization: German Doctors e.V. Closing date: 15 Dec 2026 1. Background The German Doctors e.V. (GD) is a non-governmental, charitable non-profit organization with legal capacity registered in Bonn, Germany, focusing on the provision of medical services for vulnerable people in regions with limited access to medical treatment. GD is currently working in eleven countries, supporting partner organizations in the implementation of medical projects with local teams, with a particular focus on Primary Health Care (PHC). Where possible and applicable, German volunteer doctors suppor",
-   "priority": 0
-  },
-  {
    "grade": "Not specified",
    "id": "https://reliefweb.int/job/4241155/meal-scale-advisor",
    "title": "MEAL Scale-Up Advisor",
@@ -944,19 +929,6 @@
    "posted": "",
    "deadline": "2026-12-26",
    "desc": "Level : P-3 Job ID : 283933 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : Department of Economic and Social Affairs Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 11/11/2026 00:00:00 AM (New York time) Deadline : 12/26/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "I-1",
-   "id": "https://careers.un.org/jobSearchDescription/289398?language=en",
-   "title": "Resource Management and Business Analytics Intern",
-   "org": "United Nations Office at Geneva",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/289398?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-15",
-   "desc": "Level : I-1 Job ID : 289398 Job Network : Job Family : Department/Office : United Nations Office at Geneva Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/15/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1260,19 +1232,6 @@
   },
   {
    "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289076?language=en",
-   "title": "Consultant – Instructional Coaching and Teacher Support Mapping-Internatinal",
-   "org": "UNRWA - Programme Education - Headquarters Amman",
-   "location": "HQ Amman",
-   "url": "https://careers.un.org/jobSearchDescription/289076?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-15",
-   "desc": "Level : CON Job ID : 289076 Job Network : Job Family : Programme Management Department/Office : UNRWA - Programme Education - Headquarters Amman Duty Station : HQ Amman Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/15/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
    "id": "https://careers.un.org/jobSearchDescription/290003?language=en",
    "title": "Geospatial Data Analyst",
    "org": "United Nations Human Settlements Programme",
@@ -1282,19 +1241,6 @@
    "posted": "",
    "deadline": "2026-12-17",
    "desc": "Level : CON Job ID : 290003 Job Network : Job Family : Statistics Department/Office : United Nations Human Settlements Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/17/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/288288?language=en",
-   "title": "Statistician",
-   "org": "United Nations Conference on Trade and Development",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/288288?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-15",
-   "desc": "Level : CON Job ID : 288288 Job Network : Job Family : Economic Affairs Department/Office : United Nations Conference on Trade and Development Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/15/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1477,6 +1423,32 @@
    "posted": "",
    "deadline": "2027-01-12",
    "desc": "Level : G-6 Job ID : 289472 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : Department for General Assembly and Conference Management – DCS Nairobi Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings - Fixed Term Limited Posted Date : 12/14/2026 00:00:00 AM (New York time) Deadline : 01/12/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "FS-5",
+   "id": "https://careers.un.org/jobSearchDescription/290458?language=en",
+   "title": "TELECOMMUNICATIONS ASSISTANT",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "BENI",
+   "url": "https://careers.un.org/jobSearchDescription/290458?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-29",
+   "desc": "Level : FS-5 Job ID : 290458 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : BENI Staffing Exercise : undefined Recruitment Type : Recruit from Roster Job Openings Posted Date : 12/15/2026 00:00:00 AM (New York time) Deadline : 12/29/2026 23:59:59 PM (New York time)",
+   "priority": 1
+  },
+  {
+   "grade": "D-1",
+   "id": "https://careers.un.org/jobSearchDescription/288979?language=en",
+   "title": "CHIEF OF SERVICE, STATISTICS",
+   "org": "Economic Commission for Europe",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/288979?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-28",
+   "desc": "Level : D-1 Job ID : 288979 Job Network : Economic, Social and Development Job Family : Statistics Department/Office : Economic Commission for Europe Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/15/2026 00:00:00 AM (New York time) Deadline : 01/28/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
