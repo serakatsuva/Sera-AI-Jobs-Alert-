@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:05+00:00",
+ "updated": "2026-12-17T17:16+00:00",
  "jobs": [
   {
    "grade": "Senior",
@@ -8,7 +8,7 @@
    "org": "IMPACT Initiatives",
    "location": "Switzerland",
    "url": "https://reliefweb.int/job/4243130/head-ai-and-technology-hq-based-geneva",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · AI & Digital",
    "posted": "2026-12-17",
    "deadline": "2027-01-31",
    "desc": "Country: Switzerland Organization: IMPACT Initiatives Closing date: 31 Jan 2027 PURPOSE The Head of AI and Technology provides strategic leadership for IMPACT's AI adoption and digital transformation. As a member of the Senior Leadership Team, the Head of AI and Technology leads the AI Implementation Plan and the IT and digital function, and coordinates adoption across HQ and country teams. Few organisations sit as close to the evidence base of humanitarian action. Through REACH and its other initiatives, IMPACT produces the data and analysis that aid actors rely on to decide where assistance ",
@@ -47,11 +47,24 @@
    "org": "Pacific Community",
    "location": "Tonga",
    "url": "https://reliefweb.int/job/4243149/statistics-governance-adviser",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-17",
    "deadline": "2027-01-24",
    "desc": "Country: Tonga Organization: Pacific Community Closing date: 24 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our unique organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health surveillance, geoscience, and conservation of",
    "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243270/receptionist-data-entry",
+   "title": "Receptionist / Data Entry",
+   "org": "Independent Doctors Association",
+   "location": "Syrian Arab Republic",
+   "url": "https://reliefweb.int/job/4243270/receptionist-data-entry",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-20",
+   "desc": "Country: Syrian Arab Republic Organization: Independent Doctors Association Closing date: 20 Dec 2026 Who we are? IDA is an international independent non-governmental organization providing medical and humanitarian assistance to people affected by conflicts, natural disasters and epidemics regardless of race, religion, gender or political affiliation. IDA was founded in 2012 by Syrian doctors from Aleppo in response to the healthcare and humanitarian crisis in Syria. IDA Syria is the main healthcare provider in the Northern Aleppo/Syria area, working closely with 500,000 IDPs and 700,000 host ",
+   "priority": 1
   },
   {
    "grade": "Intern",
@@ -112,7 +125,7 @@
    "org": "STOOS CONSULTING",
    "location": "South Sudan",
    "url": "https://reliefweb.int/job/4243111/south-sudan-research-and-me-field-manager",
-   "source": "ReliefWeb · M&E / MEAL",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-16",
    "deadline": "2027-01-15",
    "desc": "Country: South Sudan Organization: STOOS CONSULTING Closing date: 15 Jan 2027 Introduction STOOS Consulting supports humanitarian and development organizations through research, monitoring and evaluation (M&E), third-party monitoring and capacity building. We are seeking a Research and M&E Field Manager based in South Sudan . Position Overview In this project-based consultancy , you will work with STOOS project managers, research leads and data analysts to coordinate fieldwork across states and counties in South Sudan. Role Purpose You will lead field teams from planning to data submission, en",
@@ -1604,6 +1617,19 @@
    "posted": "",
    "deadline": "2027-01-14",
    "desc": "Level : G-7 Job ID : 289847 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Department of Operational Support Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/16/2026 00:00:00 AM (New York time) Deadline : 01/14/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-2",
+   "id": "https://careers.un.org/jobSearchDescription/288299?language=en",
+   "title": "ASSOCIATE STATISTICIAN",
+   "org": "Economic Commission for Europe",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/288299?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-23",
+   "desc": "Level : P-2 Job ID : 288299 Job Network : Economic, Social and Development Job Family : Statistics Department/Office : Economic Commission for Europe Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]

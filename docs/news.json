@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:05+00:00",
+ "updated": "2026-12-17T17:16+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/papua-new-guinea/papua-new-guinea-launches-us334-million-joint-sector-drought-response-plan-el-nino-pushes-2-million-urgent-need",
@@ -139,6 +139,77 @@
    "source": "ReliefWeb · M&E / MEAL",
    "date": "2026-12-17",
    "summary": "Country: South Sudan Source: UN Children's Fund Please refer to the attached file. Highlights South Sudan faces critical humanitarian needs heading into 2027, brought about by conflict, displacement, climate shocks,…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "source": "Google AI blog",
+   "date": "2026-12-17",
+   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai",
+    "data"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "source": "Google AI blog",
+   "date": "2026-12-17",
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/somalia/historic-new-funding-somalia-will-build-its-own-response-climate-loss-and-damage",
+   "title": "With historic new funding, Somalia will build its own response to climate loss and damage",
+   "url": "https://reliefweb.int/report/somalia/historic-new-funding-somalia-will-build-its-own-response-climate-loss-and-damage",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: Somalia Source: Agency for Technical Cooperation and Development For the first time, the Fund for responding to Loss and Damage (FRLD) has approved funding for countries hit hardest by climate change, and…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/who-global-report-food-safety-progress-and-pathways-towards-stronger-food-safety-systems-and-global-cooperation",
+   "title": "World: WHO global report on food safety: progress and pathways towards stronger food safety systems and global cooperation",
+   "url": "https://reliefweb.int/report/world/who-global-report-food-safety-progress-and-pathways-towards-stronger-food-safety-systems-and-global-cooperation",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: World Source: World Health Organization Please refer to the attached file. WHO's first global report on food safety assesses progress towards global targets, identifies persistent gaps in national food safety…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan",
+   "title": "UNMISS documents increase in civilian harm in South Sudan",
+   "url": "https://reliefweb.int/report/south-sudan/unmiss-documents-increase-civilian-harm-south-sudan",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: South Sudan Source: UN Mission in South Sudan Please refer to the attached file. JUBA - The number of civilians affected by conflict-related violence in South Sudan rose by 33 per cent between July and…",
    "tags": [
     "me"
    ],
@@ -316,6 +387,21 @@
    ],
    "topics": [
     "me"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "Google AI blog",
+   "date": "2026-12-16",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai",
+    "data"
    ]
   },
   {
