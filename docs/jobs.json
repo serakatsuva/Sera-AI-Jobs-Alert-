@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:16+00:00",
+ "updated": "2026-12-17T21:25+00:00",
  "jobs": [
   {
    "grade": "Senior",
@@ -1630,6 +1630,71 @@
    "posted": "",
    "deadline": "2026-12-23",
    "desc": "Level : P-2 Job ID : 288299 Job Network : Economic, Social and Development Job Family : Statistics Department/Office : Economic Commission for Europe Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-5",
+   "id": "https://careers.un.org/jobSearchDescription/290707?language=en",
+   "title": "TELECOMMUNICATIONS ASSISTANT",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "GOMA",
+   "url": "https://careers.un.org/jobSearchDescription/290707?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-23",
+   "desc": "Level : G-5 Job ID : 290707 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : GOMA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
+   "priority": 2
+  },
+  {
+   "grade": "G-5",
+   "id": "https://careers.un.org/jobSearchDescription/290571?language=en",
+   "title": "INFORMATION SYSTEMS ASSISTANT",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "BUNIA",
+   "url": "https://careers.un.org/jobSearchDescription/290571?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-23",
+   "desc": "Level : G-5 Job ID : 290571 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : BUNIA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
+   "priority": 2
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290457?language=en",
+   "title": "Digital Solutions Design Consultant",
+   "org": "United Nations Environment Programme",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/290457?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-07",
+   "desc": "Level : CON Job ID : 290457 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 01/07/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/290359?language=en",
+   "title": "Cyber Security Officer",
+   "org": "INDEPENDENT INVESTIGATIVE MECHANISM FOR MYANMAR",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/290359?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-30",
+   "desc": "Level : P-3 Job ID : 290359 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : INDEPENDENT INVESTIGATIVE MECHANISM FOR MYANMAR Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 01/30/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290532?language=en",
+   "title": "Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH)",
+   "org": "United Nations Office on Drugs and Crime",
+   "location": "VIENNA",
+   "url": "https://careers.un.org/jobSearchDescription/290532?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-27",
+   "desc": "Level : CON Job ID : 290532 Job Network : Job Family : Information Management Systems and Technology Department/Office : United Nations Office on Drugs and Crime Duty Station : VIENNA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/27/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]

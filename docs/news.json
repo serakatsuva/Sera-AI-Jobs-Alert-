@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:16+00:00",
+ "updated": "2026-12-17T21:25+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/papua-new-guinea/papua-new-guinea-launches-us334-million-joint-sector-drought-response-plan-el-nino-pushes-2-million-urgent-need",
@@ -218,6 +218,21 @@
    ]
   },
   {
+   "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "Google AI blog",
+   "date": "2026-12-17",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai",
+    "data"
+   ]
+  },
+  {
    "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
    "title": "Power Query Corner: Understand how your Power Query query runs",
    "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
@@ -387,21 +402,6 @@
    ],
    "topics": [
     "me"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "source": "Google AI blog",
-   "date": "2026-12-16",
-   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "data"
    ]
   },
   {
