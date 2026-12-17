@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:21+00:00",
+ "updated": "2026-12-17T11:05+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/papua-new-guinea/papua-new-guinea-launches-us334-million-joint-sector-drought-response-plan-el-nino-pushes-2-million-urgent-need",
@@ -15,6 +15,135 @@
    "topics": [
     "data",
     "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/sudan/sudan-digitalization-nature-based-solutions-fragile-and-conflict-affected-settings-static-interventions-adaptive-anticipatory-and-learning-systems-december-2026",
+   "title": "Sudan: Digitalization of nature-based solutions for fragile, and conflict-affected settings - From static interventions to adaptive, anticipatory and learning systems (December 202",
+   "url": "https://reliefweb.int/report/sudan/sudan-digitalization-nature-based-solutions-fragile-and-conflict-affected-settings-static-interventions-adaptive-anticipatory-and-learning-systems-december-2026",
+   "source": "ReliefWeb · IM & Data reports",
+   "date": "2026-12-17",
+   "summary": "Countries: Sudan, South Sudan Source: CGIAR Please refer to the attached file. Muhammad Khalifa, Wolde Mekuria, Richard Bowd, and Sandra Ruckstuhl Key messages Digitalization can help nature-based water solutions…",
+   "tags": [
+    "im",
+    "data"
+   ],
+   "topics": [
+    "data",
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/sipri-policy-brief-when-peacekeepers-leave-protection-displacement-and-transition-south-kivu-december-2026",
+   "title": "DR Congo: SIPRI Policy Brief- When Peacekeepers Leave: Protection, Displacement and the Transition in South Kivu (December 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/sipri-policy-brief-when-peacekeepers-leave-protection-displacement-and-transition-south-kivu-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-17",
+   "summary": "Country: Democratic Republic of the Congo Source: Stockholm International Peace Research Institute Please refer to the attached file. Summary The early withdrawal of peace operations can affect civilian protection and…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/community-voice-operational-action-how-community-feedback-uncovered-hidden-driver-mistrust-ebola-response-ituri-drc",
+   "title": "DR Congo: From Community Voice to Operational Action: How community feedback uncovered a hidden driver of mistrust in the Ebola response in Ituri, DRC",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/community-voice-operational-action-how-community-feedback-uncovered-hidden-driver-mistrust-ebola-response-ituri-drc",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-17",
+   "summary": "Country: Democratic Republic of the Congo Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. 1. Introduction: When life-saving measures become a source of…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://www.ictworks.org/your-digital-inclusion-dashboard-needs-to-count-harm/",
+   "title": "Your Digital Inclusion Dashboard Needs to Count Harm",
+   "url": "https://www.ictworks.org/your-digital-inclusion-dashboard-needs-to-count-harm/",
+   "source": "ICTworks (ICT4D)",
+   "date": "2026-12-17",
+   "summary": "Imagine your digital inclusion project helps a delivery driver get online, register with a platform, and start earning. You count another participant reached. The donor gets another success. Then the driver’s account is…",
+   "tags": [
+    "ict"
+   ],
+   "topics": [
+    "data",
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/two-thirds-uk-public-say-overseas-aid-important-improving-childrens-lives-right-childhood",
+   "title": "World: Two thirds of UK public say overseas aid is important for improving children’s lives – Right to Childhood",
+   "url": "https://reliefweb.int/report/world/two-thirds-uk-public-say-overseas-aid-important-improving-childrens-lives-right-childhood",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Countries: World, United Kingdom of Great Britain and Northern Ireland Source: Right to Childhood Only 1 in 5 (20%) said international aid is ‘not important’ for improving children’s lives According to polling released…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/protecting-children-violence-eastern-mediterranean-countries-strengthen-commitments-prevention-and-care",
+   "title": "World: Protecting children from violence: Eastern Mediterranean countries strengthen commitments to prevention and care",
+   "url": "https://reliefweb.int/report/world/protecting-children-violence-eastern-mediterranean-countries-strengthen-commitments-prevention-and-care",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: World Source: World Health Organization 15 December 2026 – Countries in the World Health Organization (WHO) Eastern Mediterranean Region made 25 new pledges to prevent and respond to violence against children…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
+   "title": "Humanitarian Action for Children 2027 - Sudan",
+   "url": "https://reliefweb.int/report/sudan/humanitarian-action-children-2027-sudan",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: Sudan Source: UN Children's Fund Please refer to the attached file. Highlights After nearly four years of conflict, the Sudan is home to an entire generation of children at risk. Children have experienced…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/opt-protection-cluster-civilian-self-protection-west-bank-including-east-jerusalem-research-report-december-2026",
+   "title": "OPT Protection Cluster | Civilian Self Protection in the West Bank, including East Jerusalem | Research Report (December 2026)",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-protection-cluster-civilian-self-protection-west-bank-including-east-jerusalem-research-report-december-2026",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: occupied Palestinian territory Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights Please refer to the attached file. Introduction Intensive state-backed Israeli settler violence…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/south-sudan/humanitarian-action-children-2027-south-sudan",
+   "title": "Humanitarian Action for Children 2027 - South Sudan",
+   "url": "https://reliefweb.int/report/south-sudan/humanitarian-action-children-2027-south-sudan",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: South Sudan Source: UN Children's Fund Please refer to the attached file. Highlights South Sudan faces critical humanitarian needs heading into 2027, brought about by conflict, displacement, climate shocks,…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {
@@ -173,6 +302,20 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/haiti/atrocity-alert-no-507-haiti-attacks-healthcare-and-emerging-technologies",
+   "title": "Atrocity Alert No. 507: Haiti, Attacks on Healthcare and Emerging Technologies",
+   "url": "https://reliefweb.int/report/haiti/atrocity-alert-no-507-haiti-attacks-healthcare-and-emerging-technologies",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-16",
+   "summary": "Countries: Haiti, World Source: Global Centre for the Responsibility to Protect Atrocity Alert is a weekly publication by the Global Centre for the Responsibility to Protect highlighting situations where populations are…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {

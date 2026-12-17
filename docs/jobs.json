@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:21+00:00",
+ "updated": "2026-12-17T11:05+00:00",
  "jobs": [
   {
    "grade": "Senior",
@@ -13,6 +13,45 @@
    "deadline": "2027-01-31",
    "desc": "Country: Switzerland Organization: IMPACT Initiatives Closing date: 31 Jan 2027 PURPOSE The Head of AI and Technology provides strategic leadership for IMPACT's AI adoption and digital transformation. As a member of the Senior Leadership Team, the Head of AI and Technology leads the AI Implementation Plan and the IT and digital function, and coordinates adoption across HQ and country teams. Few organisations sit as close to the evidence base of humanitarian action. Through REACH and its other initiatives, IMPACT produces the data and analysis that aid actors rely on to decide where assistance ",
    "priority": 2
+  },
+  {
+   "grade": "Senior",
+   "id": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+   "title": "Senior Systems Administrator",
+   "org": "Consensys",
+   "location": "EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+   "source": "Jobicy",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "desc": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243202/reporting-officer-damascus",
+   "title": "Reporting Officer - Damascus",
+   "org": "World Vision",
+   "location": "Syrian Arab Republic",
+   "url": "https://reliefweb.int/job/4243202/reporting-officer-damascus",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-27",
+   "desc": "Country: Syrian Arab Republic Organization: World Vision Closing date: 27 Dec 2026 About World Vision For more than 75 years, World Vision has been committed to making a positive and lasting difference in the world. We have become a global leader in improving and transforming the lives of children, their families, and their communities. We help children, families, and communities overcome poverty and injustice, irrespective of religion, race, ethnicity, or gender. Every child deserves a life rich in meaning and purpose. We work with the most vulnerable children in the world so they can experie",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243149/statistics-governance-adviser",
+   "title": "Statistics Governance Adviser",
+   "org": "Pacific Community",
+   "location": "Tonga",
+   "url": "https://reliefweb.int/job/4243149/statistics-governance-adviser",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-24",
+   "desc": "Country: Tonga Organization: Pacific Community Closing date: 24 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our unique organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health surveillance, geoscience, and conservation of",
+   "priority": 0
   },
   {
    "grade": "Intern",
@@ -60,11 +99,24 @@
    "org": "UN Human Settlements Program",
    "location": "Sierra Leone",
    "url": "https://reliefweb.int/job/4242948/gis-and-programme-assistant",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-16",
    "deadline": "2026-12-26",
    "desc": "Country: Sierra Leone Organization: UN Human Settlements Program Closing date: 26 Dec 2026 VACANCY ANNOUNCEMENT ORGANIZATIONAL LOCATION: UN-HABITAT DUTY STATION: Freetown, Sierra Leone FUNCTIONAL TITLE: GIS and Programme Assistant LEVEL: LICA-4 POSTING PERIOD: 16 December 2026 – 26 December 2026 (10 days) CLOSING DATE: 26 December 2026 BACKGROUND The United Nations Human Settlements Programme (UN-Habitat) is mandated by the United Nations General Assembly to promote, monitor, and report on progress in the implementation of the New Urban Agenda, with the twin objectives of housing for all and s",
    "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243111/south-sudan-research-and-me-field-manager",
+   "title": "South Sudan Research and M&E Field Manager",
+   "org": "STOOS CONSULTING",
+   "location": "South Sudan",
+   "url": "https://reliefweb.int/job/4243111/south-sudan-research-and-me-field-manager",
+   "source": "ReliefWeb · M&E / MEAL",
+   "posted": "2026-12-16",
+   "deadline": "2027-01-15",
+   "desc": "Country: South Sudan Organization: STOOS CONSULTING Closing date: 15 Jan 2027 Introduction STOOS Consulting supports humanitarian and development organizations through research, monitoring and evaluation (M&E), third-party monitoring and capacity building. We are seeking a Research and M&E Field Manager based in South Sudan . Position Overview In this project-based consultancy , you will work with STOOS project managers, research leads and data analysts to coordinate fieldwork across states and counties in South Sudan. Role Purpose You will lead field teams from planning to data submission, en",
+   "priority": 1
   },
   {
    "grade": "Not specified",
@@ -86,7 +138,7 @@
    "org": "Société de Développement International",
    "location": "Democratic Republic of the Congo",
    "url": "https://reliefweb.int/job/4242874/expert-sig-cartographie",
-   "source": "ReliefWeb · Gestion de l'information",
+   "source": "ReliefWeb · RDC",
    "posted": "2026-12-15",
    "deadline": "2026-12-28",
    "desc": "Country: Democratic Republic of the Congo Organization: Société de Développement International Closing date: 28 Dec 2026 Contexte Le groupement SDI – GRADEL ONG – Inter Actions – CRAS Asbl prépare une offre pour accompagner le projet AVENIR, financé par le Fonds international de développement agricole (FIDA), en République démocratique du Congo. La mission comprend les activités communautaires du sous-projet ECORELIM-RDC au Kwango, financées par le Fonds pour l’environnement mondial (volet A), et la finalisation de la sécurisation foncière communautaire, principalement au Kwilu et au Kongo Cen",
@@ -99,7 +151,7 @@
    "org": "Société de Développement International",
    "location": "Democratic Republic of the Congo",
    "url": "https://reliefweb.int/job/4242873/expert-en-suivi-evaluation",
-   "source": "ReliefWeb · Gestion de l'information",
+   "source": "ReliefWeb · RDC",
    "posted": "2026-12-15",
    "deadline": "2026-12-28",
    "desc": "Country: Democratic Republic of the Congo Organization: Société de Développement International Closing date: 28 Dec 2026 Contexte Le groupement SDI – GRADEL ONG – Inter Actions – CRAS Asbl prépare une offre pour accompagner le projet AVENIR, financé par le Fonds international de développement agricole (FIDA), en République démocratique du Congo. La mission comprend les activités communautaires du sous-projet ECORELIM-RDC au Kwango, financées par le Fonds pour l’environnement mondial (volet A), et la finalisation de la sécurisation foncière communautaire, principalement au Kwilu et au Kongo Cen",
@@ -1539,6 +1591,19 @@
    "posted": "",
    "deadline": "2026-12-27",
    "desc": "Level : CON Job ID : 290536 Job Network : Job Family : IMA Department/Office : United Nations Office on Drugs and Crime Duty Station : VIENNA Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/16/2026 00:00:00 AM (New York time) Deadline : 12/27/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-7",
+   "id": "https://careers.un.org/jobSearchDescription/289847?language=en",
+   "title": "Senior Data Science Assistant",
+   "org": "Department of Operational Support",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/289847?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-14",
+   "desc": "Level : G-7 Job ID : 289847 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Department of Operational Support Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/16/2026 00:00:00 AM (New York time) Deadline : 01/14/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
