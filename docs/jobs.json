@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-16T22:46+00:00",
+ "updated": "2026-12-17T03:21+00:00",
  "jobs": [
+  {
+   "grade": "Senior",
+   "id": "https://reliefweb.int/job/4243130/head-ai-and-technology-hq-based-geneva",
+   "title": "Head of AI and Technology for HQ, based in Geneva",
+   "org": "IMPACT Initiatives",
+   "location": "Switzerland",
+   "url": "https://reliefweb.int/job/4243130/head-ai-and-technology-hq-based-geneva",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-17",
+   "deadline": "2027-01-31",
+   "desc": "Country: Switzerland Organization: IMPACT Initiatives Closing date: 31 Jan 2027 PURPOSE The Head of AI and Technology provides strategic leadership for IMPACT's AI adoption and digital transformation. As a member of the Senior Leadership Team, the Head of AI and Technology leads the AI Implementation Plan and the IT and digital function, and coordinates adoption across HQ and country teams. Few organisations sit as close to the evidence base of humanitarian action. Through REACH and its other initiatives, IMPACT produces the data and analysis that aid actors rely on to decide where assistance ",
+   "priority": 2
+  },
   {
    "grade": "Intern",
    "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Internship---Data-Analyst-Scientist--Food-Security-Assessment-and-Targeting-team-in-Rome--Italy_JR129313-1",
@@ -194,20 +207,6 @@
    "posted": "2026-12-11",
    "deadline": "2027-01-31",
    "desc": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://lnkd.in/eEpMsdAa",
-   "title": "Remote Sensing and GIS Specialist (2600759)",
-   "org": "FAO (Food and Agriculture Organization of the UN)",
-   "location": "Italy - Rome",
-   "url": "https://lnkd.in/eEpMsdAa",
-   "source": "FAO Jobs",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-16",
-   "desc": "",
-   "manual": true,
    "priority": 0
   },
   {
@@ -500,32 +499,6 @@
    "deadline": "2026-12-22",
    "desc": "Country: Tonga Organization: International Organization for Migration Closing date: 22 Dec 2026 Under the overall supervision of the Chief of Mission from the Coordination Office for the South Pacific (COSP) and the direct supervision of the Programme Officer (Migration & Climate Change), and in close coordination with the Programme Support Unit (PSU) based in Suva, Fiji and relevant Units at Headquarters (HQs) and the Regional Office (RO), the Associate Monitoring and Evaluation Officer will be responsible for supporting all aspects of projects/programmes/strategy related to Monitoring and Ev",
    "priority": 0
-  },
-  {
-   "grade": "Associate",
-   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist-Associate_JR129133",
-   "title": "Data Scientist Associate",
-   "org": "WFP",
-   "location": "Cairo, Egypt, Republic of",
-   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist-Associate_JR129133",
-   "source": "WFP",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-16",
-   "desc": "DEADLINE FOR APPLICATIONS 15 December 2026-23:59-GMT+02:00 Eastern European Standard Time (Cairo) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using foo",
-   "priority": 2
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist_JR129129",
-   "title": "Data Scientist",
-   "org": "WFP",
-   "location": "Cairo, Egypt, Republic of",
-   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Cairo-Egypt-Republic-of/Data-Scientist_JR129129",
-   "source": "WFP",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-16",
-   "desc": "DEADLINE FOR APPLICATIONS 15 December 2026-23:59-GMT+02:00 Eastern European Standard Time (Cairo) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using foo",
-   "priority": 2
   },
   {
    "grade": "Not specified",
@@ -985,19 +958,6 @@
   },
   {
    "grade": "Not specified",
-   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Advanced-Analytics-and-Digital-Product-Specialist_JR128634-3",
-   "title": "Advanced Analytics and Digital Product Specialist",
-   "org": "WFP",
-   "location": "Rome, Italy",
-   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Rome-Italy/Advanced-Analytics-and-Digital-Product-Specialist_JR128634-3",
-   "source": "WFP",
-   "posted": "2026-11-24",
-   "deadline": "2026-12-16",
-   "desc": "DEADLINE FOR APPLICATIONS 15 December 2026-23:59-GMT+01:00 Central European Time (Rome) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistan",
-   "priority": 2
-  },
-  {
-   "grade": "Not specified",
    "id": "https://reliefweb.int/job/4239115/compliance-and-data-security-analyst",
    "title": "Compliance and data security analyst",
    "org": "Laterite",
@@ -1101,19 +1061,6 @@
    "priority": 0
   },
   {
-   "grade": "P-3",
-   "id": "https://careers.un.org/jobSearchDescription/288191?language=en",
-   "title": "INFORMATION MANAGEMENT OFFICER",
-   "org": "Office of the High Commissioner for Human Rights",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/288191?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-16",
-   "desc": "Level : P-3 Job ID : 288191 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : Office of the High Commissioner for Human Rights Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings - Fixed Term Limited Posted Date : 11/16/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "I-1",
    "id": "https://careers.un.org/jobSearchDescription/279794?language=en",
    "title": "Interns - Innovation & Analytics Hub",
@@ -1176,19 +1123,6 @@
    "posted": "",
    "deadline": "2026-12-18",
    "desc": "Level : I-1 Job ID : 289074 Job Network : Job Family : Department/Office : United Nations Office for Disaster Risk Reduction Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/02/2026 00:00:00 AM (New York time) Deadline : 12/18/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "I-1",
-   "id": "https://careers.un.org/jobSearchDescription/289194?language=en",
-   "title": "UNEP Finance Initiative (UNEP FI) Data & Digital Internship",
-   "org": "United Nations Environment Programme",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/289194?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-16",
-   "desc": "Level : I-1 Job ID : 289194 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/02/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1296,19 +1230,6 @@
    "priority": 1
   },
   {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289680?language=en",
-   "title": "Specialist of the Geographic Information Systems for the Caribbean Biological Corridor",
-   "org": "United Nations Environment Programme",
-   "location": "PANAMA CITY",
-   "url": "https://careers.un.org/jobSearchDescription/289680?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-16",
-   "desc": "Level : CON Job ID : 289680 Job Network : Job Family : Information Management Systems and Technology Department/Office : United Nations Environment Programme Duty Station : PANAMA CITY Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/07/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
    "grade": "P-3",
    "id": "https://careers.un.org/jobSearchDescription/289755?language=en",
    "title": "Data Analyst",
@@ -1400,19 +1321,6 @@
    "priority": 2
   },
   {
-   "grade": "I-1",
-   "id": "https://careers.un.org/jobSearchDescription/289733?language=en",
-   "title": "ICT support in IT Network maintenance and upgrade works",
-   "org": "Economic Commission for Africa",
-   "location": "ADDIS ABABA",
-   "url": "https://careers.un.org/jobSearchDescription/289733?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-16",
-   "desc": "Level : I-1 Job ID : 289733 Job Network : Job Family : Information Management Systems and Technology Department/Office : Economic Commission for Africa Duty Station : ADDIS ABABA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
-   "priority": 1
-  },
-  {
    "grade": "CON",
    "id": "https://careers.un.org/jobSearchDescription/290013?language=en",
    "title": "Geospatial Data Analysis Assistant",
@@ -1449,19 +1357,6 @@
    "posted": "",
    "deadline": "2027-01-23",
    "desc": "Level : P-2 Job ID : 289687 Job Network : Economic, Social and Development Job Family : Statistics Department/Office : International Civil Service Commission Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 01/23/2027 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289487?language=en",
-   "title": "Consultant for a Training Workshop on Artificial Intelligence Applications and Governance in Moroccan Public Administration",
-   "org": "Economic and Social Commission for Western Asia",
-   "location": "BEIRUT",
-   "url": "https://careers.un.org/jobSearchDescription/289487?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-16",
-   "desc": "Level : CON Job ID : 289487 Job Network : Job Family : Public Administration Department/Office : Economic and Social Commission for Western Asia Duty Station : BEIRUT Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/01/2026 00:00:00 AM (New York time) Deadline : 12/16/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
