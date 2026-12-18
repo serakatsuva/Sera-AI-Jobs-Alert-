@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:25+00:00",
+ "updated": "2026-12-18T01:35+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/papua-new-guinea/papua-new-guinea-launches-us334-million-joint-sector-drought-response-plan-el-nino-pushes-2-million-urgent-need",
@@ -230,6 +230,20 @@
    "topics": [
     "ai",
     "data"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-assistant-secretary-general-security-council-middle-east-delivered-17-december-2026",
+   "title": "oPt: Remarks by the Assistant Secretary-General at the Security Council on the Middle East [as delivered] (17 December 2026)",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-assistant-secretary-general-security-council-middle-east-delivered-17-december-2026",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-17",
+   "summary": "Country: occupied Palestinian territory Source: UN Department of Political and Peacebuilding Affairs New York, UN Khaled Khiari, Assistant Secretary-General for the Middle East, Europe, the Americas, Asia and the…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {
@@ -1064,276 +1078,6 @@
    "topics": [
     "ai",
     "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-   "title": "World: WMO: Recent water trends have serious future implications",
-   "url": "https://reliefweb.int/report/world/wmo-recent-water-trends-have-serious-future-implications",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-10",
-   "summary": "Countries: World, Afghanistan, Algeria, Angola, Argentina, Australia, Austria, Bangladesh, Belgium, Bonaire, Saint Eustatius and Saba (The Netherlands), Brazil, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon,…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
-   "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
-   "source": "Microsoft Power BI blog",
-   "date": "2026-12-10",
-   "summary": "In August, we introduced  VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop.  Now, we’re…",
-   "tags": [
-    "data"
-   ],
-   "topics": [
-    "data"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "title": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "source": "Google AI blog",
-   "date": "2026-12-10",
-   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "title": "Playground is expanding to more countries and languages around the world.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "source": "Google AI blog",
-   "date": "2026-12-10",
-   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "title": "Search Live adds new visual responses for your voice conversations.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "source": "Google AI blog",
-   "date": "2026-12-10",
-   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "title": "Our work with the Farm Bureau to support U.S. farmers",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "source": "Google AI blog",
-   "date": "2026-12-10",
-   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "career"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/wmo-highlights-sand-and-dust-storm-hotspots-impacts-and-research",
-   "title": "World: WMO highlights sand and dust storm hotspots, impacts and research",
-   "url": "https://reliefweb.int/report/world/wmo-highlights-sand-and-dust-storm-hotspots-impacts-and-research",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-10",
-   "summary": "Country: World Source: World Meteorological Organization Geneva, Switzerland (WMO) – Some parts of the world, including China and the US-Mexican border, experienced record- breaking sand and dust storms in 2025,…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/namibia/namibia-integration-helps-protect-over-500000-children-measles-rubella-and-polio-gpei",
-   "title": "Namibia: integration helps protect over 500,000 children from measles, rubella and polio | GPEI",
-   "url": "https://reliefweb.int/report/namibia/namibia-integration-helps-protect-over-500000-children-measles-rubella-and-polio-gpei",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-10",
-   "summary": "Country: Namibia Source: Global Polio Eradication Initiative Windhoek, Namibia, 9 November 2026 – The Government of Namibia, through the Ministry of Health and Social Services (MoHSS), launched an integrated…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/global-disaster-management-annual-overview-2026",
-   "title": "World: Global Disaster Management Annual Overview 2026",
-   "url": "https://reliefweb.int/report/world/global-disaster-management-annual-overview-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-10",
-   "summary": "Country: World Source: World Vision Please refer to the attached file. “If I returned to school, I would be happy”: World Vision warns children cannot afford a humanitarian system that simply tries to do more with less…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/cuba/cuba-project-highlights-multihazard-anticipatory-action-plan-protect-food-security-osrocub037ire",
-   "title": "Cuba: Project highlights - Multihazard Anticipatory Action Plan to protect food security (OSRO/CUB/037/IRE)",
-   "url": "https://reliefweb.int/report/cuba/cuba-project-highlights-multihazard-anticipatory-action-plan-protect-food-security-osrocub037ire",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-10",
-   "summary": "Country: Cuba Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Objective To protect food security among the most vulnerable people in Cuba against the risks posed by…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/colombia/la-fundacion-rockefeller-y-el-programa-mundial-de-alimentos-impulsan-el-dialogo-sobre-alimentacion-escolar-como-motor-de-desarrollo-rural-en-colombia",
-   "title": "La Fundación Rockefeller y el Programa Mundial de Alimentos impulsan el diálogo sobre alimentación escolar como motor de desarrollo rural en Colombia",
-   "url": "https://reliefweb.int/report/colombia/la-fundacion-rockefeller-y-el-programa-mundial-de-alimentos-impulsan-el-dialogo-sobre-alimentacion-escolar-como-motor-de-desarrollo-rural-en-colombia",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-10",
-   "summary": "Country: Colombia Sources: The Rockefeller Foundation, World Food Programme Bogotá, Colombia — La Fundación Rockefeller (The Rockefeller Foundation) y el Programa Mundial de Alimentos lideraron en Bogotá el encuentro de…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina",
-   "title": "Accountability to Affected People Guide for Partners and Affected People in Collective Sites 2026 Ukraine / Рекомендації з інформування та підзвітності в місцях тимчасового прожива",
-   "url": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-10",
-   "summary": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files. Рекомендації з підзвітності постраждалим людям у місцях тимчасового проживання (МТП) розроблені Робочою групою з…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/evaluation-unhcrs-policy-cash-based-interventions-2022-2026-main-report-november-2026-commissioned-gppi-evo202616",
-   "title": "World: Evaluation of UNHCR’s Policy on Cash-Based Interventions (2022-2026) - Main Report | November 2026, Commissioned to GPPI (EvO/2026/16)",
-   "url": "https://reliefweb.int/report/world/evaluation-unhcrs-policy-cash-based-interventions-2022-2026-main-report-november-2026-commissioned-gppi-evo202616",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-10",
-   "summary": "Countries: World, Afghanistan, Armenia, Brazil, Egypt, Sudan, Uganda, Ukraine Sources: Global Public Policy Institute, UN High Commissioner for Refugees Please refer to the attached files. Why Not Cash? - Lessons from…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/zimbabwe/zimbabwe-key-message-update-household-food-stocks-support-food-access-erratic-start-season-delays-planting-november-2026-may-2027",
-   "title": "Zimbabwe - Key Message Update: Household food stocks support food access as erratic start to season delays planting, November 2026 - May 2027",
-   "url": "https://reliefweb.int/report/zimbabwe/zimbabwe-key-message-update-household-food-stocks-support-food-access-erratic-start-season-delays-planting-november-2026-may-2027",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-10",
-   "summary": "Country: Zimbabwe Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Crisis (IPC Phase 3) outcomes are likely ongoing across fewer areas than previously anticipated, concentrated…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/united-republic-tanzania/tanzania-mbeya-floods-and-landslides-dref-final-report-mdrtz044",
-   "title": "Tanzania: Mbeya Floods and landslides - DREF Final Report (MDRTZ044)",
-   "url": "https://reliefweb.int/report/united-republic-tanzania/tanzania-mbeya-floods-and-landslides-dref-final-report-mdrtz044",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-10",
-   "summary": "Country: United Republic of Tanzania Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date of event 25-03-2026 What happened, where and…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/rebuilding-childhood-gaza-bare-survival-fair-future-0",
-   "title": "oPt: Rebuilding childhood in Gaza: From bare survival to a fair future",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/rebuilding-childhood-gaza-bare-survival-fair-future-0",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-10",
-   "summary": "Country: occupied Palestinian territory Source: Islamic Relief Please refer to the attached file. Childhood in Gaza is being erased, warns new Islamic Relief report as 350+ children killed since ceasefire New research…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/scanning-future-global-trends-potential-impacts-food-safety-foresight-analysis",
-   "title": "World: Scanning the future: global trends with potential impacts on food safety - A foresight analysis",
-   "url": "https://reliefweb.int/report/world/scanning-future-global-trends-potential-impacts-food-safety-foresight-analysis",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-10",
-   "summary": "Country: World Source: Food and Agriculture Organization of the United Nations Rome – Unsafe food affects millions of people worldwide, causing illnesses and deaths that are often preventable. But while addressing…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/rwanda/unhcr-rwanda-population-dashboard-overview-refugees-and-asylum-seekers-rwanda-30-november-2026",
-   "title": "UNHCR Rwanda: Population Dashboard - Overview of Refugees and Asylum-seekers in Rwanda as of 30 November 2026",
-   "url": "https://reliefweb.int/report/rwanda/unhcr-rwanda-population-dashboard-overview-refugees-and-asylum-seekers-rwanda-30-november-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-10",
-   "summary": "Countries: Rwanda, Afghanistan, Burundi, Democratic Republic of the Congo, Eritrea, South Sudan, Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina-enuk",
-   "title": "Accountability to Affected People Guide for Partners and Affected People in Collective Sites 2026 Ukraine / Рекомендації з інформування та підзвітності в місцях тимчасового прожива",
-   "url": "https://reliefweb.int/report/ukraine/accountability-affected-people-guide-partners-and-affected-people-collective-sites-2026-ukraine-rekomendacii-z-informuvannya-ta-pidzvitnosti-v-miscyakh-timchasovogo-prozhivannya-2026-ukraina-enuk",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-10",
-   "summary": "Country: Ukraine Source: UN High Commissioner for Refugees Please refer to the attached files. Рекомендації з підзвітності постраждалим людям у місцях тимчасового проживання (МТП) розроблені Робочою групою з…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
    ]
   }
  ]
