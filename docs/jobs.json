@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:35+00:00",
+ "updated": "2026-12-18T08:30+00:00",
  "jobs": [
   {
    "grade": "Senior",
@@ -34,7 +34,7 @@
    "org": "World Vision",
    "location": "Syrian Arab Republic",
    "url": "https://reliefweb.int/job/4243202/reporting-officer-damascus",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-17",
    "deadline": "2026-12-27",
    "desc": "Country: Syrian Arab Republic Organization: World Vision Closing date: 27 Dec 2026 About World Vision For more than 75 years, World Vision has been committed to making a positive and lasting difference in the world. We have become a global leader in improving and transforming the lives of children, their families, and their communities. We help children, families, and communities overcome poverty and injustice, irrespective of religion, race, ethnicity, or gender. Every child deserves a life rich in meaning and purpose. We work with the most vulnerable children in the world so they can experie",
@@ -1656,6 +1656,19 @@
    "posted": "",
    "deadline": "2026-12-27",
    "desc": "Level : CON Job ID : 290532 Job Network : Job Family : Information Management Systems and Technology Department/Office : United Nations Office on Drugs and Crime Duty Station : VIENNA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/27/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "I-1",
+   "id": "https://careers.un.org/jobSearchDescription/290659?language=en",
+   "title": "Data, Monitoring and Reporting Intern",
+   "org": "Resident Coordinator System",
+   "location": "BEIJING",
+   "url": "https://careers.un.org/jobSearchDescription/290659?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-31",
+   "desc": "Level : I-1 Job ID : 290659 Job Network : Job Family : Economic Affairs Department/Office : Resident Coordinator System Duty Station : BEIJING Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/31/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
