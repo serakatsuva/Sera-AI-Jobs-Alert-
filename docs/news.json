@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:51+00:00",
+ "updated": "2026-12-18T20:41+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/burundi/humanitarian-action-children-2027-protecting-children-amid-overlapping-crises-great-lakes",
@@ -58,6 +58,232 @@
     "ai",
     "career",
     "data",
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-monthly-displacement-report-eastern-drc-november-2026",
+   "title": "DR Congo: Crisis Analysis Team - Monthly Displacement Report - Eastern DRC | November 2026",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-monthly-displacement-report-eastern-drc-november-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-18",
+   "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Key trend highlights for November : Armed conflict and the deteriorating security situation remain the main drivers of…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
+   "title": "DR Congo: Crisis Analysis Team - Rapport mensuel sur les déplacements – Est de la RDC | Novembre 2026",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-18",
+   "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Points saillants des tendances pour le mois de novembre Les conflits armés et la dégradation de la situation sécuritaire…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI blog",
+   "date": "2026-12-18",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-refugee-led-and-civil-society-organizations-maban-october-2026",
+   "title": "South Sudan: 3Ws Mapping - Refugee-Led and Civil Society Organizations in Maban - October 2026",
+   "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-refugee-led-and-civil-society-organizations-maban-october-2026",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-humanitarian-presence-maban-september-2026",
+   "title": "South Sudan - 3Ws Mapping - Humanitarian Presence in Maban - September 2026",
+   "url": "https://reliefweb.int/report/south-sudan/south-sudan-3ws-mapping-humanitarian-presence-maban-september-2026",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: South Sudan Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/india/high-resolution-panel-regression-framework-estimating-drought-related-economic-losses-evidence-maharashtra-india",
+   "title": "High-Resolution Panel Regression Framework for Estimating Drought-Related Economic Losses: Evidence from Maharashtra, India",
+   "url": "https://reliefweb.int/report/india/high-resolution-panel-regression-framework-estimating-drought-related-economic-losses-evidence-maharashtra-india",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: India Sources: CGIAR, International Water Management Institute Please refer to the attached file. Citation Rajkhowa, Pallavi, and Giriraj Amarnath. 2026. High-Resolution Panel Regression Framework for…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/les-migrants-restent-bien-plus-pres-de-chez-eux-quon-ne-le-pense-travers-le-monde-affirme-la-directrice-generale-de-loim",
+   "title": "World: Les migrants restent bien plus près de chez eux qu’on ne le pense à travers le monde, affirme la Directrice générale de l’OIM",
+   "url": "https://reliefweb.int/report/world/les-migrants-restent-bien-plus-pres-de-chez-eux-quon-ne-le-pense-travers-le-monde-affirme-la-directrice-generale-de-loim",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: World Source: International Organization for Migration Genève, le 18 décembre 2026 – Près de la moitié des migrants internationaux dans le monde vivent dans leur région d’origine, alors que le discours public…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/migration-closer-home-world-thinks-iom-chief-says",
+   "title": "Migration Is Closer to Home Than World Thinks, IOM Chief Says",
+   "url": "https://reliefweb.int/report/world/migration-closer-home-world-thinks-iom-chief-says",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: World Source: International Organization for Migration Geneva, 18 December 2026 – Nearly half of the world’s international migrants live within their region of origin, yet public discourse on migration…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/los-migrantes-permanecen-mas-cerca-de-sus-hogares-de-lo-que-se-cree-en-todo-el-mundo-senala-la-directora-general-de-la-oim",
+   "title": "World: Los migrantes permanecen más cerca de sus hogares de lo que se cree en todo el mundo, señala la Directora General de la OIM",
+   "url": "https://reliefweb.int/report/world/los-migrantes-permanecen-mas-cerca-de-sus-hogares-de-lo-que-se-cree-en-todo-el-mundo-senala-la-directora-general-de-la-oim",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: World Source: International Organization for Migration Ginebra, 18 de diciembre de 2026 – Cerca de la mitad de los migrantes internacionales de todo el mundo viven en su región de origen. Aun así, el discurso…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/understanding-intraregional-migration-mapping-routes-and-mobility-within-regions",
+   "title": "World: Understanding Intraregional Migration: Mapping Routes and Mobility Within Regions",
+   "url": "https://reliefweb.int/report/world/understanding-intraregional-migration-mapping-routes-and-mobility-within-regions",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: World Source: International Organization for Migration Please refer to the attached file. Understanding Intraregional Migration: Mapping Routes and Mobility Within Regions examines key intraregional migration…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/haiti/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince",
+   "title": "Haiti: 30,000 flee homes in 2 days as violence spreads beyond Port-au-Prince",
+   "url": "https://reliefweb.int/report/haiti/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-18",
+   "summary": "Country: Haiti Source: International Rescue Committee Port-au-Prince, Haiti, December 18, 2026 — More than 30,000 people have fled their homes in Carrefour, a gang-controlled neighborhood south of Port-au-Prince, a…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
+   "title": "World: Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026",
+   "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-18",
+   "summary": "Countries: World, Democratic Republic of the Congo, Mali, Mexico, South Sudan, Ukraine, Yemen Source: Insecurity Insight Please refer to the attached file. New UNSC Resolution Renews Focus On Protecting Health Care in…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/unfpa-framework-adolescent-girls-programming-palestine",
+   "title": "oPt: A UNFPA Framework for Adolescent Girls’ Programming in Palestine",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/unfpa-framework-adolescent-girls-programming-palestine",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-18",
+   "summary": "Country: occupied Palestinian territory Source: United Nations Population Fund Please refer to the attached file. A UNFPA Framework for Adolescent Girls’ Programming in Palestine provides practical guidance and standard…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/lebanon/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement",
+   "title": "Lebanon: What brings people back? Reflections on trust and humanitarian action | The Chronicles of Displacement",
+   "url": "https://reliefweb.int/report/lebanon/what-brings-people-back-reflections-trust-and-humanitarian-action-chronicles-displacement",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-18",
+   "summary": "Country: Lebanon Source: ODI - Humanitarian Practice Network By Roy Gebrayel Accountability in humanitarian action is a curious concept. It is everywhere in some circles, barely mentioned in others, and almost…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/lebanon/gender-and-power-time-crisis-analysis-liberate-oxfam-lebanon",
+   "title": "Gender and Power in a Time of Crisis - An Analysis for LIBERATE OXFAM Lebanon",
+   "url": "https://reliefweb.int/report/lebanon/gender-and-power-time-crisis-analysis-liberate-oxfam-lebanon",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-18",
+   "summary": "Country: Lebanon Source: Oxfam Please refer to the attached file. Lebanon enters Oxfam’s LIBERATE programme after years of overlapping crises. Since 2019, economic and financial collapse, the COVID-19 pandemic, the…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/digital-organizations-technologies-and-strategies-dots-research-report-safeguarding-humanitarian-health-operations-against-ai-augmented-attacks-december-2026",
+   "title": "World: Digital Organizations, Technologies and Strategies (DOTS) Research Report - Safeguarding humanitarian health operations against AI-augmented attacks (December 2026)",
+   "url": "https://reliefweb.int/report/world/digital-organizations-technologies-and-strategies-dots-research-report-safeguarding-humanitarian-health-operations-against-ai-augmented-attacks-december-2026",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-18",
+   "summary": "Countries: World, Kenya, South Africa, Ukraine Source: University College London Please refer to the attached file. DOTS Research Report Issue no. 3 examines how attackers have turned artificial intelligence against the…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
     "ict"
    ]
   },

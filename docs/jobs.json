@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18T15:51+00:00",
+ "updated": "2026-12-18T20:41+00:00",
  "jobs": [
+  {
+   "grade": "Assistant",
+   "id": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
+   "title": "Country Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant",
+   "org": "Geneva Call",
+   "location": "Kyiv, Ukraine",
+   "url": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-08",
+   "desc": "Country: Ukraine Organization: Geneva Call Closing date: 8 Jan 2027 Duty Station: Kyiv, Ukraine Contract Type: Full-time (100%) Direct Report: MEAL Coordinator Grade: Assistant Mission Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the protection of civilians. Geneva Call focuses its efforts on banning the use of anti-personnel mines, protecting children fr",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243447/ai-integration-and-strategic-communications-specialist-mimu-myanmar",
+   "title": "AI Integration and Strategic Communications Specialist – MIMU (Myanmar)",
+   "org": "Magenta FZE",
+   "location": "Non précisé",
+   "url": "https://reliefweb.int/job/4243447/ai-integration-and-strategic-communications-specialist-mimu-myanmar",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-18",
+   "deadline": "2026-12-18",
+   "desc": "Organization: Magenta FZE Closing date: 18 Dec 2026 About the role MAGENTA is building a roster of experts for an upcoming tender in Myanmar. We are looking for an experienced Communications Specialist to lead strategic communications, content creation and social media in a humanitarian and development context. Requirements Bachelor's degree or equivalent, ideally in communications, marketing or international development At least 5 years of experience in communications or a related field, ideally in humanitarian or development settings Excellent written and spoken English and Myanmar Proven st",
+   "priority": 1
+  },
   {
    "grade": "Senior",
    "id": "https://reliefweb.int/job/4243130/head-ai-and-technology-hq-based-geneva",
@@ -203,7 +229,7 @@
    "org": "Acción contra el Hambre España",
    "location": "AAH Office, Dapa, Siargao Island, Surigao del Norte, with fieldwork in designated project implementation areas., Philipp",
    "url": "https://reliefweb.int/job/4242754/consultant-meal-assistant-siargao-filipino-nationals-only",
-   "source": "ReliefWeb · Statistics & Reporting",
+   "source": "ReliefWeb · ICT & IT",
    "posted": "2026-12-15",
    "deadline": "2027-01-14",
    "desc": "Country: Philippines Organization: Acción contra el Hambre España Closing date: 14 Jan 2027 Duration : 2 months Start date : ASAP You'll contribute to ending world hunger by ... Support the effective implementation of the project's Monitoring, Evaluation, Accountability, and Learning system to ensure accurate monitoring, reporting, accountability, and documentation of project results. Key activities in your role will include Duration of Engagement: Two Months (January to February 2027) Duty Station: AAH Office, Dapa, Siargao Island, Surigao del Norte, with fieldwork in designated project imple",
@@ -1669,6 +1695,71 @@
    "posted": "",
    "deadline": "2026-12-31",
    "desc": "Level : I-1 Job ID : 290659 Job Network : Job Family : Economic Affairs Department/Office : Resident Coordinator System Duty Station : BEIJING Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/31/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/288163?language=en",
+   "title": "INFORMATION SYSTEMS OFFICER",
+   "org": "United Nations Conference on Trade and Development",
+   "location": "KINSHASA",
+   "url": "https://careers.un.org/jobSearchDescription/288163?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-16",
+   "desc": "Level : P-3 Job ID : 288163 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Conference on Trade and Development Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/18/2026 00:00:00 AM (New York time) Deadline : 01/16/2027 23:59:59 PM (New York time)",
+   "priority": 1
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290469?language=en",
+   "title": "Senior knowledge management, AI & digital systems coordinator",
+   "org": "United Nations Environment Programme",
+   "location": "GENEVA",
+   "url": "https://careers.un.org/jobSearchDescription/290469?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-31",
+   "desc": "Level : CON Job ID : 290469 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/31/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "NO-A",
+   "id": "https://careers.un.org/jobSearchDescription/290770?language=en",
+   "title": "ASSISTANT DATA ANALYST (MONITORING INFORMATION SYSTEMS) TJO",
+   "org": "Office of the High Commissioner for Human Rights",
+   "location": "BOGOTA",
+   "url": "https://careers.un.org/jobSearchDescription/290770?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-31",
+   "desc": "Level : NO-A Job ID : 290770 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Office of the High Commissioner for Human Rights Duty Station : BOGOTA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/18/2026 00:00:00 AM (New York time) Deadline : 12/31/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290693?language=en",
+   "title": "Senior Consultant on Geospatial Data for the Maldives Catastrophe Risk Model",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "location": "BANGKOK",
+   "url": "https://careers.un.org/jobSearchDescription/290693?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-28",
+   "desc": "Level : CON Job ID : 290693 Job Network : Job Family : Economic Affairs Department/Office : United Nations Office for Disaster Risk Reduction Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/18/2026 00:00:00 AM (New York time) Deadline : 12/28/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/290716?language=en",
+   "title": "INFORMATION SYSTEMS OFFICER (Temporary Job Opening)",
+   "org": "ASYCUDA Lusaka ZM",
+   "location": "LUSAKA",
+   "url": "https://careers.un.org/jobSearchDescription/290716?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-24",
+   "desc": "Level : P-3 Job ID : 290716 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : ASYCUDA Lusaka ZM Duty Station : LUSAKA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/18/2026 00:00:00 AM (New York time) Deadline : 12/24/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
