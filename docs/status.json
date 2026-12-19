@@ -33,8 +33,8 @@
  "telegram": [],
  "bot": "SeraIAJobsAlertIMs_bot",
  "updates": 0,
- "news_new": 16,
- "news_sent": 44,
+ "news_new": 0,
+ "news_sent": 0,
  "relevant": 76,
  "new": 0,
  "sent": 0,
@@ -45,5 +45,5 @@
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2026-12-19T06:28+00:00"
+ "at": "2026-12-19T13:23+00:00"
 }
