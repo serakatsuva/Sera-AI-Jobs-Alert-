@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:33+00:00",
+ "updated": "2026-12-20T18:35+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -26,6 +26,19 @@
    "deadline": "",
    "desc": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in annual purchase volume, and we help everyone from a solo developer to the…",
    "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243666/icla-digital-transformation-coordinator",
+   "title": "ICLA Digital Transformation Coordinator",
+   "org": "Norwegian Refugee Council",
+   "location": "Hosted in MENA or ESARO regional offices or other NRC Country Office",
+   "url": "https://reliefweb.int/job/4243666/icla-digital-transformation-coordinator",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-20",
+   "deadline": "2027-01-15",
+   "desc": "Organization: Norwegian Refugee Council Closing date: 15 Jan 2027 What we are looking for Are you passionate about technology, digital innovation and creating solutions that make a real difference in people's lives? The Norwegian Refugee Council (NRC) is looking for a dynamic, tech-savvy and solutions-oriented ICLA Digital Transformation Coordinator to help drive the expansion and continuous improvement of digital solutions supporting humanitarian assistance across NRC. We are looking for a proactive, analytical and collaborative professional who can confidently navigate both technical environ",
+   "priority": 2
   },
   {
    "grade": "Assistant",
