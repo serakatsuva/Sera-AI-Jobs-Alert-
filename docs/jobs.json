@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-20T06:35+00:00",
+ "updated": "2026-12-20T13:33+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+   "title": "Principal Software Architect",
+   "org": "Testlio",
+   "location": "EMEA, USA",
+   "url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "deadline": "",
+   "desc": "Location: This is a 100% remote role open to candidates based in the eastern half of the United States, the UK, or the EMEA region. About the job Testlio's fully managed crowdsourced testing platform, powered by our proprietary intelligence technology - LeoCore™, integrates expert, on-demand testers directly into your release process. Ship faster and more…",
+   "priority": 0
+  },
+  {
+   "grade": "Senior",
+   "id": "https://jobicy.com/jobs/170129-director-of-data-science-2",
+   "title": "Director of Data Science",
+   "org": "RevenueCat",
+   "location": "EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/170129-director-of-data-science-2",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "deadline": "",
+   "desc": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in annual purchase volume, and we help everyone from a solo developer to the…",
+   "priority": 0
+  },
   {
    "grade": "Assistant",
    "id": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
@@ -12,6 +38,19 @@
    "posted": "2026-12-18",
    "deadline": "2027-01-08",
    "desc": "Country: Ukraine Organization: Geneva Call Closing date: 8 Jan 2027 Duty Station: Kyiv, Ukraine Contract Type: Full-time (100%) Direct Report: MEAL Coordinator Grade: Assistant Mission Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the protection of civilians. Geneva Call focuses its efforts on banning the use of anti-personnel mines, protecting children fr",
+   "priority": 1
+  },
+  {
+   "grade": "Senior",
+   "id": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "title": "Senior React Full-stack Developer",
+   "org": "Lemon.io",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "source": "Remotive",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "desc": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backg",
    "priority": 1
   },
   {
