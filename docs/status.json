@@ -35,9 +35,9 @@
  "updates": 0,
  "news_new": 0,
  "news_sent": 0,
- "relevant": 80,
- "new": 1,
- "sent": 51,
+ "relevant": 79,
+ "new": 0,
+ "sent": 0,
  "reminders": 0,
  "saved_reminders": 0,
  "digests": 0,
@@ -45,5 +45,5 @@
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2026-12-20T18:35+00:00"
+ "at": "2026-12-20T22:33+00:00"
 }
