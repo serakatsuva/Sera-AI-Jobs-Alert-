@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:14+00:00",
+ "updated": "2026-12-20T06:35+00:00",
  "jobs": [
   {
    "grade": "Assistant",
@@ -1656,6 +1656,19 @@
    "deadline": "2027-02-01",
    "desc": "Level : P-3 Job ID : 290827 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : Independent Institution on Missing Persons in the Syrian Arab Republic (IIMP) Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/19/2026 00:00:00 AM (New York time) Deadline : 02/01/2027 23:59:59 PM (New York time)",
    "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/289797?language=en",
+   "title": "International Consultant – Country Health Financing Analytics",
+   "org": "Economic Commission for Africa",
+   "location": "ADDIS ABABA",
+   "url": "https://careers.un.org/jobSearchDescription/289797?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-26",
+   "desc": "Level : CON Job ID : 289797 Job Network : Job Family : Economic Affairs Department/Office : Economic Commission for Africa Duty Station : ADDIS ABABA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/20/2026 00:00:00 AM (New York time) Deadline : 12/26/2026 23:59:59 PM (New York time)",
+   "priority": 1
   }
  ]
 }
