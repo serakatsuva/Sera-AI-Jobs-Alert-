@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-21T02:20+00:00",
+ "updated": "2026-12-21T10:52+00:00",
  "jobs": [
+  {
+   "grade": "Assistant",
+   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Coxs-Bazaar-Bangladesh-The-Peoples-R/Programme-Assistant--Vulnerability-Analysis-and-Mapping---SC5--Cox-s-Bazar_JR129469",
+   "title": "Programme Assistant (Vulnerability Analysis and Mapping), SC5, Cox's Bazar",
+   "org": "WFP",
+   "location": "Cox's Bazaar, Bangladesh, The People's R",
+   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Coxs-Bazaar-Bangladesh-The-Peoples-R/Programme-Assistant--Vulnerability-Analysis-and-Mapping---SC5--Cox-s-Bazar_JR129469",
+   "source": "WFP",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "desc": "DEADLINE FOR APPLICATIONS 3 January 2027-23:59-GMT+06:00 Bangladesh Standard Time (Dhaka) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assist",
+   "priority": 2
+  },
   {
    "grade": "Not specified",
    "id": "https://jobicy.com/jobs/170135-principal-software-architect-3",
@@ -47,7 +60,7 @@
    "org": "Geneva Call",
    "location": "Kyiv, Ukraine",
    "url": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-18",
    "deadline": "2027-01-08",
    "desc": "Country: Ukraine Organization: Geneva Call Closing date: 8 Jan 2027 Duty Station: Kyiv, Ukraine Contract Type: Full-time (100%) Direct Report: MEAL Coordinator Grade: Assistant Mission Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the protection of civilians. Geneva Call focuses its efforts on banning the use of anti-personnel mines, protecting children fr",
@@ -1603,6 +1616,32 @@
    "deadline": "2026-12-26",
    "desc": "Level : CON Job ID : 289797 Job Network : Job Family : Economic Affairs Department/Office : Economic Commission for Africa Duty Station : ADDIS ABABA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/20/2026 00:00:00 AM (New York time) Deadline : 12/26/2026 23:59:59 PM (New York time)",
    "priority": 1
+  },
+  {
+   "grade": "I-1",
+   "id": "https://careers.un.org/jobSearchDescription/290334?language=en",
+   "title": "Geographic Information Systems Intern",
+   "org": "Department of Safety and Security",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/290334?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-15",
+   "desc": "Level : I-1 Job ID : 290334 Job Network : Job Family : Department/Office : Department of Safety and Security Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/15/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "I-1",
+   "id": "https://careers.un.org/jobSearchDescription/290325?language=en",
+   "title": "Information Management Intern",
+   "org": "Department of Safety and Security",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/290325?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-14",
+   "desc": "Level : I-1 Job ID : 290325 Job Network : Job Family : Information Management Systems and Technology Department/Office : Department of Safety and Security Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/14/2027 23:59:59 PM (New York time)",
+   "priority": 0
   }
  ]
 }
