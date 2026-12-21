@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-20T22:33+00:00",
+ "updated": "2026-12-21T02:20+00:00",
  "articles": [
+  {
+   "id": "https://reliefweb.int/report/benin/benin-key-message-update-harvests-improve-market-supply-insecurity-north-high-fuel-costs-limit-food-access-november-2026-may-2027",
+   "title": "Benin: Key Message Update - Harvests improve market supply; insecurity in north, high fuel costs limit food access (November 2026 - May 2027)",
+   "url": "https://reliefweb.int/report/benin/benin-key-message-update-harvests-improve-market-supply-insecurity-north-high-fuel-costs-limit-food-access-november-2026-may-2027",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-20",
+   "summary": "Country: Benin Source: Famine Early Warning System Network Please refer to the attached file. Key Messages Stressed (IPC Phase 2) outcomes are expected to persist in conflict-affected areas of the north through May…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/germany/disease-outbreak-news-mpox-clade-ia-germany-18-december-2026",
+   "title": "Disease Outbreak News: Mpox clade Ia, Germany (18 December 2026)",
+   "url": "https://reliefweb.int/report/germany/disease-outbreak-news-mpox-clade-ia-germany-18-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-19",
+   "summary": "Countries: Germany, World Source: World Health Organization Situation at a glance On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/burkina-faso/disease-outbreak-news-yellow-fever-who-african-region-18-december-2026",
+   "title": "Burkina Faso: Disease Outbreak News: Yellow fever - WHO African Region (18 December 2026)",
+   "url": "https://reliefweb.int/report/burkina-faso/disease-outbreak-news-yellow-fever-who-african-region-18-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-19",
+   "summary": "Countries: Burkina Faso, Cameroon, Central African Republic, Côte d'Ivoire, Ghana, Guinea, Liberia, Nigeria, South Sudan, Togo Source: World Health Organization Situation at a glance Yellow fever transmission continues…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/disease-outbreak-news-ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-18-december-2026",
+   "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (18 December 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/disease-outbreak-news-ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-18-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-19",
+   "summary": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Situation at a glance Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/burundi/humanitarian-action-children-2027-protecting-children-amid-overlapping-crises-great-lakes",
    "title": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
@@ -285,6 +341,20 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/iraq/iraq-strengthens-coordination-and-financing-partnerships-early-warnings-all",
+   "title": "Iraq strengthens coordination and financing partnerships for Early Warnings for All",
+   "url": "https://reliefweb.int/report/iraq/iraq-strengthens-coordination-and-financing-partnerships-early-warnings-all",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-18",
+   "summary": "Country: Iraq Source: UN Office for Disaster Risk Reduction Iraq faces interconnected climate, environmental, and disaster risks, including drought, floods, extreme heat, dust storms, and water stress, with compounding…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
    ]
   },
   {
