@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:51+00:00",
+ "updated": "2026-12-21T20:21+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/somalia/somalia-explosive-ordnance-risk-briefing-december-2026",
@@ -85,6 +85,36 @@
    ],
    "topics": [
     "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
+   "title": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
+   "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-21",
+   "summary": "Country: World Source: International Committee of the Red Cross The International Committee of the Red Cross (ICRC) and Africa Centres for Disease Control and Prevention (Africa CDC) held a joint event in Addis Ababa,…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
+   "title": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
+   "url": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-21",
+   "summary": "Country: World Source: International Committee of the Red Cross Why preparedness in peacetime matters More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "ict"
    ]
   },
   {

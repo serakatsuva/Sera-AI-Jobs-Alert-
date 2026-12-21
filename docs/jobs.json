@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:52+00:00",
+ "updated": "2026-12-21T20:21+00:00",
  "jobs": [
   {
    "grade": "Assistant",
@@ -13,6 +13,19 @@
    "deadline": "2027-01-04",
    "desc": "DEADLINE FOR APPLICATIONS 3 January 2027-23:59-GMT+06:00 Bangladesh Standard Time (Dhaka) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assist",
    "priority": 2
+  },
+  {
+   "grade": "Assistant",
+   "id": "https://reliefweb.int/job/4243821/meal-assistant-monitoring-evaluation-accountability-and-learning",
+   "title": "MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning)",
+   "org": "Save the Children",
+   "location": "Thailand",
+   "url": "https://reliefweb.int/job/4243821/meal-assistant-monitoring-evaluation-accountability-and-learning",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "desc": "Country: Thailand Organization: Save the Children Closing date: 4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) Contract Type: National TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact) LOCATION: Bangkok CONTRACT LENGTH: 1 Year ROLE PURPOSE: The Youth Employability Project Assistant will provide essential support to the Youth Employability Project Officer and Bangkok Program Coordinator in the implementation, coordination, and monitoring of youth employability initiatives. The role includes coordinating with the ME",
+   "priority": 0
   },
   {
    "grade": "Not specified",
@@ -47,7 +60,7 @@
    "org": "Norwegian Refugee Council",
    "location": "Hosted in MENA or ESARO regional offices or other NRC Country Office",
    "url": "https://reliefweb.int/job/4243666/icla-digital-transformation-coordinator",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · ICT & IT",
    "posted": "2026-12-20",
    "deadline": "2027-01-15",
    "desc": "Organization: Norwegian Refugee Council Closing date: 15 Jan 2027 What we are looking for Are you passionate about technology, digital innovation and creating solutions that make a real difference in people's lives? The Norwegian Refugee Council (NRC) is looking for a dynamic, tech-savvy and solutions-oriented ICLA Digital Transformation Coordinator to help drive the expansion and continuous improvement of digital solutions supporting humanitarian assistance across NRC. We are looking for a proactive, analytical and collaborative professional who can confidently navigate both technical environ",
@@ -1641,6 +1654,45 @@
    "posted": "",
    "deadline": "2027-01-14",
    "desc": "Level : I-1 Job ID : 290325 Job Network : Job Family : Information Management Systems and Technology Department/Office : Department of Safety and Security Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/14/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/288140?language=en",
+   "title": "INFORMATION SYSTEMS OFFICER",
+   "org": "United Nations Conference on Trade and Development",
+   "location": "BAGHDAD",
+   "url": "https://careers.un.org/jobSearchDescription/288140?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-19",
+   "desc": "Level : P-3 Job ID : 288140 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Conference on Trade and Development Duty Station : BAGHDAD Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/19/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "I-1",
+   "id": "https://careers.un.org/jobSearchDescription/289970?language=en",
+   "title": "Intern - UN 2.0 skillsets (Data, Digital, Strategic Foresight, Innovation & Behavioural Science) for Strategic Planning, Analytics/AI and Communications",
+   "org": "Resident Coordinator System",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/289970?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-19",
+   "desc": "Level : I-1 Job ID : 289970 Job Network : Job Family : Department/Office : Resident Coordinator System Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/19/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290917?language=en",
+   "title": "Total Portfolio Approach Data Consultant",
+   "org": "United Nations Joint Staff Pension Fund – Office of Investment Management",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/290917?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-07",
+   "desc": "Level : CON Job ID : 290917 Job Network : Job Family : Department/Office : United Nations Joint Staff Pension Fund – Office of Investment Management Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/07/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
