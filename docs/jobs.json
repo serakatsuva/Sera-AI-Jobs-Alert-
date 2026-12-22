@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:28+00:00",
+ "updated": "2026-12-22T18:05+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -12,6 +12,19 @@
    "posted": "2026-12-22",
    "deadline": "2026-12-28",
    "desc": "Country: Cameroon Organization: International Organization for Migration Closing date: 28 Dec 2026 Under the overall supervision of the Chief of Mission (CoM) or Head of Office (HoO) and direct supervision of the Resources Management Officer (RMO), and in close collaboration with the Regional Information and Communications Technology Officer in the Regional Office and the Department of Information and Communications Technology at Headquarters (HQ), the ICT Officer will supervise and coordinate the Information Technology and Communications (ICT) operations in the Country Office (CO). Responsibi",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244098/ict-officer-solution-design",
+   "title": "ICT Officer (Solution Design)",
+   "org": "UNOPS",
+   "location": "Austria",
+   "url": "https://reliefweb.int/job/4244098/ict-officer-solution-design",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-22",
+   "deadline": "2026-12-28",
+   "desc": "Country: Austria Organization: UNOPS Closing date: 28 Dec 2026 UNOPS Development and Special Initiatives team works with UN partners and Member States. This portfolio offers support for various initiatives and priorities of the UN Secretary-General in pursuit of the 2030 Agenda and the Sustainable Development Goals. Additionally, it helps the UN Secretariat in implementing global programs in areas such as political affairs, climate, counterterrorism and peacebuilding, among others. UNOPS has signed an agreement with the United Nations Office of Counter Terrorism (UNOCT) to implement the projec",
    "priority": 0
   },
   {
@@ -34,7 +47,7 @@
    "org": "Save the Children",
    "location": "Thailand",
    "url": "https://reliefweb.int/job/4243821/meal-assistant-monitoring-evaluation-accountability-and-learning",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · M&E / MEAL",
    "posted": "2026-12-21",
    "deadline": "2027-01-04",
    "desc": "Country: Thailand Organization: Save the Children Closing date: 4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) Contract Type: National TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact) LOCATION: Bangkok CONTRACT LENGTH: 1 Year ROLE PURPOSE: The Youth Employability Project Assistant will provide essential support to the Youth Employability Project Officer and Bangkok Program Coordinator in the implementation, coordination, and monitoring of youth employability initiatives. The role includes coordinating with the ME",
@@ -1719,6 +1732,58 @@
    "posted": "",
    "deadline": "2027-02-03",
    "desc": "Level : P-4 Job ID : 290042 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : Documentation Prog Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 02/03/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "G-6",
+   "id": "https://careers.un.org/jobSearchDescription/290956?language=en",
+   "title": "TELECOMMUNICATIONS ASSISTANT",
+   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "KINSHASA",
+   "url": "https://careers.un.org/jobSearchDescription/290956?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-28",
+   "desc": "Level : G-6 Job ID : 290956 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/22/2026 00:00:00 AM (New York time) Deadline : 12/28/2026 23:59:59 PM (New York time)",
+   "priority": 2
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://careers.un.org/jobSearchDescription/290824?language=en",
+   "title": "Manara WordPress Developer",
+   "org": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "HQ Amman",
+   "url": "https://careers.un.org/jobSearchDescription/290824?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-04",
+   "desc": "Level : Job ID : 290824 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : HQ Amman Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/22/2026 00:00:00 AM (New York time) Deadline : 01/04/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290946?language=en",
+   "title": "Consultant on Civil Registration and Vital Statistics (CRVS) Assessment",
+   "org": "Economic and Social Commission for Western Asia",
+   "location": "BEIRUT",
+   "url": "https://careers.un.org/jobSearchDescription/290946?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-28",
+   "desc": "Level : CON Job ID : 290946 Job Network : Job Family : Statistics Department/Office : Economic and Social Commission for Western Asia Duty Station : BEIRUT Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/22/2026 00:00:00 AM (New York time) Deadline : 12/28/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290883?language=en",
+   "title": "Senior Facilitator, Digital Transformation Strategy 2027-2029(HQA-Local)",
+   "org": "UNRWA - Information Management - Headquarters Amman",
+   "location": "AMMAN",
+   "url": "https://careers.un.org/jobSearchDescription/290883?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-04",
+   "desc": "Level : CON Job ID : 290883 Job Network : Job Family : MPA Department/Office : UNRWA - Information Management - Headquarters Amman Duty Station : AMMAN Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/04/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:28+00:00",
+ "updated": "2026-12-22T18:05+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
@@ -75,6 +75,48 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/ukraine/final-evaluation-report-integrated-protection-support-vulnerable-households-impacted-ukraine-conflict-2025-2027",
+   "title": "Final Evaluation Report: ‘Integrated Protection Support to Vulnerable Households impacted by the Ukraine Conflict 2025-2027’",
+   "url": "https://reliefweb.int/report/ukraine/final-evaluation-report-integrated-protection-support-vulnerable-households-impacted-ukraine-conflict-2025-2027",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-22",
+   "summary": "Country: Ukraine Source: Catholic Agency for Overseas Development Please refer to the attached file. This Evaluation Report is for the Final Evaluation of the Depaul Ukraine (DPU)/CAFOD/Development and Peace – Caritas…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/syrian-arab-republic/unrwa-syria-lebanon-and-jordan-humanitarian-appeal-2027",
+   "title": "UNRWA Syria, Lebanon and Jordan Humanitarian Appeal 2027",
+   "url": "https://reliefweb.int/report/syrian-arab-republic/unrwa-syria-lebanon-and-jordan-humanitarian-appeal-2027",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-22",
+   "summary": "Countries: Syrian Arab Republic, Jordan, Lebanon Source: UN Relief and Works Agency for Palestine Refugees in the Near East Please refer to the attached file. Executive summary In 2027, Palestine Refugees across Syria,…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/beyond-frontlines-how-furaha-building-trust-and-protecting-lives-fight-against-ebola",
+   "title": "DR Congo: Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/beyond-frontlines-how-furaha-building-trust-and-protecting-lives-fight-against-ebola",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-22",
+   "summary": "Country: Democratic Republic of the Congo Source: Africa Centres for Disease Control and Prevention In Bunia, Democratic Republic of the Congo, a dedicated community engagement worker is demonstrating that one of the…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {
