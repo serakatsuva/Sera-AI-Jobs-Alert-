@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T20:21+00:00",
+ "updated": "2026-12-22T02:45+00:00",
  "articles": [
+  {
+   "id": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
+   "title": "World: Abusive Governments Seek to Defund UN Rights Investigations",
+   "url": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-22",
+   "summary": "Country: World Source: Human Rights Watch Russia, China, Israel and Others Attack Core United Nations Function Louis Charbonneau As negotiations on the United Nations budget heat up in the General Assembly’s…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/somalia/somalia-explosive-ordnance-risk-briefing-december-2026",
    "title": "Somalia: Explosive Ordnance Risk Briefing (December 2026)",
@@ -115,6 +129,62 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations",
+   "title": "DR Congo: Beni: Why is trust proving so hard to rebuild? Community perceptions, rumours and expectations",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-21",
+   "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Summary In Beni, Ebola is widely known and perceived as a serious threat. Yet the response is struggling to win people…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/beni-pourquoi-la-confiance-peine-etre-restauree-perceptions-rumeurs-et-attentes-des-communautes",
+   "title": "DR Congo: Beni : pourquoi la confiance peine à être restaurée ? Perceptions, rumeurs et attentes des communautés",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/beni-pourquoi-la-confiance-peine-etre-restauree-perceptions-rumeurs-et-attentes-des-communautes",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-21",
+   "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Résumé À Beni, Ebola est largement connu et perçu comme une menace sérieuse. La riposte peine pourtant à convaincre. Notre…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI blog",
+   "date": "2026-12-21",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/zambia/how-drought-relief-zambia-healing-hidden-scars",
+   "title": "How drought relief in Zambia is healing hidden scars",
+   "url": "https://reliefweb.int/report/zambia/how-drought-relief-zambia-healing-hidden-scars",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-21",
+   "summary": "Country: Zambia Source: United Nations Population Fund WESTERN PROVINCE, Zambia – For Mayani Soko, a prolonged drought stoked conflict at home in Muyaukelwam, in Zambia’s Nalolo District: A lack of food on the table…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {
@@ -1129,239 +1199,6 @@
    ],
    "topics": [
     "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/yemen/yemen-gaps-and-needs-analysis-gna-assessment-and-recommendations-report-august-2026",
-   "title": "Yemen: Gaps and Needs Analysis (GNA) - Assessment and recommendations report (August 2026)",
-   "url": "https://reliefweb.int/report/yemen/yemen-gaps-and-needs-analysis-gna-assessment-and-recommendations-report-august-2026",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-14",
-   "summary": "Country: Yemen Sources: Logistics Cluster, World Food Programme Please refer to the attached file. EXECUTIVE SUMMARY Contextual Information After more than a decade of conflict, Yemen continues to face a worsening…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/ukraine/addendum-no-1-ukraine-inter-agency-protection-case-management-standard-operating-procedures-sops",
-   "title": "Addendum No. 1 to the Ukraine Inter-Agency Protection Case Management Standard Operating Procedures (SOPs)",
-   "url": "https://reliefweb.int/report/ukraine/addendum-no-1-ukraine-inter-agency-protection-case-management-standard-operating-procedures-sops",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-14",
-   "summary": "Country: Ukraine Sources: Protection Cluster, UN Children's Fund Please refer to the attached file. Protection Case Management Documentation: SOP Forms and PCMIMS+ (Primero) 1. Background The Ukraine Inter-Agency…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/pakistan/capacity-building-workshops-district-and-provincial-coordinators",
-   "title": "Pakistan: Capacity Building Workshops for District and Provincial Coordinators",
-   "url": "https://reliefweb.int/report/pakistan/capacity-building-workshops-district-and-provincial-coordinators",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-14",
-   "summary": "Country: Pakistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Six Capacity Building Workshops on Humanitarian Coordination in Emergencies were conducted across…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/peace-dividend-whom-transactional-peace-mediation-africa-insights-expert-workshop-conducted-berlin-september-2026",
-   "title": "World: A Peace Dividend for Whom? Transactional Peace Mediation in Africa - Insights from an Expert Workshop Conducted in Berlin in September 2026",
-   "url": "https://reliefweb.int/report/world/peace-dividend-whom-transactional-peace-mediation-africa-insights-expert-workshop-conducted-berlin-september-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-14",
-   "summary": "Countries: World, Democratic Republic of the Congo, Libya, Sudan Source: Berghof Foundation Please refer to the attached file. Karoline Eickhoff, Narine Karapetyan and Alischa Kugel Peace mediation practices have become…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/sudan/darfur-area-based-coordination-abc-monthly-overview-november-2026",
-   "title": "Sudan: Darfur Area-Based Coordination (ABC) Monthly Overview – November 2026",
-   "url": "https://reliefweb.int/report/sudan/darfur-area-based-coordination-abc-monthly-overview-november-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-14",
-   "summary": "Country: Sudan Source: Area-Based Coordination Sudan Please refer to the attached file. The November 2026 Darfur Area-Based Coordination (ABC) Monthly Overview presents key humanitarian developments, operational…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/lebanon/lebanons-4ws-report-mapping-exercise-mental-health-and-psychosocial-support-mhpss-activities-lebanon-january-december-2025-4ws-emergency-workshop-2026",
-   "title": "Lebanon's 4Ws Report: Mapping Exercise of Mental Health and Psychosocial Support (MHPSS) Activities in Lebanon (January-December 2025 & the 4Ws Emergency Workshop 2026)",
-   "url": "https://reliefweb.int/report/lebanon/lebanons-4ws-report-mapping-exercise-mental-health-and-psychosocial-support-mhpss-activities-lebanon-january-december-2025-4ws-emergency-workshop-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-14",
-   "summary": "Countries: Lebanon, occupied Palestinian territory, Syrian Arab Republic Source: Government of Lebanon Please refer to the attached file. Executive Summary Since 2014, the National Mental Health Programme (NMHP) at the…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-delivered-second-2026-cso-consultations-convened-committee-exercise-inalienable-rights-palestinian-people",
-   "title": "oPt: Remarks Delivered at the Second 2026 CSO Consultations convened by the Committee on the Exercise of the Inalienable Rights of the Palestinian People",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-delivered-second-2026-cso-consultations-convened-committee-exercise-inalienable-rights-palestinian-people",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Country: occupied Palestinian territory Source: Global Centre for the Responsibility to Protect Excellencies, friends and colleagues, Thank you for having me. It is a pleasure to join you. Today, we are gathered in this…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
-   "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
-   "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Countries: World, Afghanistan, Angola, Benin, Chad, Democratic Republic of the Congo, Lao People's Democratic Republic (the), Niger, Nigeria, Pakistan, Papua New Guinea, Somalia, Sudan, Togo, Zambia Source: Global Polio…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/myanmar/myanmar-mechanism-warns-increase-hate-speech-inciting-violence-against-rohingya-following-icj-judgment",
-   "title": "Myanmar Mechanism warns of increase in hate speech inciting violence against Rohingya following the ICJ judgment",
-   "url": "https://reliefweb.int/report/myanmar/myanmar-mechanism-warns-increase-hate-speech-inciting-violence-against-rohingya-following-icj-judgment",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Countries: Myanmar, Bangladesh Source: UN Human Rights Council Geneva, 14 December 2026 – The Independent Investigative Mechanism for Myanmar has noted a worrisome increase in social media posts containing hate speech…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/tajikistan/wfp-tajikistan-country-brief-december-2026",
-   "title": "WFP Tajikistan Country Brief, December 2026",
-   "url": "https://reliefweb.int/report/tajikistan/wfp-tajikistan-country-brief-december-2026",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Country: Tajikistan Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • WFP inaugurated the Regional School Feeding Training Centre in Dushanbe to strengthen national capacity and…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "career",
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/palestinians-israeli-custody-we-are-lifeline-enarhe",
-   "title": "oPt: For Palestinians in Israeli Custody - We Are a Lifeline [EN/AR/HE]",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestinians-israeli-custody-we-are-lifeline-enarhe",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Country: occupied Palestinian territory Source: Physicians for Human Rights Israel Please refer to the attached files. Support our Lifeline Campaign as we fight for the lives and rights of all Palestinian detainees and…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/guatemala/guatemala-drought-early-action-protocol-operation-update-eap-no-eap2023gt03-operation-no-mdrgt023-20-november-2026",
-   "title": "Guatemala | Drought: Early Action Protocol Operation Update (EAP No.: EAP2023GT03, Operation No.: MDRGT023), 20 November 2026",
-   "url": "https://reliefweb.int/report/guatemala/guatemala-drought-early-action-protocol-operation-update-eap-no-eap2023gt03-operation-no-mdrgt023-20-november-2026",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Country: Guatemala Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. EARLY ACTION PROTOCOL ACTIVATION Summary of changes to the operation The second activation…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/kenya/kenya-polio-outbreak-2026-dref-operational-update-mdrke073",
-   "title": "Kenya Polio Outbreak 2026 - DREF Operational Update (MDRKE073)",
-   "url": "https://reliefweb.int/report/kenya/kenya-polio-outbreak-2026-dref-operational-update-mdrke073",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Countries: Kenya, Somalia Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 27-08-2026 What happened,…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/ukraine/ukraine-facility-council-approves-tenth-payment-just-under-eur3-billion-support-kyivs-recovery-and-modernisation",
-   "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation",
-   "url": "https://reliefweb.int/report/ukraine/ukraine-facility-council-approves-tenth-payment-just-under-eur3-billion-support-kyivs-recovery-and-modernisation",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-14",
-   "summary": "Country: Ukraine Source: European Union Please refer to the attached file. Today the Council greenlighted the tenth EU payment under the Ukraine Facility, allowing Kyiv to soon receive just under €3 billion , over two…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/kenya/joint-weekly-moyale-emergency-response-update-8-7-11-december-2026",
-   "title": "Kenya: Joint Weekly Moyale Emergency Response Update #8, 7-11 December 2026",
-   "url": "https://reliefweb.int/report/kenya/joint-weekly-moyale-emergency-response-update-8-7-11-december-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-14",
-   "summary": "Countries: Kenya, Ethiopia Source: UN High Commissioner for Refugees Please refer to the attached file. Situation and security overview This week (week of 14 December), senior Government officials, including…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/myanmar/myanmar-mechanism-warns-increase-hate-speech-inciting-violence-against-rohingya-following-icj-judgment-enmy",
-   "title": "Myanmar Mechanism warns of increase in hate speech inciting violence against Rohingya following the ICJ judgment [EN/MY]",
-   "url": "https://reliefweb.int/report/myanmar/myanmar-mechanism-warns-increase-hate-speech-inciting-violence-against-rohingya-following-icj-judgment-enmy",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-14",
-   "summary": "Countries: Myanmar, Bangladesh Source: UN Human Rights Council Please refer to the attached file. Geneva, 14 December 2026 – The Independent Investigative Mechanism for Myanmar has noted a worrisome increase in social…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
    ]
   }
  ]
