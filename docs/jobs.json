@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:05+00:00",
+ "updated": "2026-12-22T23:17+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -25,6 +25,46 @@
    "posted": "2026-12-22",
    "deadline": "2026-12-28",
    "desc": "Country: Austria Organization: UNOPS Closing date: 28 Dec 2026 UNOPS Development and Special Initiatives team works with UN partners and Member States. This portfolio offers support for various initiatives and priorities of the UN Secretary-General in pursuit of the 2030 Agenda and the Sustainable Development Goals. Additionally, it helps the UN Secretariat in implementing global programs in areas such as political affairs, climate, counterterrorism and peacebuilding, among others. UNOPS has signed an agreement with the United Nations Office of Counter Terrorism (UNOCT) to implement the projec",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244103/health-ai-specialist",
+   "title": "Health AI Specialist",
+   "org": "International Rescue Committee",
+   "location": "United States of America",
+   "url": "https://reliefweb.int/job/4244103/health-ai-specialist",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-22",
+   "deadline": "2027-02-28",
+   "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Position overview The International Rescue Committee (IRC) is using data and AI to strengthen how health programs reach people in some of the world’s most challenging humanitarian settings. Across immuni",
+   "exp": "5 to 8 years of relevant experience, including at least 3 years implementing or managing health programs in humanitarian or fragile settings.",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244130/data-specialist",
+   "title": "Data Specialist",
+   "org": "CORUS International",
+   "location": "Burundi",
+   "url": "https://reliefweb.int/job/4244130/data-specialist",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-22",
+   "deadline": "2027-03-22",
+   "desc": "Country: Burundi Organization: CORUS International Closing date: 22 Mar 2027 Position Summary The Data Specialist will manage technical project tasks in database management, data quality assurance, and personal data protection. The Data Specialist will provide day-to-day technical support, ensuring activities are delivered on time and within scope, and aligned with the project’s deliverables and organizational objectives. Duties include organizing and coordinating with the M&E Specialist, the technical specialists, and the client’s project management units. About the project The Government of ",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244127/monitoring-and-evaluation-specialist",
+   "title": "Monitoring and Evaluation Specialist",
+   "org": "CORUS International",
+   "location": "Burundi",
+   "url": "https://reliefweb.int/job/4244127/monitoring-and-evaluation-specialist",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-22",
+   "deadline": "2027-03-22",
+   "desc": "Country: Burundi Organization: CORUS International Closing date: 22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities. The Monitoring and Evaluation Specialist will provide day-to-day technical support, ensuring activities are delivered on time and within scope, and aligned with the project’s deliverables and organizational objectives. Duties include organizing and coordinating with the technical specialists, the Data Specialist, and the client’s project management units. About th",
    "priority": 0
   },
   {
