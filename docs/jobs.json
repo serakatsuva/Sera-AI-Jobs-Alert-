@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:45+00:00",
+ "updated": "2026-12-22T10:28+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -80,6 +80,19 @@
    "priority": 2
   },
   {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243658/monitoring-evaluation-accountability-and-learning-meal-officer",
+   "title": "Monitoring, Evaluation, Accountability and Learning (MEAL) Officer",
+   "org": "Arab Renaissance for Democracy and Development",
+   "location": "Jordan",
+   "url": "https://reliefweb.int/job/4243658/monitoring-evaluation-accountability-and-learning-meal-officer",
+   "source": "ReliefWeb · AI & Digital",
+   "posted": "2026-12-20",
+   "deadline": "2026-12-30",
+   "desc": "Country: Jordan Organization: Arab Renaissance for Democracy and Development Closing date: 30 Dec 2026 Job Purpose ARDD is seeking an experienced MEAL Officer to design, implement and maintain effective monitoring, evaluation, accountability and learning systems across its projects and programmes. The Officer will ensure reliable results measurement, data quality, analysis, reporting, beneficiary accountability and programme learning throughout the project lifecycle. The role requires strong technical expertise, initiative, sound judgement and the ability to independently organize and deliver ",
+   "priority": 0
+  },
+  {
    "grade": "Assistant",
    "id": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
    "title": "Country Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant",
@@ -103,6 +116,19 @@
    "posted": "2026-12-18",
    "deadline": "",
    "desc": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backg",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4243610/programme-manager-meal-readvertisement",
+   "title": "Programme Manager - MEAL - Readvertisement",
+   "org": "Concern Worldwide",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4243610/programme-manager-meal-readvertisement",
+   "source": "ReliefWeb · Statistics & Reporting",
+   "posted": "2026-12-18",
+   "deadline": "2026-12-31",
+   "desc": "Country: Kenya Organization: Concern Worldwide Closing date: 31 Dec 2026 Job Title: Programme Manager - MEAL Reports to: Country Director Job Location: Nairobi Contract Details: Fixed Term Salary Range: Base Salary: Kes 260,809 per month Housing Allowance: 15% of the base About Concern: Established in 1968, Concern is a non-profit, non-governmental humanitarian organisation, dedicated to the reduction of suffering and the ultimate elimination of extreme poverty in the world’s poorest countries. Concern’s vision, our mission and our work are all defined by one goal – ending extreme poverty, wha",
    "priority": 1
   },
   {

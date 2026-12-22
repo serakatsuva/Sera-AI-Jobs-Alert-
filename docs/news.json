@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:45+00:00",
+ "updated": "2026-12-22T10:28+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
@@ -13,6 +13,68 @@
    ],
    "topics": [
     "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/bangladesh/bangladesh-multi-hazard-risk-analysis",
+   "title": "Bangladesh: Multi-Hazard Risk Analysis",
+   "url": "https://reliefweb.int/report/bangladesh/bangladesh-multi-hazard-risk-analysis",
+   "source": "ReliefWeb · IM & Data reports",
+   "date": "2026-12-22",
+   "summary": "Country: Bangladesh Source: UN Resident Coordinator in Bangladesh Please refer to the attached file. The Multi-Hazard Risk Analysis of Climate-Related Disasters in Bangladesh (2014–2025) provides a comprehensive,…",
+   "tags": [
+    "im",
+    "data"
+   ],
+   "topics": [
+    "data",
+    "im"
+   ]
+  },
+  {
+   "id": "https://www.ictworks.org/rural-women-need-more-than-digital-skills-to-build-businesses/",
+   "title": "Rural Women Need More Than Digital Skills to Build Businesses",
+   "url": "https://www.ictworks.org/rural-women-need-more-than-digital-skills-to-build-businesses/",
+   "source": "ICTworks (ICT4D)",
+   "date": "2026-12-22",
+   "summary": "A smartphone in the household tells you little about whether a woman can use it to run her business. India’s 2025 telecom survey makes that distinction visible. They expose the danger of using household connectivity as…",
+   "tags": [
+    "ict"
+   ],
+   "topics": [
+    "career",
+    "ict",
+    "stats"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/colombia/humanitarian-action-children-2027-colombia",
+   "title": "Humanitarian Action for Children 2027 - Colombia",
+   "url": "https://reliefweb.int/report/colombia/humanitarian-action-children-2027-colombia",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-22",
+   "summary": "Country: Colombia Source: UN Children's Fund Please refer to the attached file. Appeal highlights Colombia faces overlapping humanitarian crises, driven by intensifying armed conflict, climate-related hazards and the…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/risk-resilience-shaping-future-dual-use-research-one-health-four-scenarios-2040",
+   "title": "World: From risk to resilience – shaping the future of dual-use research in One Health. Four scenarios for 2040",
+   "url": "https://reliefweb.int/report/world/risk-resilience-shaping-future-dual-use-research-one-health-four-scenarios-2040",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-22",
+   "summary": "Country: World Source: World Health Organization Please refer to the attached file. New foresight report explores future of dual-use research From risk to resilience – shaping the future of dual-use research in One…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "ict"
    ]
   },
   {
@@ -185,6 +247,39 @@
    ],
    "topics": [
     "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/venezuela-bolivarian-republic/six-months-after-venezuelas-earthquakes-christmas-arrives-time-grief-displacement-and-uncertainty-care",
+   "title": "Six months after Venezuela's earthquakes, Christmas arrives at a time of grief, displacement and uncertainty - CARE",
+   "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/six-months-after-venezuelas-earthquakes-christmas-arrives-time-grief-displacement-and-uncertainty-care",
+   "source": "ReliefWeb · IM & Data reports",
+   "date": "2026-12-21",
+   "summary": "Country: Venezuela (Bolivarian Republic of) Source: CARE Women-led organizations are central to response and recovery, but the vital services they provide face a year-end funding cliff. December 21, 2026 – Nearly six…",
+   "tags": [
+    "im",
+    "data"
+   ],
+   "topics": [
+    "data",
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/somalia/data-frontlines-strengthening-nutrition-and-health-services-somalia",
+   "title": "Data on the frontlines: Strengthening nutrition and health services in Somalia",
+   "url": "https://reliefweb.int/report/somalia/data-frontlines-strengthening-nutrition-and-health-services-somalia",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-21",
+   "summary": "Country: Somalia Source: Action Against Hunger How Action Against Hunger’s collaboration with OGOW Health is bridging humanitarian expertise and digital innovation Behind every effective health and nutrition response is…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "data",
+    "ict"
    ]
   },
   {
