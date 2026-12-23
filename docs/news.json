@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-22T23:17+00:00",
+ "updated": "2026-12-23T03:27+00:00",
  "articles": [
+  {
+   "id": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
+   "title": "Kenya —Transhumance Tracking Tool: Mandera & Turkana Counties — Round 2 (17 October 2025 – 27 February 2026)",
+   "url": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-23",
+   "summary": "Country: Kenya Source: International Organization for Migration Please refer to the attached file. The International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) in Kenya conducted a…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "gis",
+    "ict"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/world/abusive-governments-seek-defund-un-rights-investigations",
    "title": "World: Abusive Governments Seek to Defund UN Rights Investigations",
@@ -117,6 +134,20 @@
    ],
    "topics": [
     "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-initiative-conjointe-de-suivi-des-marches-icsm-novembre-2026",
+   "title": "DR Congo: République démocratique du Congo - Initiative conjointe de suivi des marchés (ICSM) - novembre 2026",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-initiative-conjointe-de-suivi-des-marches-icsm-novembre-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-22",
+   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. INTRODUCTION La crise humanitaire à laquelle fait face la République Démocratique du Congo (RDC) est complexe,…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
    ]
   },
   {
@@ -1123,219 +1154,6 @@
    ],
    "topics": [
     "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/south-sudan/unmiss-calls-de-escalation-amid-tensions-jonglei-state-and-greater-pibor-administrative-area",
-   "title": "South Sudan: UNMISS calls for de-escalation amid tensions in Jonglei State and the Greater Pibor Administrative Area",
-   "url": "https://reliefweb.int/report/south-sudan/unmiss-calls-de-escalation-amid-tensions-jonglei-state-and-greater-pibor-administrative-area",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-15",
-   "summary": "Country: South Sudan Source: UN Mission in South Sudan JUBA - The United Nations Mission in South Sudan is concerned by reports of attacks and the mobilization of armed youth amid rising tensions between communities in…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/food-assistance-outlook-brief-december-2026",
-   "title": "World: Food Assistance Outlook Brief, December 2026",
-   "url": "https://reliefweb.int/report/world/food-assistance-outlook-brief-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-15",
-   "summary": "Country: World Source: Famine Early Warning System Network Please refer to the attached file. FEWS NET’s projected population in need (PIN) of urgent food assistance in June 2027* Key messages In June 2027, FEWS NET…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
-   "title": "Nigeria: West and Central Africa: Latest Events at a glance (8–14 December 2026)",
-   "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-15",
-   "summary": "Countries: Nigeria, Central African Republic, Democratic Republic of the Congo, Niger Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Nigeria Yobe State confirms…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
-   "title": "Sudan: IRC 2027 Emergency Watchlist: Forever wars, fewer limits",
-   "url": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-15",
-   "summary": "Countries: Sudan, Democratic Republic of the Congo, Ethiopia, Haiti, Lebanon, Myanmar, occupied Palestinian territory, Somalia, South Sudan, Yemen Source: International Rescue Committee Please refer to the attached…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://www.ictworks.org/gender-mainstreaming-responsible-ai/",
-   "title": "What Gender Mainstreaming Can Teach Us About Responsible AI",
-   "url": "https://www.ictworks.org/gender-mainstreaming-responsible-ai/",
-   "source": "ICTworks (ICT4D)",
-   "date": "2026-12-15",
-   "summary": "At an international development meeting last November, women and men each filled half the seats, a balance people pointed out when I arrived as the gender specialist. During the meeting, the men did all the speaking and…",
-   "tags": [
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
-   "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
-   "source": "Microsoft Power BI blog",
-   "date": "2026-12-15",
-   "summary": "In  Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what…",
-   "tags": [
-    "data"
-   ],
-   "topics": [
-    "data"
-   ]
-  },
-  {
-   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
-   "title": "Power BI December 2026 Feature Summary",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
-   "source": "Microsoft Power BI blog",
-   "date": "2026-12-15",
-   "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power…",
-   "tags": [
-    "data"
-   ],
-   "topics": [
-    "data"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "title": "A more helpful creative agent in Google Flow",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "source": "Google AI blog",
-   "date": "2026-12-15",
-   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "source": "Google AI blog",
-   "date": "2026-12-15",
-   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "title": "How scientists really use AI, according to new data",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "source": "Google AI blog",
-   "date": "2026-12-15",
-   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "data"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "title": "3 things we learned from 60 million AI interactions",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "source": "Google AI blog",
-   "date": "2026-12-15",
-   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "data"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/afghanistan/unhcr-regional-workshop-operationalizing-route-based-approach-rba-asia-and-pacific-concept-note-agenda",
-   "title": "Afghanistan: UNHCR Regional Workshop on Operationalizing the Route-Based Approach (RBA) in Asia and the Pacific - Concept Note & Agenda",
-   "url": "https://reliefweb.int/report/afghanistan/unhcr-regional-workshop-operationalizing-route-based-approach-rba-asia-and-pacific-concept-note-agenda",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-15",
-   "summary": "Countries: Afghanistan, Bangladesh, India, Indonesia, Iran (Islamic Republic of), Kazakhstan, Kyrgyzstan, Malaysia, Myanmar, Pakistan Source: UN High Commissioner for Refugees Please refer to the attached file.…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-impede-aid-near-shifting-yellow-line-enar",
-   "title": "oPt: Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’ [EN/AR]",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-israeli-forces-impede-aid-near-shifting-yellow-line-enar",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-15",
-   "summary": "Country: occupied Palestinian territory Source: Human Rights Watch Please refer to the attached file. Palestinians Effectively Denied Essential Humanitarian Services (Beirut) – The Israeli military’s conduct along the…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/remarks-assistant-secretary-general-peacebuilding-and-peace-support-security-council-youth-peace-and-security-delivered-15-december-2026",
-   "title": "World: Remarks by Assistant Secretary-General for Peacebuilding and Peace Support to the Security Council on Youth, Peace and Security [as delivered] (15 December 2026)",
-   "url": "https://reliefweb.int/report/world/remarks-assistant-secretary-general-peacebuilding-and-peace-support-security-council-youth-peace-and-security-delivered-15-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-15",
-   "summary": "Countries: World, Central African Republic, Cyprus, Libya, Yemen Source: UN Department of Political and Peacebuilding Affairs New York, UN Elizabeth Spehar, Assistant Secretary-General for Peacebuilding and Peace…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/commitment-action-how-undrr-putting-youth-heart-disaster-risk-reduction",
-   "title": "World: From commitment to action: how UNDRR is putting youth at the heart of disaster risk reduction",
-   "url": "https://reliefweb.int/report/world/commitment-action-how-undrr-putting-youth-heart-disaster-risk-reduction",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-15",
-   "summary": "Country: World Source: UN Office for Disaster Risk Reduction At the first-ever UN Youth Townhall convened by the United Nations Youth Office in Heidelberg, young people from around the world stepped into the roles of…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
    ]
   }
  ]
