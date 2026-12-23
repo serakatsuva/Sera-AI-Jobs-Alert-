@@ -6,7 +6,7 @@
   "ReliefWeb": 0,
   "Remotive": 48,
   "Jobicy": 101,
-  "UN Careers": 519,
+  "UN Careers": 525,
   "ReliefWeb · Information Management": 20,
   "ReliefWeb · Data & GIS": 20,
   "ReliefWeb · M&E / MEAL": 20,
@@ -35,9 +35,9 @@
  "updates": 0,
  "news_new": 1,
  "news_sent": 0,
- "relevant": 81,
- "new": 6,
- "sent": 312,
+ "relevant": 82,
+ "new": 1,
+ "sent": 52,
  "reminders": 0,
  "saved_reminders": 0,
  "digests": 0,
@@ -45,5 +45,5 @@
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2026-12-23T19:12+00:00"
+ "at": "2026-12-23T23:47+00:00"
 }
