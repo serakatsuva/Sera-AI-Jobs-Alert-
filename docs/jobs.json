@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:27+00:00",
+ "updated": "2026-12-23T11:39+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -1732,6 +1732,58 @@
    "posted": "",
    "deadline": "2026-12-28",
    "desc": "Level : P-3 Job ID : 290430 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : Department of Peace Operations Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/22/2026 00:00:00 AM (New York time) Deadline : 12/28/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/265438?language=en",
+   "title": "Junior Power BI developer",
+   "org": "Office of Information and Communications Technology",
+   "location": "BANGKOK",
+   "url": "https://careers.un.org/jobSearchDescription/265438?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-30",
+   "desc": "Level : CON Job ID : 265438 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/265553?language=en",
+   "title": "Database Administrator – Oracle Server Operations",
+   "org": "Office of Information and Communications Technology",
+   "location": "BANGKOK",
+   "url": "https://careers.un.org/jobSearchDescription/265553?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-30",
+   "desc": "Level : CON Job ID : 265553 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/266307?language=en",
+   "title": "Senior Java and AI Developer",
+   "org": "Office of Information and Communications Technology",
+   "location": "BANGKOK",
+   "url": "https://careers.un.org/jobSearchDescription/266307?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-30",
+   "desc": "Level : CON Job ID : 266307 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/268351?language=en",
+   "title": "Senior Net Developer",
+   "org": "Office of Information and Communications Technology",
+   "location": "VALENCIA",
+   "url": "https://careers.un.org/jobSearchDescription/268351?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-30",
+   "desc": "Level : CON Job ID : 268351 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : VALENCIA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]

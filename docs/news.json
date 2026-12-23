@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:27+00:00",
+ "updated": "2026-12-23T11:39+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
@@ -15,6 +15,78 @@
    "topics": [
     "ai",
     "gis",
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+   "title": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-23",
+   "summary": "Country: Democratic Republic of the Congo Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT • Cereal production affected by ongoing conflict and…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
+   "title": "World: Food & Nutrition Security Update (December 2026)",
+   "url": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-23",
+   "summary": "Countries: World, Algeria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ecuador, Ethiopia, Guatemala, Haiti, India, Indonesia,…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/namibia/strengthening-health-security-through-law-namibia-advances-implementation-international-health-regulations",
+   "title": "Strengthening health security through law: Namibia advances implementation of the International Health Regulations",
+   "url": "https://reliefweb.int/report/namibia/strengthening-health-security-through-law-namibia-advances-implementation-international-health-regulations",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-23",
+   "summary": "Country: Namibia Source: World Health Organization When a public health threat emerges, who is responsible to report? Who is the mandated authority to intervene, and how can different sectors work together to protect…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
+   "title": "World: Before the Next Humanitarian Reform, Test the Last Ones",
+   "url": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-23",
+   "summary": "Countries: World, Iraq, South Sudan, Syrian Arab Republic, Türkiye Source: International Peace Institute December 22, 2026 by Dher Hayo On December 4, 2026, Iraq’s Ministry of Migration and Displacement began sending…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
+   "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
+   "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-23",
+   "summary": "Country: Bangladesh Source: World Bank WASHINGTON, December 22, 2026 — The World Bank Group’s Board of Executive Directors today approved two projects totaling $378 million to help Bangladesh strengthen its capacity to…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
     "ict"
    ]
   },
@@ -148,6 +220,50 @@
    ],
    "topics": [
     "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/bangladesh/multi-hazard-risk-analysis-2014-2025-climate-related-disasters-bangladesh-october-2026",
+   "title": "Multi-hazard risk analysis (2014-2025) of climate-related disasters in Bangladesh (October 2026)",
+   "url": "https://reliefweb.int/report/bangladesh/multi-hazard-risk-analysis-2014-2025-climate-related-disasters-bangladesh-october-2026",
+   "source": "ReliefWeb · IM & Data reports",
+   "date": "2026-12-22",
+   "summary": "Country: Bangladesh Source: UN Resident Coordinator in Bangladesh Please refer to the attached file. The Multi-Hazard Risk Analysis of Climate-Related Disasters in Bangladesh (2014–2025) provides a comprehensive,…",
+   "tags": [
+    "im",
+    "data"
+   ],
+   "topics": [
+    "data",
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/sudan/sudan-shelter-and-nfi-cluster-cash-and-voucher-assistance-guidelines-revision-1-november-2026-first-published-may-2025",
+   "title": "Sudan Shelter and NFI Cluster Cash and Voucher Assistance Guidelines (Revision 1, November 2026. First published May 2025.)",
+   "url": "https://reliefweb.int/report/sudan/sudan-shelter-and-nfi-cluster-cash-and-voucher-assistance-guidelines-revision-1-november-2026-first-published-may-2025",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-22",
+   "summary": "Country: Sudan Sources: Shelter Cluster, UN High Commissioner for Refugees Please refer to the attached file. Executive Summary The Sudan Shelter and NFI Cluster's Cash and Voucher Assistance (CVA) Guidelines provide a…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/caritas-urges-renewed-protection-refugees-un-dialogue",
+   "title": "World: Caritas Urges Renewed Protection for Refugees at UN Dialogue",
+   "url": "https://reliefweb.int/report/world/caritas-urges-renewed-protection-refugees-un-dialogue",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-22",
+   "summary": "Country: World Source: Caritas 75 Years of the Refugee Convention: Caritas at the High Commissioner’s Dialogue Calls for Protection, Dignity and Solutions for Today’s Challenges On 7–8 December, UNHCR convened the High…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
    ]
   },
   {
