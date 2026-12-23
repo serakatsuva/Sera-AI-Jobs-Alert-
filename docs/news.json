@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:39+00:00",
+ "updated": "2026-12-23T19:12+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
@@ -88,6 +88,24 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-telecoms-palestine-user-satisfaction-survey-report-2026",
+   "title": "oPt: LTC Telecoms Palestine User Satisfaction Survey Report 2026",
+   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-telecoms-palestine-user-satisfaction-survey-report-2026",
+   "source": "ReliefWeb · IM & Data reports",
+   "date": "2026-12-23",
+   "summary": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file. The 2026 LTC Telecoms User Satisfaction Survey gathered 72 responses from humanitarian partners in…",
+   "tags": [
+    "im",
+    "data"
+   ],
+   "topics": [
+    "data",
+    "ict",
+    "im",
+    "stats"
    ]
   },
   {

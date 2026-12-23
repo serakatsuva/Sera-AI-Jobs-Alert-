@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-23T11:39+00:00",
+ "updated": "2026-12-23T19:12+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244195/business-developer-and-grants-manager",
+   "title": "Business Developer and Grants Manager",
+   "org": "Welthungerhilfe",
+   "location": "Democratic Republic of the Congo",
+   "url": "https://reliefweb.int/job/4244195/business-developer-and-grants-manager",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-10",
+   "desc": "Country: Democratic Republic of the Congo Organization: Welthungerhilfe Closing date: 10 Jan 2027 he position is to be filled as soon as possible, with an initial contract duration of 12 months. There are very good prospects for an extension. Employment location will be Goma, Congo, the Democratic Republic of the (CD). For WHH DRC, the Business Developer plays a central role in developing the funding portfolio, identifying opportunities, mobilising resources and ensuring the quality of the process for formulating and submitting project proposals. Responsibilities centre on two complementary fu",
+   "priority": 4
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244217/meal-manager-emergency-care-systems",
+   "title": "MEAL Manager - Emergency Care Systems",
+   "org": "Malteser International",
+   "location": "Uganda, Rwanda, Ethiopia or Kenya, with office-based and/or remote arrangements depending on the agreed organisational s",
+   "url": "https://reliefweb.int/job/4244217/meal-manager-emergency-care-systems",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-09",
+   "desc": "Organization: Malteser International Closing date: 9 Jan 2027 Malteser International (MI) is the international humanitarian relief agency of the Sovereign Order of Malta. For over 60 years we provide relief and recovery for people during and following conflicts and disasters around the world. Christian values and humanitarian principles form the foundations of our work. In over 30 countries in Africa, the Americas, Asia, Europe and the Middle East, we support people in need – regardless of their religion, origin or political convictions. For our global Emergency Care Systems (ECS) program, we ",
+   "priority": 2
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244182/meal-officer-kakuma",
+   "title": "MEAL OFFICER - KAKUMA",
+   "org": "ReliefWeb · Information Management",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4244182/meal-officer-kakuma",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-01",
+   "desc": "Country: Kenya Organizations: Pak Rural Development program, Peace Winds Japan Closing date: 1 Jan 2027 JOB VACANCY ADVERT Position: MEAL Officer Location of activity: Kakuma/Kalobeyei Duration: 12 Months Direct supervisor: Area Manager Peace Winds Japan Peace Winds Japan (PWJ) is a Japanese Non-Governmental Organization established in 1996. PWJ has been providing humanitarian and development assistance for people affected by forced displacement and natural disasters in more than 20 countries in the world. PWJ launched its mission in Kenya in 2012 and has been implementing projects funded by U",
+   "priority": 1
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244261/republique-centrafricaine-responsable-meal-pays-bangui",
+   "title": "République Centrafricaine : Responsable MEAL Pays - Bangui",
+   "org": "Agency for Technical Cooperation and Development",
+   "location": "Central African Republic",
+   "url": "https://reliefweb.int/job/4244261/republique-centrafricaine-responsable-meal-pays-bangui",
+   "source": "ReliefWeb · M&E / MEAL",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-23",
+   "desc": "Country: Central African Republic Organization: Agency for Technical Cooperation and Development Closing date: 23 Jan 2027 CDD | 6 mois | Janvier 2027 Acted Qui sommes-nous Acted travaille avec 19 millions de personnes dans 43 pays au carrefour de l’humanitaire, du développement, et des programmes climatiques et environnementaux. Grâce à une connaissance poussée des contextes et l’adoption de technologies émergentes, nous sauvons des vies, allégeons les souffrances, et protégeons et restaurons notre planète. Travaillant avec un écosystème croissant de partenaires locaux, nationaux et internati",
+   "priority": 1
+  },
   {
    "grade": "Not specified",
    "id": "https://reliefweb.int/job/4243912/24562-information-and-communications-technology-ict-officer-p",
@@ -21,7 +73,7 @@
    "org": "UNOPS",
    "location": "Austria",
    "url": "https://reliefweb.int/job/4244098/ict-officer-solution-design",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · ICT & IT",
    "posted": "2026-12-22",
    "deadline": "2026-12-28",
    "desc": "Country: Austria Organization: UNOPS Closing date: 28 Dec 2026 UNOPS Development and Special Initiatives team works with UN partners and Member States. This portfolio offers support for various initiatives and priorities of the UN Secretary-General in pursuit of the 2030 Agenda and the Sustainable Development Goals. Additionally, it helps the UN Secretariat in implementing global programs in areas such as political affairs, climate, counterterrorism and peacebuilding, among others. UNOPS has signed an agreement with the United Nations Office of Counter Terrorism (UNOCT) to implement the projec",
@@ -34,7 +86,7 @@
    "org": "International Rescue Committee",
    "location": "United States of America",
    "url": "https://reliefweb.int/job/4244103/health-ai-specialist",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-22",
    "deadline": "2027-02-28",
    "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. Position overview The International Rescue Committee (IRC) is using data and AI to strengthen how health programs reach people in some of the world’s most challenging humanitarian settings. Across immuni",
@@ -48,7 +100,7 @@
    "org": "CORUS International",
    "location": "Burundi",
    "url": "https://reliefweb.int/job/4244130/data-specialist",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · M&E / MEAL",
    "posted": "2026-12-22",
    "deadline": "2027-03-22",
    "desc": "Country: Burundi Organization: CORUS International Closing date: 22 Mar 2027 Position Summary The Data Specialist will manage technical project tasks in database management, data quality assurance, and personal data protection. The Data Specialist will provide day-to-day technical support, ensuring activities are delivered on time and within scope, and aligned with the project’s deliverables and organizational objectives. Duties include organizing and coordinating with the M&E Specialist, the technical specialists, and the client’s project management units. About the project The Government of ",
@@ -61,10 +113,23 @@
    "org": "CORUS International",
    "location": "Burundi",
    "url": "https://reliefweb.int/job/4244127/monitoring-and-evaluation-specialist",
-   "source": "ReliefWeb · Information Management",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-22",
    "deadline": "2027-03-22",
    "desc": "Country: Burundi Organization: CORUS International Closing date: 22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities. The Monitoring and Evaluation Specialist will provide day-to-day technical support, ensuring activities are delivered on time and within scope, and aligned with the project’s deliverables and organizational objectives. Duties include organizing and coordinating with the technical specialists, the Data Specialist, and the client’s project management units. About th",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244109/meal-officer",
+   "title": "MEAL Officer",
+   "org": "The Day After",
+   "location": "Syrian Arab Republic",
+   "url": "https://reliefweb.int/job/4244109/meal-officer",
+   "source": "ReliefWeb · Statistics & Reporting",
+   "posted": "2026-12-22",
+   "deadline": "2026-12-29",
+   "desc": "Country: Syrian Arab Republic Organization: The Day After Closing date: 29 Dec 2026 About TDA The Day After (TDA) is a Syrian non-profit organization dedicated to countering authoritarianism and supporting democratic transition in Syria. It adopts the values of human rights in accordance with international conventions and covenants. OUR VISION Syrians’ rights, peace, stability, and prosperity can only be achieved through a process of democratic transition and a comprehensive national program for transitional justice that lays the foundation for justice and reconciliation. TDA also believes tha",
    "priority": 0
   },
   {
@@ -1784,6 +1849,19 @@
    "posted": "",
    "deadline": "2026-12-30",
    "desc": "Level : CON Job ID : 268351 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : VALENCIA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "NO-B",
+   "id": "https://careers.un.org/jobSearchDescription/291025?language=en",
+   "title": "ASSOCIATE DATA SPECIALIST",
+   "org": "Resident Coordinator System",
+   "location": "PRAIA",
+   "url": "https://careers.un.org/jobSearchDescription/291025?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-29",
+   "desc": "Level : NO-B Job ID : 291025 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : PRAIA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/29/2026 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
