@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:57+00:00",
+ "updated": "2026-12-24T20:44+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -1312,8 +1312,8 @@
    "url": "https://careers.un.org/jobSearchDescription/288965?language=en",
    "source": "UN Careers",
    "posted": "",
-   "deadline": "2026-12-29",
-   "desc": "Level : G-6 Job ID : 288965 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Office of Administration of Justice Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 12/29/2026 23:59:59 PM (New York time)",
+   "deadline": "2027-01-12",
+   "desc": "Level : G-6 Job ID : 288965 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Office of Administration of Justice Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/09/2026 00:00:00 AM (New York time) Deadline : 01/12/2027 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1403,8 +1403,8 @@
    "url": "https://careers.un.org/jobSearchDescription/284198?language=en",
    "source": "UN Careers",
    "posted": "",
-   "deadline": "2026-12-28",
-   "desc": "Level : G-5 Job ID : 284198 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Logistic Base Duty Station : BRINDISI Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/14/2026 00:00:00 AM (New York time) Deadline : 12/28/2026 23:59:59 PM (New York time)",
+   "deadline": "2027-01-12",
+   "desc": "Level : G-5 Job ID : 284198 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Logistic Base Duty Station : BRINDISI Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/14/2026 00:00:00 AM (New York time) Deadline : 01/12/2027 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
@@ -1848,6 +1848,19 @@
    "deadline": "2026-12-29",
    "desc": "Level : NO-B Job ID : 291025 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Resident Coordinator System Duty Station : PRAIA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/29/2026 23:59:59 PM (New York time)",
    "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/289993?language=en",
+   "title": "Demography and Social Statistics Consultancy",
+   "org": "Economic Commission for Africa",
+   "location": "ADDIS ABABA",
+   "url": "https://careers.un.org/jobSearchDescription/289993?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2026-12-30",
+   "desc": "Level : CON Job ID : 289993 Job Network : Job Family : Population Affairs Department/Office : Economic Commission for Africa Duty Station : ADDIS ABABA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/24/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
+   "priority": 1
   }
  ]
 }
