@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-23T23:47+00:00",
+ "updated": "2026-12-24T06:21+00:00",
  "articles": [
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/drc-violence-south-kivu-forces-patients-and-healthcare-workers-flee-and-jeopardises-access-care-thousands",
+   "title": "DR Congo: DRC: Violence in South Kivu forces patients and healthcare workers to flee and jeopardises access to care for thousands",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/drc-violence-south-kivu-forces-patients-and-healthcare-workers-flee-and-jeopardises-access-care-thousands",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-24",
+   "summary": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Bukavu, December 23, 2026 – In South Kivu, eastern Democratic Republic of the Congo (DRC), intensified fighting between the Armed Forces of the…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://www.ictworks.org/ai-saved-indonesian-creatives-a-work-night-their-clients-kept-it/",
+   "title": "AI Saved Indonesian Creatives a Work Night. Their Clients Kept It",
+   "url": "https://www.ictworks.org/ai-saved-indonesian-creatives-a-work-night-their-clients-kept-it/",
+   "source": "ICTworks (ICT4D)",
+   "date": "2026-12-24",
+   "summary": "In August 2023, the International Labour Organization published a headline our sector has repeated ever since: Generative AI likely to augment rather than destroy jobs. The ILO working paper behind it, by Pawel Gmyrek,…",
+   "tags": [
+    "ict"
+   ],
+   "topics": [
+    "ai",
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-23-29-dec-2026",
+   "title": "Somalia Weekly Weather Forecast - Valid From 23 - 29 Dec 2026",
+   "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-23-29-dec-2026",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-24",
+   "summary": "Country: Somalia Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Review Summary: • A dry week across most of the country. During 15–21 December only one station…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
    "title": "Kenya —Transhumance Tracking Tool: Mandera & Turkana Counties — Round 2 (17 October 2025 – 27 February 2026)",
@@ -106,6 +149,35 @@
     "ict",
     "im",
     "stats"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/indice-multisectoriel-des-besoins-2026-republique-democratique-du-congo-rdc-publication-novembre-2026-collecte-de-donnees-04-juin-27-aout-2026",
+   "title": "DR Congo: Indice multisectoriel des besoins 2026 - République démocratique du Congo (RDC) (Publication : Novembre 2026 - Collecte de données : 04 juin -27 août 2026)",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/indice-multisectoriel-des-besoins-2026-republique-democratique-du-congo-rdc-publication-novembre-2026-collecte-de-donnees-04-juin-27-aout-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-23",
+   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. MESSAGES CLÉS Des besoins multisectoriels accrus, principalement alimentés par les risques sévères de protection liés…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "data",
+    "im"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/democratic-republic-congo/rdc-suivi-de-la-situation-humanitaire-hsm-aap-zone-de-sante-de-mweso-mweso-centre-perceptions-communautaires-des-besoins-de-laide-et-de-la-redevabilite-novembre-2026",
+   "title": "DR Congo: RDC : Suivi de la situation humanitaire (HSM) AAP Zone de Santé de Mweso, Mweso centre - Perceptions communautaires des besoins, de l’aide et de la redevabilité (novembre",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/rdc-suivi-de-la-situation-humanitaire-hsm-aap-zone-de-sante-de-mweso-mweso-centre-perceptions-communautaires-des-besoins-de-laide-et-de-la-redevabilite-novembre-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-23",
+   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Objectifs de l’évaluation Objectif général Mieux comprendre, dans la zone de santé de Mweso, comment les communautés…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
    ]
   },
   {
@@ -1111,178 +1183,6 @@
    "source": "ReliefWeb · M&E / MEAL",
    "date": "2026-12-17",
    "summary": "Country: World Source: UN Office of the SRSG for Children and Armed Conflict Joint Statement by the Special Representative of the Secretary-General for Children and Armed Conflict and the Special Rapporteur on the…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
-   "title": "Power Query Corner: Understand how your Power Query query runs",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
-   "source": "Microsoft Power BI blog",
-   "date": "2026-12-16",
-   "summary": "About this series This is the second in a six-part Power Query Corner series exploring the new Power Query experience. Each post takes a closer look at a different part of the experience, including what’s changing, why…",
-   "tags": [
-    "data"
-   ],
-   "topics": [
-    "data"
-   ]
-  },
-  {
-   "id": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
-   "title": "Amazon Redshift V2 Connector for Microsoft Data Factory",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
-   "source": "Microsoft Power BI blog",
-   "date": "2026-12-16",
-   "summary": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver . What’s new and why upgrade Microsoft and Amazon Redshift have been collaborating to provide our shared customers with…",
-   "tags": [
-    "data"
-   ],
-   "topics": [
-    "data"
-   ]
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "source": "Google AI blog",
-   "date": "2026-12-16",
-   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-   "tags": [
-    "ai"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-issued-december-2026",
-   "title": "South Sudan: Humanitarian Needs and Response Plan 2027 (Issued: December 2026)",
-   "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-issued-december-2026",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-16",
-   "summary": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees,…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/defending-humanity-war-turning-commitments-international-humanitarian-law-accountability",
-   "title": "World: Defending humanity in war: turning commitments to international humanitarian law into accountability",
-   "url": "https://reliefweb.int/report/world/defending-humanity-war-turning-commitments-international-humanitarian-law-accountability",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-16",
-   "summary": "Country: World Sources: ACT Alliance, Caritas Caritas Internationalis issued the following joint statement with Act Alliance on 11th December 2026 We welcome the renewed commitment of 133 states at the Humanity in War…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/ukraine/health-cluster-ukraine-2026-cluster-coordination-performance-monitoring-workshop-report-december-2026",
-   "title": "Health Cluster Ukraine: 2026 Cluster Coordination Performance Monitoring Workshop Report, December 2026",
-   "url": "https://reliefweb.int/report/ukraine/health-cluster-ukraine-2026-cluster-coordination-performance-monitoring-workshop-report-december-2026",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-16",
-   "summary": "Country: Ukraine Sources: Health Cluster, World Health Organization Please refer to the attached file. Rationale Throughout 2026, in the fifth year since the full-scale escalation of the war, Health Cluster partners in…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/sudan/ngok-dinka-and-misseriya-communities-reaffirm-commitment-peaceful-coexistence-ahead-2026-2027-cattle-migration-season",
-   "title": "Sudan: Ngok Dinka and Misseriya communities reaffirm commitment to peaceful coexistence ahead of the 2026–2027 cattle migration season",
-   "url": "https://reliefweb.int/report/sudan/ngok-dinka-and-misseriya-communities-reaffirm-commitment-peaceful-coexistence-ahead-2026-2027-cattle-migration-season",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-16",
-   "summary": "Country: Sudan Source: UN Interim Security Force for Abyei Please refer to the attached file. Abyei, 15 December 2026 – Representatives of the Ngok Dinka and Misseriya communities reaffirmed their commitment to peaceful…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/why-civilians-conflict-need-veto-restraint-more-ever",
-   "title": "World: Why Civilians in Conflict Need Veto Restraint More Than Ever",
-   "url": "https://reliefweb.int/report/world/why-civilians-conflict-need-veto-restraint-more-ever",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-16",
-   "summary": "Country: World Source: International Peace Institute December 15, 2026 by Imane Karimou and Juliette Paauwe The Security Council votes on a draft resolution on the protection of civilians in Sudan, which Russia vetoed,…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/sudan/sudan-africa-complex-emergency-revised-emergency-appeal-mdrsd033-revision-3",
-   "title": "Sudan, Africa | Complex Emergency - Revised Emergency Appeal (MDRSD033), Revision #3",
-   "url": "https://reliefweb.int/report/sudan/sudan-africa-complex-emergency-revised-emergency-appeal-mdrsd033-revision-3",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-16",
-   "summary": "Countries: Sudan, Chad, Egypt, Libya, South Sudan Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. SITUATION OVERVIEW On 15 April 2023, armed conflict erupted…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-humanitarian-dashboard-september-2026",
-   "title": "Democratic Republic of the Congo: Humanitarian Dashboard (September 2026)",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-humanitarian-dashboard-september-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-16",
-   "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/un-secretary-general-expresses-condolences-nepalese-peacekeepers-killed-golan-16-december-remarks-press-conference",
-   "title": "World: UN Secretary-General expresses condolences for Nepalese peacekeepers killed in the Golan on 16 December - Remarks at Press Conference",
-   "url": "https://reliefweb.int/report/world/un-secretary-general-expresses-condolences-nepalese-peacekeepers-killed-golan-16-december-remarks-press-conference",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-16",
-   "summary": "Countries: World, South Sudan, Syrian Arab Republic Source: UN Interim Force in Lebanon THE SECRETARY-GENERAL REMARKS AT PRESS CONFERENCE New York, 16 December 2026 [opening remarks; Q&A to follow] Before I start, I…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/haiti/atrocity-alert-no-507-haiti-attacks-healthcare-and-emerging-technologies",
-   "title": "Atrocity Alert No. 507: Haiti, Attacks on Healthcare and Emerging Technologies",
-   "url": "https://reliefweb.int/report/haiti/atrocity-alert-no-507-haiti-attacks-healthcare-and-emerging-technologies",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-16",
-   "summary": "Countries: Haiti, World Source: Global Centre for the Responsibility to Protect Atrocity Alert is a weekly publication by the Global Centre for the Responsibility to Protect highlighting situations where populations are…",
    "tags": [
     "me"
    ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:47+00:00",
+ "updated": "2026-12-24T06:21+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -481,34 +481,6 @@
    "posted": "2026-12-11",
    "deadline": "2027-01-31",
    "desc": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation works across more than 25 sectors. We are known for our knowledge and innovation in such areas as fisheries science, public health, geoscience, and conservation of plant genetic resour",
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://lnkd.in/eZBwzVfc",
-   "title": "AI-Enabled Portfolio and Project Coordinator (2602496)",
-   "org": "FAO (Food and Agriculture Organization of the UN)",
-   "location": "Italy - Rome",
-   "url": "https://lnkd.in/eZBwzVfc",
-   "source": "FAO Jobs",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-23",
-   "desc": "",
-   "manual": true,
-   "priority": 0
-  },
-  {
-   "grade": "Not specified",
-   "id": "https://lnkd.in/ezfv_XBf",
-   "title": "Data Management and Information Systems Specialist (2602495)",
-   "org": "FAO (Food and Agriculture Organization of the UN)",
-   "location": "Mongolia - Ulan Bator",
-   "url": "https://lnkd.in/ezfv_XBf",
-   "source": "FAO Jobs",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-23",
-   "desc": "",
-   "manual": true,
    "priority": 0
   },
   {
@@ -1424,19 +1396,6 @@
   },
   {
    "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/290357?language=en",
-   "title": "WIF consultant - AI Track",
-   "org": "United Nations Conference on Trade and Development",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/290357?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-23",
-   "desc": "Level : CON Job ID : 290357 Job Network : Job Family : Economic Affairs Department/Office : United Nations Conference on Trade and Development Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/16/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
    "id": "https://careers.un.org/jobSearchDescription/290471?language=en",
    "title": "Digital Policy and AI Consultant",
    "org": "United Nations Environment Programme",
@@ -1473,45 +1432,6 @@
    "deadline": "2027-01-14",
    "desc": "Level : G-7 Job ID : 289847 Job Network : Public Information and Conference Management Job Family : Data Analytics and Management Department/Office : Department of Operational Support Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/16/2026 00:00:00 AM (New York time) Deadline : 01/14/2027 23:59:59 PM (New York time)",
    "priority": 0
-  },
-  {
-   "grade": "P-2",
-   "id": "https://careers.un.org/jobSearchDescription/288299?language=en",
-   "title": "ASSOCIATE STATISTICIAN",
-   "org": "Economic Commission for Europe",
-   "location": "GENEVA",
-   "url": "https://careers.un.org/jobSearchDescription/288299?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-23",
-   "desc": "Level : P-2 Job ID : 288299 Job Network : Economic, Social and Development Job Family : Statistics Department/Office : Economic Commission for Europe Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "G-5",
-   "id": "https://careers.un.org/jobSearchDescription/290707?language=en",
-   "title": "TELECOMMUNICATIONS ASSISTANT",
-   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-   "location": "GOMA",
-   "url": "https://careers.un.org/jobSearchDescription/290707?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-23",
-   "desc": "Level : G-5 Job ID : 290707 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : GOMA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
-   "priority": 2
-  },
-  {
-   "grade": "G-5",
-   "id": "https://careers.un.org/jobSearchDescription/290571?language=en",
-   "title": "INFORMATION SYSTEMS ASSISTANT",
-   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-   "location": "BUNIA",
-   "url": "https://careers.un.org/jobSearchDescription/290571?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-23",
-   "desc": "Level : G-5 Job ID : 290571 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : BUNIA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/17/2026 00:00:00 AM (New York time) Deadline : 12/23/2026 23:59:59 PM (New York time)",
-   "priority": 2
   },
   {
    "grade": "CON",
