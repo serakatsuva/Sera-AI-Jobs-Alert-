@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:28+00:00",
+ "updated": "2026-12-25T09:12+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -1848,6 +1848,19 @@
    "deadline": "2026-12-30",
    "desc": "Level : CON Job ID : 289993 Job Network : Job Family : Population Affairs Department/Office : Economic Commission for Africa Duty Station : ADDIS ABABA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/24/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
    "priority": 1
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/291111?language=en",
+   "title": "National Consultancy for the Implementation of the Citizen Data Framework in Colombia",
+   "org": "Department of Economic and Social Affairs",
+   "location": "NEW YORK",
+   "url": "https://careers.un.org/jobSearchDescription/291111?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-06",
+   "desc": "Level : CON Job ID : 291111 Job Network : Job Family : Statistics Department/Office : Department of Economic and Social Affairs Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/25/2026 00:00:00 AM (New York time) Deadline : 01/06/2027 23:59:59 PM (New York time)",
+   "priority": 0
   }
  ]
 }
