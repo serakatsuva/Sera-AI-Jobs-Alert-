@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:44+00:00",
+ "updated": "2026-12-25T01:28+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -52,6 +52,32 @@
    "deadline": "2026-12-31",
    "desc": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations). Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carb",
    "priority": 1
+  },
+  {
+   "grade": "Senior",
+   "id": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
+   "title": "Engineering Director - Business Data",
+   "org": "Canonical",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
+   "source": "Jobicy",
+   "posted": "2026-12-24",
+   "deadline": "",
+   "desc": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+   "org": "Canonical",
+   "location": "APAC, EMEA",
+   "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+   "source": "Jobicy",
+   "posted": "2026-12-24",
+   "deadline": "",
+   "desc": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
+   "priority": 0
   },
   {
    "grade": "Not specified",
@@ -1317,32 +1343,6 @@
    "priority": 0
   },
   {
-   "grade": "FS-5",
-   "id": "https://careers.un.org/jobSearchDescription/290199?language=en",
-   "title": "TELECOMMUNICATIONS ASSISTANT",
-   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-   "location": "KINSHASA",
-   "url": "https://careers.un.org/jobSearchDescription/290199?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-24",
-   "desc": "Level : FS-5 Job ID : 290199 Job Network : Information and Telecommunication Technology Job Family : Telecommunications Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Recruit from Roster Job Openings Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 12/24/2026 23:59:59 PM (New York time)",
-   "priority": 2
-  },
-  {
-   "grade": "P-3",
-   "id": "https://careers.un.org/jobSearchDescription/290186?language=en",
-   "title": "INFORMATION MANAGEMENT OFFICER",
-   "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-   "location": "KINSHASA",
-   "url": "https://careers.un.org/jobSearchDescription/290186?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-24",
-   "desc": "Level : P-3 Job ID : 290186 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Organization Stabilization Mission in the Democratic Republic of Congo Duty Station : KINSHASA Staffing Exercise : undefined Recruitment Type : Recruit from Roster Job Openings Posted Date : 12/10/2026 00:00:00 AM (New York time) Deadline : 12/24/2026 23:59:59 PM (New York time)",
-   "priority": 2
-  },
-  {
    "grade": "P-5",
    "id": "https://careers.un.org/jobSearchDescription/288582?language=en",
    "title": "Senior Statistician",
@@ -1587,19 +1587,6 @@
    "posted": "",
    "deadline": "2026-12-28",
    "desc": "Level : CON Job ID : 290693 Job Network : Job Family : Economic Affairs Department/Office : United Nations Office for Disaster Risk Reduction Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/18/2026 00:00:00 AM (New York time) Deadline : 12/28/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "P-3",
-   "id": "https://careers.un.org/jobSearchDescription/290716?language=en",
-   "title": "INFORMATION SYSTEMS OFFICER (Temporary Job Opening)",
-   "org": "ASYCUDA Lusaka ZM",
-   "location": "LUSAKA",
-   "url": "https://careers.un.org/jobSearchDescription/290716?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-24",
-   "desc": "Level : P-3 Job ID : 290716 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : ASYCUDA Lusaka ZM Duty Station : LUSAKA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/18/2026 00:00:00 AM (New York time) Deadline : 12/24/2026 23:59:59 PM (New York time)",
    "priority": 0
   },
   {
