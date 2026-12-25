@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-25T09:12+00:00",
+ "updated": "2026-12-25T16:44+00:00",
  "jobs": [
+  {
+   "grade": "Senior",
+   "id": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
+   "title": "Senior Site Reliability Engineer - Public Cloud",
+   "org": "Canonical",
+   "location": "EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "deadline": "",
+   "desc": "We are looking for an experienced Site Reliability Engineer (SRE) to join Canonical’s public cloud team and drive the reliability and resilience of Canonical’s public cloud image delivery system and public cloud archive mirrors. Ubuntu is the most widely used operating system in the public cloud. Every hour, tens of thousands of virtual machines are…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+   "title": "Staff Software Engineer",
+   "org": "saas.group",
+   "location": "EMEA",
+   "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "deadline": "",
+   "desc": "This role is part of our Prerender team, one of our growing brands at saas.group. For nearly a decade, Prerender has empowered marketers to create dynamic, complex sites at scale, making their JavaScript websites easily indexable by search engines. We eliminate indexing and crawling limitations, allowing our customers to gain the upper-hand on HTML sites…",
+   "priority": 0
+  },
   {
    "grade": "Not specified",
    "id": "https://reliefweb.int/job/4244365/information-management-manager-re-advertisement",
