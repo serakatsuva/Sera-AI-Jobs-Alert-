@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-26T10:16+00:00",
+ "updated": "2026-12-26T16:31+00:00",
  "jobs": [
+  {
+   "grade": "Senior",
+   "id": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "org": "Canonical",
+   "location": "APAC, EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "deadline": "",
+   "desc": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
+   "priority": 0
+  },
   {
    "grade": "Senior",
    "id": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
