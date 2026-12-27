@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:58+00:00",
+ "updated": "2026-12-27T00:56+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
@@ -587,48 +587,6 @@
    ],
    "topics": [
     "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/germany/disease-outbreak-news-mpox-clade-ia-germany-18-december-2026",
-   "title": "Disease Outbreak News: Mpox clade Ia, Germany (18 December 2026)",
-   "url": "https://reliefweb.int/report/germany/disease-outbreak-news-mpox-clade-ia-germany-18-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-19",
-   "summary": "Countries: Germany, World Source: World Health Organization Situation at a glance On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/burkina-faso/disease-outbreak-news-yellow-fever-who-african-region-18-december-2026",
-   "title": "Burkina Faso: Disease Outbreak News: Yellow fever - WHO African Region (18 December 2026)",
-   "url": "https://reliefweb.int/report/burkina-faso/disease-outbreak-news-yellow-fever-who-african-region-18-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-19",
-   "summary": "Countries: Burkina Faso, Cameroon, Central African Republic, Côte d'Ivoire, Ghana, Guinea, Liberia, Nigeria, South Sudan, Togo Source: World Health Organization Situation at a glance Yellow fever transmission continues…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/disease-outbreak-news-ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-18-december-2026",
-   "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (18 December 2026)",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/disease-outbreak-news-ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-18-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-19",
-   "summary": "Countries: Democratic Republic of the Congo, Kenya, Nigeria Source: World Health Organization Situation at a glance Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
    ]
   }
  ]
