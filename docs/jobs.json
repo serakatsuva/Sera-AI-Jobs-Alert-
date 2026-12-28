@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-28T01:20+00:00",
+ "updated": "2026-12-28T09:59+00:00",
  "jobs": [
+  {
+   "grade": "Not specified",
+   "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Tripoli-Libya/Communications---Operational-Information-Management-Officer-CST-I---Tripoli--Libya_JR129610",
+   "title": "Communications & Operational Information Management Officer CST I - Tripoli, Libya",
+   "org": "WFP",
+   "location": "Tripoli, Libya",
+   "url": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Tripoli-Libya/Communications---Operational-Information-Management-Officer-CST-I---Tripoli--Libya_JR129610",
+   "source": "WFP",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-11",
+   "desc": "DEADLINE FOR APPLICATIONS 10 January 2027-23:59-GMT+02:00 Eastern European Standard Time (Tripoli) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using fo",
+   "priority": 2
+  },
+  {
+   "grade": "Associate",
+   "id": "https://reliefweb.int/job/4244543/sr-finance-associate-budget-monitoring-and-reporting",
+   "title": "Sr. Finance Associate (Budget Monitoring and Reporting)",
+   "org": "International Organization for Migration",
+   "location": "Global Shared Services Centre (GSSC), Philippines",
+   "url": "https://reliefweb.int/job/4244543/sr-finance-associate-budget-monitoring-and-reporting",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-28",
+   "deadline": "2027-01-01",
+   "desc": "Country: Philippines Organization: International Organization for Migration Closing date: 1 Jan 2027 Position Title: Sr. Finance Associate (Budget Monitoring and Reporting) Reference Code: VN 115/2026 Job classification: General Service Duty station: Global Shared Services Centre (GSSC) Type of Appointment: One year fixed-term with possibility of extension Salary: Php 1,025,043.00 per annum net of taxes Context Under the direct supervision of the Head of Operations (DTM) based in Berlin, and the administrative supervision of the National Resources Management Officer based at the Global Shared ",
+   "priority": 0
+  },
   {
    "grade": "Senior",
    "id": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
@@ -86,7 +112,7 @@
    "org": "Agency for Technical Cooperation and Development",
    "location": "Garissa- Kenya (with frequent travel to Dadaab and other project field locations).",
    "url": "https://reliefweb.int/job/4244376/meal-assistantgarissa",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · M&E / MEAL",
    "posted": "2026-12-24",
    "deadline": "2026-12-31",
    "desc": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations). Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carb",
