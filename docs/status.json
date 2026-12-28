@@ -6,7 +6,7 @@
   "ReliefWeb": 0,
   "Remotive": 40,
   "Jobicy": 101,
-  "UN Careers": 432,
+  "UN Careers": 459,
   "ReliefWeb · Information Management": 20,
   "ReliefWeb · Data & GIS": 20,
   "ReliefWeb · M&E / MEAL": 20,
@@ -33,11 +33,11 @@
  "telegram": [],
  "bot": "SeraIAJobsAlertIMs_bot",
  "updates": 0,
- "news_new": 3,
- "news_sent": 53,
- "relevant": 70,
- "new": 2,
- "sent": 106,
+ "news_new": 5,
+ "news_sent": 0,
+ "relevant": 73,
+ "new": 3,
+ "sent": 159,
  "reminders": 0,
  "saved_reminders": 0,
  "digests": 0,
@@ -45,5 +45,5 @@
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2026-12-28T09:59+00:00"
+ "at": "2026-12-28T20:55+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:59+00:00",
+ "updated": "2026-12-28T20:55+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -25,6 +25,19 @@
    "posted": "2026-12-28",
    "deadline": "2027-01-01",
    "desc": "Country: Philippines Organization: International Organization for Migration Closing date: 1 Jan 2027 Position Title: Sr. Finance Associate (Budget Monitoring and Reporting) Reference Code: VN 115/2026 Job classification: General Service Duty station: Global Shared Services Centre (GSSC) Type of Appointment: One year fixed-term with possibility of extension Salary: Php 1,025,043.00 per annum net of taxes Context Under the direct supervision of the Head of Operations (DTM) based in Berlin, and the administrative supervision of the National Resources Management Officer based at the Global Shared ",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4242684/job-developer",
+   "title": "Job Developer",
+   "org": "International Rescue Committee",
+   "location": "United States of America",
+   "url": "https://reliefweb.int/job/4242684/job-developer",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-28",
+   "deadline": "2027-02-28",
+   "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates with existing work authorization in the location where the position is advertised. Successful candidates will be hired on a local employment contract and according to local salary scale. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. Background: The International Rescue Committee (IRC) responds to the world’s ",
    "priority": 0
   },
   {
@@ -99,7 +112,7 @@
    "org": "Agency for Technical Cooperation and Development",
    "location": "Maralal-Samburu County, Kenya",
    "url": "https://reliefweb.int/job/4244377/meal-monitor-maralal-samburu-county",
-   "source": "ReliefWeb · Data & GIS",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-24",
    "deadline": "2026-12-31",
    "desc": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL Unit Duty station: Maralal-Samburu County Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carbon and ZERO Poverty) – which recognizes the intersectionalit",
@@ -112,7 +125,7 @@
    "org": "Agency for Technical Cooperation and Development",
    "location": "Garissa- Kenya (with frequent travel to Dadaab and other project field locations).",
    "url": "https://reliefweb.int/job/4244376/meal-assistantgarissa",
-   "source": "ReliefWeb · M&E / MEAL",
+   "source": "ReliefWeb · Statistics & Reporting",
    "posted": "2026-12-24",
    "deadline": "2026-12-31",
    "desc": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations). Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations across various counties. Acted’s strategy in Kenya is rooted in the 3ZERO approach (ZERO Exclusion, ZERO Carb",
@@ -143,6 +156,19 @@
    "deadline": "",
    "desc": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
    "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://reliefweb.int/job/4244362/meal-manager-local-nationals-only",
+   "title": "MEAL Manager (Local Nationals only)",
+   "org": "Secours Islamique France",
+   "location": "Kenya",
+   "url": "https://reliefweb.int/job/4244362/meal-manager-local-nationals-only",
+   "source": "ReliefWeb · Information Management",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-06",
+   "desc": "Country: Kenya Organization: Secours Islamique France Closing date: 6 Jan 2027 Organizational Profile Founded in 1991, Secours Islamique France (SIF) is a national and international solidarity NGO that has worked in France and around the world for over 30 years. SIF acts wherever there are humanitarian and social needs, delivering emergency relief, development programs and advocacy campaigns without proselytism or discrimination. The SIF Kenya & Somalia Mission was registered in 2012 and currently implements humanitarian and development programs in Education and Child Welfare, Food Security an",
+   "priority": 1
   },
   {
    "grade": "Not specified",
@@ -1768,6 +1794,19 @@
    "posted": "",
    "deadline": "2027-01-06",
    "desc": "Level : CON Job ID : 291111 Job Network : Job Family : Statistics Department/Office : Department of Economic and Social Affairs Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/25/2026 00:00:00 AM (New York time) Deadline : 01/06/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "CON",
+   "id": "https://careers.un.org/jobSearchDescription/290898?language=en",
+   "title": "Business Intelligence and Data Analytics Assistant",
+   "org": "United Nations Environment Programme",
+   "location": "NAIROBI",
+   "url": "https://careers.un.org/jobSearchDescription/290898?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-01-07",
+   "desc": "Level : CON Job ID : 290898 Job Network : Job Family : Programme Management Department/Office : United Nations Environment Programme Duty Station : NAIROBI Staffing Exercise : undefined Recruitment Type : Individual Contractor Posted Date : 12/28/2026 00:00:00 AM (New York time) Deadline : 01/07/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]

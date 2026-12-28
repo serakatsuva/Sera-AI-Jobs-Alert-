@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:58+00:00",
+ "updated": "2026-12-28T20:55+00:00",
  "articles": [
   {
    "id": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-prevention-des-violences-basees-sur-le-genre-des-risques-dexploitation-et-dabus-sexuels-et-amelioration-de-la-redevabilite",
@@ -26,6 +26,78 @@
     "ict"
    ],
    "topics": [
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/burundi/wfp-burundi-country-brief-december-2026",
+   "title": "WFP Burundi Country Brief, December 2026",
+   "url": "https://reliefweb.int/report/burundi/wfp-burundi-country-brief-december-2026",
+   "source": "ReliefWeb · DRC analysis",
+   "date": "2026-12-28",
+   "summary": "Countries: Burundi, Democratic Republic of the Congo Source: World Food Programme Please refer to the attached file. 798,916 people assisted in November (50.6 percent female) 713 MT food distributed in November USD 2.6…",
+   "tags": [
+    "im"
+   ],
+   "topics": [
+    "im"
+   ]
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI blog",
+   "date": "2026-12-28",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/world/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
+   "title": "World: Regional Migration Governance in the Middle East and North Africa: Mapping report 2025",
+   "url": "https://reliefweb.int/report/world/regional-migration-governance-middle-east-and-north-africa-mapping-report-2025",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-28",
+   "summary": "Country: World Source: International Organization for Migration Please refer to the attached file. The Regional Migration Governance in the Middle East and North Africa (MENA) Mapping Report provides the first…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/nigeria/who-refocuses-polio-support-nigeria-faces-funding-constraints",
+   "title": "WHO refocuses polio support as Nigeria faces funding constraints",
+   "url": "https://reliefweb.int/report/nigeria/who-refocuses-polio-support-nigeria-faces-funding-constraints",
+   "source": "ReliefWeb · M&E / MEAL",
+   "date": "2026-12-28",
+   "summary": "Country: Nigeria Source: World Health Organization Abuja – The World Health Organization (WHO) is refocusing its polio eradication support in Nigeria to strengthen government leadership, protect essential vaccination…",
+   "tags": [
+    "me"
+   ],
+   "topics": [
+    "me"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/united-arab-emirates/abu-dhabi-world-advancing-water-security-through-disaster-resilience",
+   "title": "UAE: From Abu Dhabi to the world: advancing water security through disaster resilience",
+   "url": "https://reliefweb.int/report/united-arab-emirates/abu-dhabi-world-advancing-water-security-through-disaster-resilience",
+   "source": "ReliefWeb · AI & digital",
+   "date": "2026-12-28",
+   "summary": "Countries: United Arab Emirates, China, Egypt, Japan, Senegal, Syrian Arab Republic Source: UN Office for Disaster Risk Reduction The 2026 United Nations Water Conference underscores the importance of disaster risk…",
+   "tags": [
+    "ai",
+    "ict"
+   ],
+   "topics": [
+    "ai",
     "ict"
    ]
   },
