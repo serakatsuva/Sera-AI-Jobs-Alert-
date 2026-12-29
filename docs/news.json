@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:47+00:00",
+ "updated": "2026-12-29T20:51+00:00",
  "articles": [
   {
    "id": "https://www.ictworks.org/negotiate-with-ai-companies-who-need-your-ngo-knowhow/",
@@ -14,6 +14,34 @@
    "topics": [
     "ai",
     "ict"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI blog",
+   "date": "2026-12-29",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI blog",
+   "date": "2026-12-29",
+   "summary": "Here are Google’s latest AI updates from December 2026",
+   "tags": [
+    "ai"
+   ],
+   "topics": [
+    "ai"
    ]
   },
   {
