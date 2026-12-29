@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:47+00:00",
+ "updated": "2026-12-29T12:48+00:00",
  "jobs": [
   {
    "grade": "Not specified",
@@ -1690,6 +1690,32 @@
    "posted": "",
    "deadline": "2027-01-11",
    "desc": "Level : I-1 Job ID : 290808 Job Network : Job Family : Economic Affairs Department/Office : Resident Coordinator System Duty Station : LIMA Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/28/2026 00:00:00 AM (New York time) Deadline : 01/11/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "I-1",
+   "id": "https://careers.un.org/jobSearchDescription/290886?language=en",
+   "title": "INTERN – STATISTICS DIVISION and SOCIAL DEVELOPMENT DIVISION – Citizen Data and Disability Inclusive Statistics",
+   "org": "Economic and Social Commission for Asia and the Pacific",
+   "location": "BANGKOK",
+   "url": "https://careers.un.org/jobSearchDescription/290886?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-02-11",
+   "desc": "Level : I-1 Job ID : 290886 Job Network : Job Family : Statistics Department/Office : Economic and Social Commission for Asia and the Pacific Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Intern Posted Date : 12/29/2026 00:00:00 AM (New York time) Deadline : 02/11/2027 23:59:59 PM (New York time)",
+   "priority": 0
+  },
+  {
+   "grade": "P-3",
+   "id": "https://careers.un.org/jobSearchDescription/266574?language=en",
+   "title": "INFORMATION SYSTEMS OFFICER",
+   "org": "United Nations Logistic Base",
+   "location": "BRINDISI",
+   "url": "https://careers.un.org/jobSearchDescription/266574?language=en",
+   "source": "UN Careers",
+   "posted": "",
+   "deadline": "2027-02-11",
+   "desc": "Level : P-3 Job ID : 266574 Job Network : Information and Telecommunication Technology Job Family : Information Management Systems and Technology Department/Office : United Nations Logistic Base Duty Station : BRINDISI Staffing Exercise : undefined Recruitment Type : Position Specific Job Openings Posted Date : 12/29/2026 00:00:00 AM (New York time) Deadline : 02/11/2027 23:59:59 PM (New York time)",
    "priority": 0
   }
  ]
