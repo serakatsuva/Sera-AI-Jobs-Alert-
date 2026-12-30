@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:46+00:00",
+ "updated": "2026-12-30T23:46+00:00",
  "jobs": [
   {
    "grade": "Senior",
@@ -51,6 +51,32 @@
    "posted": "2026-12-30",
    "deadline": "",
    "desc": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and allowing eligible on time payments to help…",
+   "priority": 0
+  },
+  {
+   "grade": "Not specified",
+   "id": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+   "title": "Cloud Field Engineer",
+   "org": "Canonical",
+   "location": "Anywhere",
+   "url": "https://jobicy.com/jobs/173561-cloud-field-engineer-2",
+   "source": "Jobicy",
+   "posted": "2026-12-30",
+   "deadline": "",
+   "desc": "Help global companies embrace the latest private cloud infrastructure, Linux and cloud native operations, and open source applications. Our team applies expert insights to real-world customer problems, enabling the enterprise adoption of Linux Ubuntu, OpenStack, Kubernetes and a wide range of associated technology. This role has very diverse responsibilities. The team members are Linux and…",
+   "priority": 0
+  },
+  {
+   "grade": "Senior",
+   "id": "https://reliefweb.int/job/4244834/associate-director-ai-solutions-and-adoption",
+   "title": "Associate Director, AI Solutions and Adoption",
+   "org": "International Rescue Committee",
+   "location": "United States of America",
+   "url": "https://reliefweb.int/job/4244834/associate-director-ai-solutions-and-adoption",
+   "source": "ReliefWeb · Data & GIS",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-28",
+   "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 28 Feb 2027 Job overview The Associate Director, AI Solutions and Adoption will drive the uptake of AI across IRC's operations by working directly with teams to identify, test, and scale high-value use cases. This role is responsible for implementing AI plans and initiatives within the track and ensuring AI tools translate into real improvements in how IRC works. The Associate Director will manage a pipeline of AI opportunities within their track, embedding with teams to diagnose needs, co-design solut",
    "priority": 0
   },
   {
