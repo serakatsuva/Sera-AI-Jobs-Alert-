@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-30T01:58+00:00",
+ "updated": "2026-12-30T09:32+00:00",
  "jobs": [
+  {
+   "grade": "Senior",
+   "id": "https://jobicy.com/jobs/173365-senior-data-scientist-product",
+   "title": "Senior Data Scientist, Product",
+   "org": "RevenueCat",
+   "location": "EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/173365-senior-data-scientist-product",
+   "source": "Jobicy",
+   "posted": "2026-12-30",
+   "deadline": "",
+   "desc": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in annual purchase volume, and we help everyone from a solo developer to the…",
+   "priority": 0
+  },
   {
    "grade": "Not specified",
    "id": "https://wd3.myworkdaysite.com/en-US/job_openings/job/Tripoli-Libya/Communications---Operational-Information-Management-Officer-CST-I---Tripoli--Libya_JR129610",
