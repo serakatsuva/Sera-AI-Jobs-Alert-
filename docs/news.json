@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-30T23:46+00:00",
+ "updated": "2026-12-31T06:44+00:00",
  "articles": [
+  {
+   "id": "https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/",
+   "title": "Africa Has AfCFTA. Can a Small Business Complete the Sale?",
+   "url": "https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/",
+   "source": "ICTworks (ICT4D)",
+   "date": "2026-12-31",
+   "summary": "Africa now has continental rules for digital trade, and a small business in Lagos still cannot find out what it costs to get paid by a customer in Accra. That gap sits inside every program that trains small businesses…",
+   "tags": [
+    "ict"
+   ],
+   "topics": [
+    "ict"
+   ]
+  },
+  {
+   "id": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-30-dec-2026-05-jan-2027",
+   "title": "Somalia Weekly Weather Forecast - Valid From 30 Dec 2026 - 05 Jan 2027",
+   "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-30-dec-2026-05-jan-2027",
+   "source": "ReliefWeb · GIS & mapping",
+   "date": "2026-12-31",
+   "summary": "Country: Somalia Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Review Summary: Another dry week across most of the country. During 22–29 December only two stations…",
+   "tags": [
+    "gis"
+   ],
+   "topics": [
+    "gis"
+   ]
+  },
   {
    "id": "https://reliefweb.int/report/sri-lanka/wfp-sri-lanka-country-brief-december-2026",
    "title": "WFP Sri Lanka Country Brief, December 2026",
@@ -369,142 +397,6 @@
    ],
    "topics": [
     "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
-   "title": "Kenya —Transhumance Tracking Tool: Mandera & Turkana Counties — Round 2 (17 October 2025 – 27 February 2026)",
-   "url": "https://reliefweb.int/report/kenya/kenya-transhumance-tracking-tool-mandera-turkana-counties-round-2-17-october-2025-27-february-2026",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-23",
-   "summary": "Country: Kenya Source: International Organization for Migration Please refer to the attached file. The International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) in Kenya conducted a…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "gis",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
-   "title": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-23",
-   "summary": "Country: Democratic Republic of the Congo Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. FOOD SECURITY SNAPSHOT • Cereal production affected by ongoing conflict and…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
-   "title": "World: Food & Nutrition Security Update (December 2026)",
-   "url": "https://reliefweb.int/report/world/food-nutrition-security-update-december-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-23",
-   "summary": "Countries: World, Algeria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ecuador, Ethiopia, Guatemala, Haiti, India, Indonesia,…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/namibia/strengthening-health-security-through-law-namibia-advances-implementation-international-health-regulations",
-   "title": "Strengthening health security through law: Namibia advances implementation of the International Health Regulations",
-   "url": "https://reliefweb.int/report/namibia/strengthening-health-security-through-law-namibia-advances-implementation-international-health-regulations",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-23",
-   "summary": "Country: Namibia Source: World Health Organization When a public health threat emerges, who is responsible to report? Who is the mandated authority to intervene, and how can different sectors work together to protect…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
-   "title": "World: Before the Next Humanitarian Reform, Test the Last Ones",
-   "url": "https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-23",
-   "summary": "Countries: World, Iraq, South Sudan, Syrian Arab Republic, Türkiye Source: International Peace Institute December 22, 2026 by Dher Hayo On December 4, 2026, Iraq’s Ministry of Migration and Displacement began sending…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
-   "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
-   "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
-   "source": "ReliefWeb · AI & digital",
-   "date": "2026-12-23",
-   "summary": "Country: Bangladesh Source: World Bank WASHINGTON, December 22, 2026 — The World Bank Group’s Board of Executive Directors today approved two projects totaling $378 million to help Bangladesh strengthen its capacity to…",
-   "tags": [
-    "ai",
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-telecoms-palestine-user-satisfaction-survey-report-2026",
-   "title": "oPt: LTC Telecoms Palestine User Satisfaction Survey Report 2026",
-   "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-telecoms-palestine-user-satisfaction-survey-report-2026",
-   "source": "ReliefWeb · IM & Data reports",
-   "date": "2026-12-23",
-   "summary": "Country: occupied Palestinian territory Source: Emergency Telecommunications Cluster Please refer to the attached file. The 2026 LTC Telecoms User Satisfaction Survey gathered 72 responses from humanitarian partners in…",
-   "tags": [
-    "im",
-    "data"
-   ],
-   "topics": [
-    "data",
-    "ict",
-    "im",
-    "stats"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/indice-multisectoriel-des-besoins-2026-republique-democratique-du-congo-rdc-publication-novembre-2026-collecte-de-donnees-04-juin-27-aout-2026",
-   "title": "DR Congo: Indice multisectoriel des besoins 2026 - République démocratique du Congo (RDC) (Publication : Novembre 2026 - Collecte de données : 04 juin -27 août 2026)",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/indice-multisectoriel-des-besoins-2026-republique-democratique-du-congo-rdc-publication-novembre-2026-collecte-de-donnees-04-juin-27-aout-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-23",
-   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. MESSAGES CLÉS Des besoins multisectoriels accrus, principalement alimentés par les risques sévères de protection liés…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "data",
-    "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/rdc-suivi-de-la-situation-humanitaire-hsm-aap-zone-de-sante-de-mweso-mweso-centre-perceptions-communautaires-des-besoins-de-laide-et-de-la-redevabilite-novembre-2026",
-   "title": "DR Congo: RDC : Suivi de la situation humanitaire (HSM) AAP Zone de Santé de Mweso, Mweso centre - Perceptions communautaires des besoins, de l’aide et de la redevabilité (novembre",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/rdc-suivi-de-la-situation-humanitaire-hsm-aap-zone-de-sante-de-mweso-mweso-centre-perceptions-communautaires-des-besoins-de-laide-et-de-la-redevabilite-novembre-2026",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-23",
-   "summary": "Country: Democratic Republic of the Congo Source: REACH Initiative Please refer to the attached file. Objectifs de l’évaluation Objectif général Mieux comprendre, dans la zone de santé de Mweso, comment les communautés…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
    ]
   }
  ]

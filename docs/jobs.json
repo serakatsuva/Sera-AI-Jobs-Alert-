@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:46+00:00",
+ "updated": "2026-12-31T06:45+00:00",
  "jobs": [
   {
    "grade": "Senior",
@@ -419,19 +419,6 @@
    "priority": 2
   },
   {
-   "grade": "Not specified",
-   "id": "https://reliefweb.int/job/4243658/monitoring-evaluation-accountability-and-learning-meal-officer",
-   "title": "Monitoring, Evaluation, Accountability and Learning (MEAL) Officer",
-   "org": "Arab Renaissance for Democracy and Development",
-   "location": "Jordan",
-   "url": "https://reliefweb.int/job/4243658/monitoring-evaluation-accountability-and-learning-meal-officer",
-   "source": "ReliefWeb · AI & Digital",
-   "posted": "2026-12-20",
-   "deadline": "2026-12-30",
-   "desc": "Country: Jordan Organization: Arab Renaissance for Democracy and Development Closing date: 30 Dec 2026 Job Purpose ARDD is seeking an experienced MEAL Officer to design, implement and maintain effective monitoring, evaluation, accountability and learning systems across its projects and programmes. The Officer will ensure reliable results measurement, data quality, analysis, reporting, beneficiary accountability and programme learning throughout the project lifecycle. The role requires strong technical expertise, initiative, sound judgement and the ability to independently organize and deliver ",
-   "priority": 0
-  },
-  {
    "grade": "Assistant",
    "id": "https://reliefweb.int/job/4243472/country-monitoring-evaluation-accountability-and-learning-meal-assistant",
    "title": "Country Monitoring, Evaluation, Accountability and Learning (MEAL) Assistant",
@@ -703,19 +690,6 @@
    "deadline": "2027-01-11",
    "desc": "Country: United States of America Organization: International Rescue Committee Closing date: 11 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to survive, reclaim control of their future and strengthen t",
    "priority": 1
-  },
-  {
-   "grade": "Consultant",
-   "id": "https://reliefweb.int/job/4242373/request-proposal-consultancy-conduct-kbest-midline-assessment-data-collection-and-analysis",
-   "title": "REQUEST FOR PROPOSAL FOR CONSULTANCY TO CONDUCT THE KBEST MIDLINE ASSESSMENT (DATA COLLECTION AND ANALYSIS)",
-   "org": "Colleges and Institutes Canada",
-   "location": "Kenya",
-   "url": "https://reliefweb.int/job/4242373/request-proposal-consultancy-conduct-kbest-midline-assessment-data-collection-and-analysis",
-   "source": "ReliefWeb · Statistics & Reporting",
-   "posted": "2026-12-11",
-   "deadline": "2026-12-30",
-   "desc": "Country: Kenya Organization: Colleges and Institutes Canada Closing date: 30 Dec 2026 Colleges and Institutes Canada (CICan) is partnering with Global Affairs Canada to implement the Kenya Blue Economy Skills Training (KBEST) Program. KBEST is a seven-year program (2022-2029) implemented in close collaboration with the Kenyan Ministry of Education, primarily through the State Department of Vocational and Technical Training, and with other relevant ministries, including the Ministry of Mining, Blue Economy and Maritime Affairs. The main goal of KBEST is to have youth, especially adolescent girl",
-   "priority": 0
   },
   {
    "grade": "Not specified",
@@ -1600,71 +1574,6 @@
    "deadline": "2027-01-04",
    "desc": "Level : CON Job ID : 290883 Job Network : Job Family : MPA Department/Office : UNRWA - Information Management - Headquarters Amman Duty Station : AMMAN Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/21/2026 00:00:00 AM (New York time) Deadline : 01/04/2027 23:59:59 PM (New York time)",
    "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/265438?language=en",
-   "title": "Junior Power BI developer",
-   "org": "Office of Information and Communications Technology",
-   "location": "BANGKOK",
-   "url": "https://careers.un.org/jobSearchDescription/265438?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-30",
-   "desc": "Level : CON Job ID : 265438 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/265553?language=en",
-   "title": "Database Administrator – Oracle Server Operations",
-   "org": "Office of Information and Communications Technology",
-   "location": "BANGKOK",
-   "url": "https://careers.un.org/jobSearchDescription/265553?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-30",
-   "desc": "Level : CON Job ID : 265553 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/266307?language=en",
-   "title": "Senior Java and AI Developer",
-   "org": "Office of Information and Communications Technology",
-   "location": "BANGKOK",
-   "url": "https://careers.un.org/jobSearchDescription/266307?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-30",
-   "desc": "Level : CON Job ID : 266307 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : BANGKOK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/268351?language=en",
-   "title": "Senior Net Developer",
-   "org": "Office of Information and Communications Technology",
-   "location": "VALENCIA",
-   "url": "https://careers.un.org/jobSearchDescription/268351?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-30",
-   "desc": "Level : CON Job ID : 268351 Job Network : Job Family : Department/Office : Office of Information and Communications Technology Duty Station : VALENCIA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/23/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
-   "priority": 0
-  },
-  {
-   "grade": "CON",
-   "id": "https://careers.un.org/jobSearchDescription/289993?language=en",
-   "title": "Demography and Social Statistics Consultancy",
-   "org": "Economic Commission for Africa",
-   "location": "ADDIS ABABA",
-   "url": "https://careers.un.org/jobSearchDescription/289993?language=en",
-   "source": "UN Careers",
-   "posted": "",
-   "deadline": "2026-12-30",
-   "desc": "Level : CON Job ID : 289993 Job Network : Job Family : Population Affairs Department/Office : Economic Commission for Africa Duty Station : ADDIS ABABA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/24/2026 00:00:00 AM (New York time) Deadline : 12/30/2026 23:59:59 PM (New York time)",
-   "priority": 1
   },
   {
    "grade": "CON",
