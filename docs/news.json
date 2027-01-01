@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:56+00:00",
+ "updated": "2027-01-01T02:51+00:00",
  "articles": [
   {
    "id": "https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/",
@@ -370,63 +370,6 @@
    ],
    "topics": [
     "im"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/democratic-republic-congo/drc-violence-south-kivu-forces-patients-and-healthcare-workers-flee-and-jeopardises-access-care-thousands",
-   "title": "DR Congo: DRC: Violence in South Kivu forces patients and healthcare workers to flee and jeopardises access to care for thousands",
-   "url": "https://reliefweb.int/report/democratic-republic-congo/drc-violence-south-kivu-forces-patients-and-healthcare-workers-flee-and-jeopardises-access-care-thousands",
-   "source": "ReliefWeb · DRC analysis",
-   "date": "2026-12-24",
-   "summary": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Bukavu, December 23, 2026 – In South Kivu, eastern Democratic Republic of the Congo (DRC), intensified fighting between the Armed Forces of the…",
-   "tags": [
-    "im"
-   ],
-   "topics": [
-    "im"
-   ]
-  },
-  {
-   "id": "https://www.ictworks.org/ai-saved-indonesian-creatives-a-work-night-their-clients-kept-it/",
-   "title": "AI Saved Indonesian Creatives a Work Night. Their Clients Kept It",
-   "url": "https://www.ictworks.org/ai-saved-indonesian-creatives-a-work-night-their-clients-kept-it/",
-   "source": "ICTworks (ICT4D)",
-   "date": "2026-12-24",
-   "summary": "In August 2023, the International Labour Organization published a headline our sector has repeated ever since: Generative AI likely to augment rather than destroy jobs. The ILO working paper behind it, by Pawel Gmyrek,…",
-   "tags": [
-    "ict"
-   ],
-   "topics": [
-    "ai",
-    "ict"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-23-29-dec-2026",
-   "title": "Somalia Weekly Weather Forecast - Valid From 23 - 29 Dec 2026",
-   "url": "https://reliefweb.int/report/somalia/somalia-weekly-weather-forecast-valid-23-29-dec-2026",
-   "source": "ReliefWeb · GIS & mapping",
-   "date": "2026-12-24",
-   "summary": "Country: Somalia Source: Food and Agriculture Organization of the United Nations Please refer to the attached file. Review Summary: • A dry week across most of the country. During 15–21 December only one station…",
-   "tags": [
-    "gis"
-   ],
-   "topics": [
-    "gis"
-   ]
-  },
-  {
-   "id": "https://reliefweb.int/report/world/cva-protection-outcomes-global-indicators",
-   "title": "World: CVA for Protection Outcomes - Global Indicators",
-   "url": "https://reliefweb.int/report/world/cva-protection-outcomes-global-indicators",
-   "source": "ReliefWeb · M&E / MEAL",
-   "date": "2026-12-24",
-   "summary": "Country: World Sources: Protection Cluster, UN High Commissioner for Refugees Please refer to the attached file. We are very pleased to share the C4P Indicator Registry, a collective effort led by the Technical Working…",
-   "tags": [
-    "me"
-   ],
-   "topics": [
-    "me"
    ]
   }
  ]
