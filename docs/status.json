@@ -11,7 +11,7 @@
   "ReliefWeb · Data & GIS": 20,
   "ReliefWeb · M&E / MEAL": 20,
   "ReliefWeb · Gestion de l'information": 20,
-  "ReliefWeb · AI & Digital": 20,
+  "ReliefWeb · AI & Digital": 19,
   "ReliefWeb · Statistics & Reporting": 20,
   "ReliefWeb · Mapping & DTM": 20,
   "ReliefWeb · RDC": 20,
@@ -35,15 +35,15 @@
  "updates": 0,
  "news_new": 0,
  "news_sent": 0,
- "relevant": 62,
+ "relevant": 61,
  "new": 0,
  "sent": 0,
- "reminders": 0,
+ "reminders": 216,
  "saved_reminders": 0,
  "digests": 0,
  "subscribers": 54,
  "store_ok": true,
  "channel": null,
  "mode": "full",
- "at": "2027-01-01T20:00+00:00"
+ "at": "2027-01-02T01:18+00:00"
 }
